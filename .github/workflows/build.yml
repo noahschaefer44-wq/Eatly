@@ -15,7 +15,12 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-26
+    # Zwei Rechnertypen zugleich, weil oft nur einer frei ist. Der erste fertige veröffentlicht.
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
@@ -33,6 +38,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if gh release view "build-${{ github.run_number }}" >/dev/null 2>&1; then echo "Schon veröffentlicht"; exit 0; fi
           APP=build/Build/Products/Release-iphoneos/Eatly.app
           test -d $APP/PlugIns/EatlyTeilen.appex || { echo "Teilen-Menü fehlt"; exit 1; }
           mkdir Payload && cp -R $APP Payload/ && zip -qry Eatly.ipa Payload
