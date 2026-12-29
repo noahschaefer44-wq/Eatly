@@ -20,7 +20,7 @@ jobs:
         run: |
           X=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1); sudo xcode-select -s "$X"
           brew install xcodegen; xcodegen generate
-          xcodebuild -project Eatly.xcodeproj -scheme Eatly -configuration Debug -destination 'generic/platform=iOS Simulator' ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+          xcodebuild -project Eatly.xcodeproj -scheme Eatly -configuration Debug -destination 'generic/platform=iOS Simulator' 'ARCHS=arm64 x86_64' ONLY_ACTIVE_ARCH=NO \
             -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_REQUIRED=NO CODE_SIGN_STYLE=Manual ENABLE_DEBUG_DYLIB=NO build > build.log 2>&1 || { grep -E "error:|fatal" build.log | sort -u | head -60; tail -15 build.log; exit 1; }
           tar -C build/Build/Products/Debug-iphonesimulator -czf app.tgz Eatly.app
       - uses: actions/upload-artifact@v4
@@ -40,7 +40,11 @@ jobs:
           grep -E "warning:" build.log | grep -v -i "metadata" | sort -u | head -20
   bilder:
     needs: bauen
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-26, macos-26-intel]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/download-artifact@v4
@@ -76,4 +80,4 @@ jobs:
           find ~/Library/Logs/DiagnosticReports -name 'Eatly*' -exec cp {} bilder/ \; || true
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: bilder, path: bilder }
+        with: { name: 'bilder-${{ matrix.runner }}', path: bilder }
