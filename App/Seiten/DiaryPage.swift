@@ -90,10 +90,10 @@ struct EatSheet: View {
             List {
                 if let photo {
                     Section {
-                        Image(uiImage: photo).resizable().scaledToFill().frame(height: 180).frame(maxWidth: .infinity).clipShape(.rect(cornerRadius: 20, style: .continuous)).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+                        Image(uiImage: photo).resizable().scaledToFill().frame(height: 180).frame(maxWidth: .infinity).clipShape(.rect(cornerRadius: 20, style: .continuous)).listRowInsets(EdgeInsets(top: 8, leading: 16, bottom: 8, trailing: 16)).listRowSeparator(.hidden)
                         if guesses.isEmpty { Text("Das erkenne ich nicht. Schreib kurz, was es ist.").foregroundStyle(Ink.secondary).listRowBackground(Color.clear) }
                         else {
-                            ScrollView(.horizontal) { HStack(spacing: 8) { ForEach(guesses, id: \.self) { g in Button { text = g } label: { Text(g).font(.ui(15, .medium)).foregroundStyle(text == g ? Ink.ground : Ink.primary).padding(.horizontal, 16).frame(minHeight: 44).background(text == g ? Ink.primary : Ink.plate, in: Capsule()) } } } }.scrollIndicators(.hidden).listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+                            ScrollView(.horizontal) { HStack(spacing: 8) { ForEach(guesses, id: \.self) { g in Button { text = g } label: { Text(g).font(.ui(15, .medium)).foregroundStyle(text == g ? Ink.ground : Ink.primary).padding(.horizontal, 16).frame(minHeight: 44).background(text == g ? Ink.primary : Ink.plate, in: Capsule()) } } } }.scrollIndicators(.hidden).listRowInsets(EdgeInsets(top: 4, leading: 16, bottom: 8, trailing: 0)).listRowSeparator(.hidden)
                         }
                     }
                 }
@@ -104,7 +104,7 @@ struct EatSheet: View {
             }
             .font(.read).listStyle(.plain).navigationTitle("Was gab es?").navigationBarTitleDisplayMode(.inline)
             .searchable(text: $text, placement: .navigationBarDrawer(displayMode: .always), prompt: "Banane, Döner, Käsebrot")
-            .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { dismiss() } } }
+            .toolbar { ToolbarItem(placement: .cancellationAction) { Button { dismiss() } label: { Image(systemName: "xmark") }.accessibilityLabel("Abbrechen") } }
             .onAppear { if text.isEmpty { text = guesses.first ?? "" }; if text.isEmpty { hits = recent } }
             .task(id: text) { await find() }
             .sheet(item: $pick) { h in AmountSheet(name: h.name, per100: h.per100, whole: h.whole, start: h.start) { grams, food in save(h, grams, food) }.presentationDetents([.medium, .large]) }
@@ -178,7 +178,7 @@ struct ScanSheet: View {
                     Text(word).font(.read).foregroundStyle(Ink.primary).multilineTextAlignment(.center).padding(.horizontal, 20)
                     HStack { TextField("Zahl eintippen", text: $code).keyboardType(.numberPad).font(.read).padding(.horizontal, 14).frame(height: 50).background(Ink.plate, in: .rect(cornerRadius: 14, style: .continuous)); RoundKey(icon: "arrow.right", label: "Suchen", fill: Ink.primary, ink: Ink.ground, size: 50) { Task { await look(code) } }.disabled(Barcode.url(code) == nil) }.padding(20)
                 }
-            }.background(Ink.ground).navigationTitle("Strichcode").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement: .cancellationAction) { Button("Abbrechen") { dismiss() } } }
+            }.background(Ink.ground).navigationTitle("Strichcode").navigationBarTitleDisplayMode(.inline).toolbar { ToolbarItem(placement: .cancellationAction) { Button { dismiss() } label: { Image(systemName: "xmark") }.accessibilityLabel("Abbrechen") } }
         }
     }
     private func look(_ c: String) async {

@@ -95,3 +95,8 @@ func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
     let p = Planner.plan(w, recipes: c.recipes, book: PriceBook(), shop: shop("rewe"), catalog: c, limits: [25, 25, 25, 25, 25, nil, nil], seed: 11)
     for (i, id) in p.recipes.enumerated() { let r = c.recipes.first { $0.id == id }!; if i < 5 { #expect(r.minutes <= 25, "\(id)") }; #expect(!r.portions.contains { $0.food == "champignons" }) }
 }
+@Test func photoWordsHit() {
+    guard let d = try? String(contentsOfFile: "/root/woerter.txt", encoding: .utf8) else { return }
+    for w in d.split(separator: "\n").map(String.init) where EdibleBook.shared.search(w).isEmpty && c.match(w) == nil && !c.recipes.contains(where: { $0.title.localizedCaseInsensitiveContains(w) }) { print("KEIN TREFFER", w) }
+}
+@Test func realBarcode() { if let d = FileManager.default.contents(atPath: "/root/off.json") { print("OFF", Barcode.read(d) as Any) } }

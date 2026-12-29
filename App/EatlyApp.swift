@@ -9,7 +9,7 @@ import SwiftUI
     }
     var body: some Scene {
         WindowGroup {
-            RootView().environment(box).tint(Ink.accent).buttonStyle(PressStyle())
+            RootView().environment(box).tint(Ink.accent).buttonStyle(PressStyle()).environment(\.locale, Locale(identifier: "de_DE"))
                 .onOpenURL { box.open($0) }
         }
     }

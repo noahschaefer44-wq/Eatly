@@ -66,7 +66,7 @@ struct RecipeEditor: View {
                         }
                     }.scrollIndicators(.hidden)
                     TextField("Name", text: $r.title, axis: .vertical).font(.ui(26, .semibold))
-                    if !notes.isEmpty { Text("Gelesen aus: \(notes.joined(separator: ", ")). Schau kurz drüber, ich kann mich verhört haben.").font(.small).foregroundStyle(Ink.secondary) }
+                    if !notes.isEmpty { Text("Gelesen aus: \(notes.joined(separator: ", ")). Schau kurz drüber, ich kann mich verhört haben.").font(.small).foregroundStyle(Ink.secondary).lineLimit(nil).fixedSize(horizontal: false, vertical: true) }
                 }.listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
             }
             Section("Zutaten für \(r.serves)") {
@@ -76,7 +76,7 @@ struct RecipeEditor: View {
                         TextField("Zutat", text: $p.name).onSubmit { refit(p.id) }
                         TextField("?", text: Binding(get: { amounts[p.id] ?? "" }, set: { amounts[p.id] = $0; p.amount = Reader.number($0) })).keyboardType(.numbersAndPunctuation).multilineTextAlignment(.trailing).frame(width: 64).foregroundStyle(p.amount == nil ? Ink.warn : Ink.primary)
                         Text(p.unit == "st" ? "Stück" : p.unit).foregroundStyle(Ink.secondary).frame(minWidth: 44, alignment: .leading)
-                    }
+                    }.alignmentGuide(.listRowSeparatorLeading) { _ in 0 }
                 }.onDelete { r.portions.remove(atOffsets: $0) }
                 Button("Zutat dazu") { r.portions.append(Portion(name: "", amount: nil, unit: "g")) }.foregroundStyle(Ink.accent)
             }

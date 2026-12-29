@@ -6,12 +6,24 @@ import Vision
 enum Eye {
     /// Was Apples Bilderkennung kennt und wie es im Lebensmittelschlüssel heißt
     static let words: [String: String] = [
-        "pizza": "Pizza", "hamburger": "Hamburger", "cheeseburger": "Hamburger", "hotdog": "Bratwurst", "hot_dog": "Bratwurst", "sushi": "Sushi", "salad": "Salat", "soup": "Suppe", "pasta": "Teigwaren", "spaghetti": "Spaghetti", "noodles": "Nudeln", "ramen": "Ramen",
-        "sandwich": "Sandwich", "french_fries": "Pommes frites", "fries": "Pommes frites", "rice": "Reis", "bread": "Brot", "baguette": "Baguette", "croissant": "Croissant", "bagel": "Bagel", "pretzel": "Brezel", "toast": "Toastbrot", "cheese": "Käse", "egg": "Hühnerei", "fried_egg": "Spiegelei", "omelet": "Omelett",
-        "steak": "Rindersteak", "bacon": "Speck", "sausage": "Bratwurst", "meat": "Fleisch", "meatball": "Frikadelle", "chicken": "Hähnchen", "fried_chicken": "Hähnchen paniert", "fish": "Fisch", "salmon": "Lachs", "shrimp": "Garnele", "seafood": "Meeresfrüchte", "burrito": "Burrito", "taco": "Taco", "curry": "Curry", "dumpling": "Knödel", "pancake": "Pfannkuchen", "waffle": "Waffel",
-        "cake": "Kuchen", "cupcake": "Muffin", "muffin": "Muffin", "cookie": "Plätzchen", "pie": "Kuchen", "donut": "Krapfen", "doughnut": "Krapfen", "chocolate": "Schokolade", "ice_cream": "Eiscreme", "cereal": "Müsli", "yogurt": "Joghurt", "candy": "Bonbon", "popcorn": "Popcorn", "chips": "Kartoffelchips",
-        "apple": "Apfel", "banana": "Banane", "orange": "Orange", "strawberry": "Erdbeere", "blueberry": "Heidelbeere", "raspberry": "Himbeere", "grape": "Weintraube", "pineapple": "Ananas", "mango": "Mango", "kiwi": "Kiwi", "melon": "Melone", "watermelon": "Wassermelone", "pear": "Birne", "peach": "Pfirsich", "cherry": "Kirsche", "lemon": "Zitrone", "avocado": "Avocado",
-        "tomato": "Tomate", "cucumber": "Gurke", "carrot": "Karotte", "broccoli": "Broccoli", "potato": "Kartoffel", "mashed_potato": "Kartoffelpüree", "corn": "Zuckermais", "mushroom": "Champignon", "pepper": "Gemüsepaprika", "onion": "Speisezwiebel", "nut": "Nüsse", "almond": "Mandel", "coffee": "Kaffee", "tea": "Tee", "juice": "Saft", "beer": "Bier", "wine": "Wein", "milk": "Milch", "smoothie": "Smoothie"]
+        "pizza": "Pizza", "hamburger": "Burger", "hotdog": "Bratwurst", "sushi": "Sushi", "salad": "Salat", "soup": "Suppe", "pasta": "Nudeln", "spaghetti": "Spaghetti",
+        "ramen": "Ramen", "sandwich": "Sandwich", "fries": "Pommes", "rice": "Reis", "bread": "Brot", "white_bread": "Toastbrot", "croissant": "Croissant", "bagel": "Brötchen",
+        "pretzel": "Brezel", "cheese": "Käse", "egg": "Hühnerei", "fried_egg": "Spiegelei", "scrambled_eggs": "Rührei", "omelet": "Omelett", "steak": "Steak", "bacon": "Speck",
+        "sausage": "Bratwurst", "salami": "Salami", "ham": "Schinken", "meatball": "Frikadelle", "grilled_chicken": "Hähnchen", "fried_chicken": "Knusperhähnchen", "poultry": "Hähnchen",
+        "salmon": "Lachs", "tuna": "Thunfisch", "sardine": "Sardine", "seafood": "Garnele", "shellfish_prepared": "Garnele", "burrito": "Burrito", "taco": "Taco", "quesadilla": "Quesadilla",
+        "tortilla": "Tortilla", "curry": "Curry", "biryani": "Reis", "risotto": "Risotto", "paella": "Paella", "stir_fry": "Bratnudeln", "falafel": "Falafel",
+        "hummus": "Hummus", "guacamole": "Avocado", "kebab": "Döner", "shawarma": "Döner", "souvlaki": "Gyros", "gyoza": "Maultaschen", "dumpling": "Knödel", "pierogi": "Maultaschen",
+        "wonton": "Maultaschen", "springroll": "Frühlingsrolle", "casserole": "Auflauf", "souffle": "Auflauf", "fondue": "Käse", "sauerkraut": "Sauerkraut", "caprese": "Tomate-Mozzarella", "bruschetta": "Brot",
+        "tabbouleh": "Couscous", "coleslaw": "Krautsalat", "crepe": "Pfannkuchen", "pancake": "Pfannkuchen", "waffle": "Waffel", "oatmeal": "Haferflocken", "cereal": "Müsli", "quinoa": "Quinoa",
+        "yogurt": "Joghurt", "pudding": "Pudding", "cake": "Kuchen", "cake_regular": "Kuchen", "cheesecake": "Käsekuchen", "birthday_cake": "Torte", "cupcake": "Muffin", "muffin": "Muffin",
+        "brownie": "Schokoladenkuchen", "cookie": "Plätzchen", "biscuit": "Keks", "pie": "Kuchen", "strudel": "Apfelstrudel", "tiramisu": "Tiramisu", "donut": "Krapfen", "chocolate": "Schokolade",
+        "candy": "Bonbon", "ice_cream": "Eis", "popsicle": "Eis", "popcorn": "Popcorn", "nachos": "Tortillachips", "apple": "Apfel", "banana": "Banane", "oranges": "Orange",
+        "mandarine": "Mandarine", "strawberry": "Erdbeere", "blueberry": "Heidelbeere", "raspberry": "Himbeere", "blackberry": "Brombeere", "cherry": "Kirsche", "grape": "Weintraube", "pineapple": "Ananas",
+        "mango": "Mango", "kiwi": "Kiwi", "melon": "Melone", "watermelon": "Wassermelone", "pear": "Birne", "peach": "Pfirsich", "plum": "Pflaume", "lemon": "Zitrone",
+        "avocado": "Avocado", "tomato": "Tomate", "cucumber": "Gurke", "carrot": "Karotte", "broccoli": "Brokkoli", "cauliflower": "Blumenkohl", "potato": "Kartoffel", "corn": "Mais",
+        "mushroom": "Champignons", "bell_pepper": "Paprika", "onion": "Zwiebeln", "spinach": "Spinat", "lettuce": "Salat", "asparagus": "Spargel", "bean": "Bohnen", "edamame": "Sojabohne",
+        "nut": "Nüsse", "almond": "Mandel", "peanut": "Erdnuss", "coffee": "Kaffee", "tea_drink": "Tee", "juice": "Saft", "smoothie": "Saft", "milkshake": "Milch",
+        "soda": "Colagetränk", "beer": "Bier", "red_wine": "Rotwein", "white_wine": "Weißwein"]
     static func labels(_ cg: CGImage) async -> [(String, Float)] {
         await Task.detached(priority: .userInitiated) {
             let q = VNClassifyImageRequest(); try? VNImageRequestHandler(cgImage: cg).perform([q])
