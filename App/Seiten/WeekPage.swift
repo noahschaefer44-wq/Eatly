@@ -13,9 +13,9 @@ struct WeekPage: View {
                 VStack(alignment: .leading, spacing: 0) {
                     if let m = box.next, let r = box.recipe(m.recipe) { hero(m, r) } else { empty }
                     VStack(alignment: .leading, spacing: 0) {
-                        if !box.state.meals.isEmpty { money.padding(.bottom, 8) }
-                        ForEach(box.state.meals.filter { $0.id != box.next?.id }) { m in if let r = box.recipe(m.recipe) { row(m, r); Line() } }
-                        if !box.state.meals.isEmpty { WordKey("Neue Woche ab heute") { Task { await box.newWeek() } }.padding(.top, 8) }
+                        if box.next != nil { money.padding(.bottom, 8) }
+                        ForEach(box.next == nil ? [] : box.state.meals.filter { $0.id != box.next?.id }) { m in if let r = box.recipe(m.recipe) { row(m, r); Line() } }
+                        if box.next != nil { WordKey("Neue Woche ab heute") { Task { await box.newWeek() } }.padding(.top, 8) }
                     }.padding(.horizontal, 20).padding(.bottom, 32)
                 }
             }

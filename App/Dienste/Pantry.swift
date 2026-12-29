@@ -87,36 +87,35 @@ struct Stand: Codable {
         await planWeek()
     }
     func planWeek(from start: Date = .now) async {
-        await run(keep: [:], avoid: [], start: Calendar.current.startOfDay(for: start))
-        state.ticked = []
-    }
-    func swap(_ m: Meal) async {
-        let cooks = state.meals.filter { !$0.rest }
-        guard let spot = cooks.firstIndex(where: { $0.recipe == m.recipe }), let first = state.meals.first else { return }
-        var keep: [Int: String] = [:]
-        for (i, c) in cooks.enumerated() where i != spot { keep[i] = c.recipe }
-        await run(keep: keep, avoid: [m.recipe], start: first.day, nights: state.meals.count, rest: state.meals.contains(where: \.rest))
-    }
-    private func run(keep: [Int: String], avoid: Set<String>, start: Date, nights: Int? = nil, rest: Bool? = nil) async {
         guard !planning else { return }
-        planning = true; defer { planning = false }
-        var w = state.wish
-        if let nights { w.nights = nights }; if let rest { w.doubleUp = rest }
-        let limits = (0..<w.nights).map { i -> Int? in
-            guard let d = Calendar.current.date(byAdding: .day, value: i, to: start) else { return nil }
-            return Calendar.current.isDateInWeekend(d) ? nil : w.weekdayMax
-        }
-        let all = recipes, book = state.prices, shop = shop, cat = catalog, seed = UInt64.random(in: 1...UInt64.max)
-        let r = await Task.detached(priority: .userInitiated) { [w] in Planner.plan(w, recipes: all, book: book, shop: shop, catalog: cat, keep: keep, avoid: avoid, limits: limits, seed: seed) }.value
-        let cooked = Dictionary(state.meals.map { ($0.recipe, $0.cooked) }, uniquingKeysWith: { $0 || $1 })
+        let first = Calendar.current.startOfDay(for: start), days = (0..<state.wish.nights).compactMap { Calendar.current.date(byAdding: .day, value: $0, to: first) }
+        let r = await search(state.wish, keep: [:], avoid: [], days: days)
         var out: [Meal] = [], ids = r.recipes[...]
-        for i in 0..<(r.recipes.count + (r.restAt == nil ? 0 : 1)) {
-            guard let day = Calendar.current.date(byAdding: .day, value: i, to: start) else { continue }
+        for (i, day) in days.enumerated() {
             if i == r.restAt, let last = out.last { out.append(Meal(day: day, recipe: last.recipe, rest: true)); continue }
             guard let id = ids.popFirst() else { break }
-            out.append(Meal(day: day, recipe: id, cooked: keep.isEmpty ? false : cooked[id] ?? false))
+            out.append(Meal(day: day, recipe: id))
         }
-        state.meals = out; state.inBudget = r.inBudget
+        state.meals = out; state.inBudget = r.inBudget; state.ticked = []
+    }
+    /// Tauscht genau dieses Gericht. Alle anderen Tage bleiben, wo sie sind.
+    func swap(_ m: Meal) async {
+        let cooks = state.meals.filter { !$0.rest }
+        guard !planning, let spot = cooks.firstIndex(where: { $0.id == m.id }) else { return }
+        var keep: [Int: String] = [:]
+        for (i, c) in cooks.enumerated() where i != spot { keep[i] = c.recipe }
+        var w = state.wish; w.nights = cooks.count; w.doubleUp = false
+        let r = await search(w, keep: keep, avoid: [m.recipe], days: cooks.map(\.day))
+        guard r.recipes.indices.contains(spot), let i = state.meals.firstIndex(where: { $0.id == m.id }) else { return }
+        let new = r.recipes[spot]
+        for j in state.meals.indices where state.meals[j].rest && state.meals[j].recipe == m.recipe { state.meals[j].recipe = new }
+        state.meals[i].recipe = new; state.meals[i].cooked = false; state.inBudget = true
+    }
+    private func search(_ w: PlanWish, keep: [Int: String], avoid: Set<String>, days: [Date]) async -> PlanResult {
+        planning = true; defer { planning = false }
+        let limits = days.map { Calendar.current.isDateInWeekend($0) ? nil : w.weekdayMax }
+        let all = recipes, book = state.prices, shop = shop, cat = catalog, seed = UInt64.random(in: 1...UInt64.max)
+        return await Task.detached(priority: .userInitiated) { Planner.plan(w, recipes: all, book: book, shop: shop, catalog: cat, keep: keep, avoid: avoid, limits: limits, seed: seed) }.value
     }
     /// Setzt ein Gericht auf einen Tag. Ist der Tag belegt, wird getauscht.
     func put(_ id: String, on day: Date) {
