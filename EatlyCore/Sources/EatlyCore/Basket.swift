@@ -91,4 +91,16 @@ public func amountText(_ a: Double?, _ unit: String, piece: Bool = true) -> Stri
     default: return num(a) + " " + unit
     }
 }
+/// Mengen so, wie man sie in der Küche abmisst: 1 Zwiebel statt 90 g, 2 EL statt 30 ml.
+public func kitchenText(_ a: Double?, _ unit: String, _ f: Food?) -> String {
+    guard let a, let f else { return amountText(a, unit, piece: false) }
+    if f.unit == .g, let p = f.piece, ["zwiebeln", "rotezwiebeln", "karotten", "tomaten", "zucchini", "apfel"].contains(f.id), a / p <= 6 { return amountText(max(0.5, (a / p * 2).rounded() / 2), "st") }
+    if f.pantry || f.id == "tomatenmark", a <= 90 {
+        // Trockene Gewürze sind leicht, ein TL wiegt rund 2,5 g
+        let tl = f.unit == .g && f.pack <= 50 ? 2.5 : 5.0
+        if a < tl * 0.5 { return "1 Prise" }
+        return a >= tl * 3 ? amountText((a / tl / 3 * 2).rounded() / 2, "EL") : amountText(max(0.5, (a / tl * 2).rounded() / 2), "TL")
+    }
+    return amountText(a, unit, piece: false)
+}
 private func dec(_ v: Double) -> String { let s = String(format: "%.2f", v).replacingOccurrences(of: ".", with: ","); return s.replacingOccurrences(of: ",?0+$", with: "", options: .regularExpression) }

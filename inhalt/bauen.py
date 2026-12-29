@@ -4,7 +4,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import pruefen
 D='../EatlyCore/Sources/EatlyCore/Daten/'
 def f(x): return float(x or 0)
-json.dump([dict(id=k,name=z[1],aisle=z[2],pack=f(z[3]),unit=z[4],price=f(z[5]),kcal=f(z[6]),protein=f(z[7]),carbs=f(z[8]),fat=f(z[9]),pantry=z[11]=='x',also=z[13].split(),**({'piece':f(z[10])} if z[10] else {})) for k,z in pruefen.Z.items()],open(D+'zutaten.json','w'),ensure_ascii=False,indent=0)
+json.dump([dict(id=k,name=z[1],aisle=z[2],pack=f(z[3]),unit=z[4],price=f(z[5]),kcal=f(z[6]),protein=f(z[7]),carbs=f(z[8]),fat=f(z[9]),pantry=z[11]=='x',also=[a.replace('_',' ') for a in z[13].split()],**({'piece':f(z[10])} if z[10] else {})) for k,z in pruefen.Z.items()],open(D+'zutaten.json','w'),ensure_ascii=False,indent=0)
 def uid(*a): return str(uuid.uuid5(uuid.NAMESPACE_URL,'/'.join(map(str,a)))).upper()
 out=[]
 for h,ing,st in pruefen.R:

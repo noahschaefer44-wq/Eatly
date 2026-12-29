@@ -60,7 +60,7 @@ struct ListPage: View {
                 Button { price = l } label: { Text(l.price.euro).font(.ui(17, l.own ? .semibold : .regular)).monospacedDigit().foregroundStyle(l.own ? Ink.accent : Ink.secondary).frame(minWidth: 64, minHeight: 44, alignment: .trailing).contentShape(Rectangle()) }
                     .accessibilityLabel("\(l.price.euro), \(l.own ? "dein Preis" : "geschätzt")").accessibilityHint("Preis berichtigen")
             } else { Text(l.price.euro).font(.read).monospacedDigit().foregroundStyle(Ink.secondary) }
-        }.frame(minHeight: 76)
+        }.padding(.vertical, 10).frame(minHeight: 76)
     }
     private func size(_ l: BasketLine) -> String {
         guard let f = l.food else { return amountText(l.need, l.unit) }

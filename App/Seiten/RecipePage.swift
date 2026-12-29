@@ -83,7 +83,7 @@ struct RecipePage: View {
         HStack(spacing: 14) {
             Pic(name: "zutat-" + (p.food ?? ""), side: 60, letter: p.name).frame(width: 46, height: 46).clipShape(.rect(cornerRadius: 10, style: .continuous))
             Text(p.name).font(.read).foregroundStyle(Ink.primary).frame(maxWidth: .infinity, alignment: .leading)
-            Text(p.amount == nil ? "nach Gefühl" : amountText(p.amount.map { $0 * max(factor, 0.1) }, p.unit, piece: false)).font(.read).monospacedDigit().foregroundStyle(Ink.secondary)
+            Text(p.amount == nil ? "nach Gefühl" : kitchenText(p.amount.map { $0 * max(factor, 0.1) }, p.unit, box.catalog.food(p.food))).font(.read).monospacedDigit().foregroundStyle(Ink.secondary)
         }.frame(minHeight: 62).accessibilityElement(children: .combine)
     }
 }

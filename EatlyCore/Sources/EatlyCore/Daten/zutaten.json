@@ -547,8 +547,7 @@
 "pantry": false,
 "also": [
 "rinderhackfleisch",
-"ground",
-"beef"
+"ground beef"
 ]
 },
 {
@@ -605,8 +604,7 @@
 "pantry": false,
 "also": [
 "hähnchenkeule",
-"chicken",
-"thighs"
+"chicken thighs"
 ],
 "piece": 250.0
 },
@@ -833,6 +831,7 @@
 "also": [
 "schlagsahne",
 "kochsahne",
+"kochcreme",
 "cream"
 ]
 },
@@ -849,12 +848,10 @@
 "fat": 24.0,
 "pantry": false,
 "also": [
-"saure",
-"sahne",
-"creme",
-"fraiche",
-"crème",
-"fraîche"
+"sour cream",
+"saure sahne",
+"creme fraiche",
+"crème fraîche"
 ]
 },
 {
@@ -871,8 +868,7 @@
 "pantry": false,
 "also": [
 "joghurt",
-"griechischer",
-"joghurt"
+"griechischer joghurt"
 ]
 },
 {
@@ -905,8 +901,7 @@
 "fat": 24.0,
 "pantry": false,
 "also": [
-"cream",
-"cheese"
+"cream cheese"
 ]
 },
 {
@@ -1297,11 +1292,9 @@
 "pantry": false,
 "also": [
 "dosentomaten",
-"passierte",
-"tomaten",
+"passierte tomaten",
 "passata",
-"stückige",
-"tomaten"
+"stückige tomaten"
 ]
 },
 {
@@ -1348,7 +1341,7 @@
 "pantry": false,
 "also": [
 "erdnussbutter",
-"peanut"
+"peanut butter"
 ]
 },
 {
@@ -1616,8 +1609,7 @@
 "fat": 5.0,
 "pantry": false,
 "also": [
-"rote",
-"currypaste"
+"rote currypaste"
 ]
 },
 {
@@ -1633,8 +1625,7 @@
 "fat": 0.0,
 "pantry": true,
 "also": [
-"soy",
-"sauce"
+"soy sauce"
 ]
 },
 {
@@ -1792,8 +1783,7 @@
 "fat": 4.0,
 "pantry": true,
 "also": [
-"italienische",
-"kräuter",
+"italienische kräuter",
 "kräuter"
 ]
 },

@@ -20,13 +20,15 @@ extension Color { init(ink hex: UInt32, _ alpha: Double = 1) { self.init(.sRGB, 
 enum Face {
     private static func tag(_ s: String) -> Int { s.unicodeScalars.reduce(0) { $0 << 8 | Int($1.value) } }
     private static var cache: [String: Font] = [:]
+    static func plain(_ size: CGFloat, _ w: Double) -> UIFont {
+        let axes: [NSNumber: NSNumber] = [NSNumber(value: tag("wght")): NSNumber(value: w), NSNumber(value: tag("wdth")): 100]
+        return UIFont(descriptor: UIFontDescriptor(fontAttributes: [.name: "Saira-Thin", UIFontDescriptor.AttributeName(rawValue: kCTFontVariationAttribute as String): axes]), size: size)
+    }
     static func saira(_ size: CGFloat, _ weight: Font.Weight) -> Font {
         let w: Double = switch weight { case .medium: 520; case .semibold: 600; case .bold: 660; default: 400 }
         let key = "\(size)-\(w)"
         if let hit = cache[key] { return hit }
-        let axes: [NSNumber: NSNumber] = [NSNumber(value: tag("wght")): NSNumber(value: w), NSNumber(value: tag("wdth")): 100]
-        let d = UIFontDescriptor(fontAttributes: [.name: "Saira-Thin", UIFontDescriptor.AttributeName(rawValue: kCTFontVariationAttribute as String): axes])
-        let f = Font(UIFont(descriptor: d, size: size))
+        let f = Font(plain(size, w))
         if cache.count > 200 { cache = [:] }
         cache[key] = f
         return f

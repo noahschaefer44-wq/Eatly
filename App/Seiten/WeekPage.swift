@@ -71,7 +71,7 @@ struct WeekPage: View {
                 Text("bei \(box.shop.name), geschätzt").font(.read).foregroundStyle(Ink.secondary)
             }
             PenLine(color: Ink.line, seed: 3).frame(height: 8).overlay(alignment: .leading) { PenLine(color: t > b ? Ink.warn : Ink.accent, seed: 3, progress: min(1, t / max(1, b))) }
-            Text(t > b ? "\((t - b).euro) über deinem Budget. Billiger bekomme ich die Woche hier nicht hin." : "\((b - t).euro) unter deinem Budget von \(Int(b)) €").font(.small).foregroundStyle(t > b ? Ink.warn : Ink.secondary)
+            Text(t > b ? "\((t - b).euro) über deinem Budget. " + (box.state.inBudget ? "Tausch ein Gericht, dann wird es günstiger." : "Billiger bekomme ich die Woche hier nicht hin.") : "\((b - t).euro) unter deinem Budget von \(Int(b)) €").font(.small).foregroundStyle(t > b ? Ink.warn : Ink.secondary)
         }.padding(.vertical, 8)
     }
     private var empty: some View {

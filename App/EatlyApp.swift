@@ -3,6 +3,10 @@ import SwiftUI
 
 @main struct EatlyApp: App {
     @State private var box = Pantry()
+    init() {
+        UINavigationBar.appearance().largeTitleTextAttributes = [.font: Face.plain(32, 600)]
+        UINavigationBar.appearance().titleTextAttributes = [.font: Face.plain(17, 600)]
+    }
     var body: some Scene {
         WindowGroup {
             RootView().environment(box).tint(Ink.accent).buttonStyle(PressStyle())

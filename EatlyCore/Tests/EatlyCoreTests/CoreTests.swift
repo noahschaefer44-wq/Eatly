@@ -61,3 +61,13 @@ func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
     let p = TikTok.read(String(decoding: d, as: UTF8.self)); print(p?.author ?? "-", p?.track?.language ?? "-"); #expect(p?.cover != nil && p?.video != nil && p?.track != nil)
 }
 @Test func amounts() { #expect(amountText(0.5, "st") == "½ Stück"); #expect(amountText(1500, "g") == "1,5 kg"); #expect(amountText(2000, "g") == "2 kg"); #expect(amountText(247, "g") == "245 g"); #expect(amountText(1, "st", piece: false) == "1") }
+@Test func kitchen() {
+    func k(_ id: String, _ a: Double) -> String { kitchenText(a, c.food(id)!.unit.rawValue, c.food(id)) }
+    #expect(k("zwiebeln", 90) == "1 Stück"); #expect(k("olivenoel", 30) == "2 EL"); #expect(k("salz", 5) == "1 TL"); #expect(k("oregano", 1) == "1 Prise"); #expect(k("kartoffeln", 600) == "600 g"); #expect(k("nudeln", 250) == "250 g")
+}
+@Test func oneLineCaption() {
+    let r = Reader.recipe(caption: "GEMÜSESPAGHETTI MIT HÄHNCHEN 🧂ZUTATEN (Für 2 Pers.) • 250 g Spaghetti • 1 Hähnchenbrust • 2 EL Bratöl • 1/2 Bund Schnittlauch, in Röllchen 🍽 ZUBEREITUNG 1. Spaghetti in Salzwasser 9 Minuten garen. 2. Hähnchen anbraten und würzen. #pasta", spoken: "", id: "", c)
+    #expect(r.title == "Gemüsespaghetti mit Hähnchen"); #expect(r.portions.map(\.food) == ["spaghetti", "haehnchen", "rapsoel", "schnittlauch"]); #expect(r.steps.count == 2 && r.steps[0].minutes == 9)
+    let b = Reader.recipe(caption: "Nudelauflauf 𝐙𝐮𝐭𝐚𝐭𝐞𝐧: 1️⃣ 250g Nudeln (gekocht) 2️⃣ 200ml Sahne 3️⃣ ½ Brokkoli 𝐙𝐮𝐛𝐞𝐫𝐞𝐢𝐭𝐮𝐧𝐠: 1️⃣ Nudeln 5 min vorkochen. 2️⃣ Alles 20 min backen.", spoken: "", id: "", c)
+    #expect(b.portions.map(\.amount) == [250, 200, 200]); #expect(b.steps.map(\.minutes) == [5, 20])
+}

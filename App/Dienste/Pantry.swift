@@ -11,6 +11,7 @@ struct Stand: Codable {
     var extras: [Extra] = []
     var prices = PriceBook()
     var clips: [Recipe] = []
+    /// false: Der Planer hat gesucht und nichts Günstigeres gefunden
     var inBudget = true
     var seen: Set<String> = []
     struct Extra: Codable, Identifiable, Hashable { var id = UUID(); var name: String }
@@ -89,7 +90,7 @@ struct Stand: Codable {
             // Ohne das Original gibt es auch keine Reste mehr davon
             for j in state.meals.indices where state.meals[j].rest && state.meals[j].recipe == old && !state.meals.contains(where: { !$0.rest && $0.recipe == old }) { state.meals[j].recipe = id }
         } else { state.meals.append(Meal(day: d, recipe: id)); state.meals.sort { $0.day < $1.day } }
-        state.inBudget = total <= state.wish.budget
+        state.inBudget = true
     }
     func remove(_ m: Meal) { state.meals.removeAll { $0.id == m.id || $0.rest && $0.recipe == m.recipe && !m.rest } }
     func cooked(_ m: Meal) { if let i = state.meals.firstIndex(where: { $0.id == m.id }) { state.meals[i].cooked.toggle() } }

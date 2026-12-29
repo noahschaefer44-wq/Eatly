@@ -122,6 +122,10 @@ public struct Catalog: Sendable {
                 if let id = words[piece] { return byID[id] }
             }
         }
+        // Bei zusammengesetzten Wörtern zählt das Ende: Büffelmozzarella ist Mozzarella
+        for p in parts where p.count > 6 {
+            if let hit = words.keys.filter({ ($0.count >= 5 || $0 == "käse") && p.hasSuffix($0) }).max(by: { $0.count < $1.count }) { return byID[words[hit]!] }
+        }
         return nil
     }
 

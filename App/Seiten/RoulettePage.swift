@@ -30,7 +30,7 @@ struct RoulettePage: View {
                         Circle().fill(Ink.ground).frame(width: 74, height: 74)
                     }.frame(width: d, height: d).clipShape(Circle()).rotationEffect(.degrees(turn)).padding(.top, 72)
                     SlimeView(mood: hit != nil ? .happy : busy ? .sulky : .calm, talking: busy, inside: hit.flatMap { Photo.image($0.id, side: 80) }).frame(width: 104, height: 110)
-                }.frame(maxWidth: .infinity)
+                }.frame(width: g.size.width)
             }
             HStack(spacing: 10) {
                 if let hit {
