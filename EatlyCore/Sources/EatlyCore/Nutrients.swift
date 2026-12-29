@@ -13,7 +13,7 @@ public enum Nutrient: String, CaseIterable, Sendable, Identifiable {
     public var isLimit: Bool { [.sugar, .satfat, .salt].contains(self) }
     public var name: String {
         switch self {
-        case .kcal: "Kalorien"; case .protein: "Eiweiß"; case .carbs: "Kohlenhydrate"; case .fat: "Fett"; case .fiber: "Ballaststoffe"; case .sugar: "davon Zucker"; case .satfat: "davon gesättigt"; case .salt: "Salz"; case .omega3: "Omega 3"
+        case .kcal: "Kalorien"; case .protein: "Eiweiß"; case .carbs: "Kohlenhydrate"; case .fat: "Fett"; case .fiber: "Ballaststoffe"; case .sugar: "Zucker"; case .satfat: "Gesättigte Fette"; case .salt: "Salz"; case .omega3: "Omega 3"
         case .vitA: "Vitamin A"; case .vitC: "Vitamin C"; case .vitD: "Vitamin D"; case .vitE: "Vitamin E"; case .b1: "Vitamin B1"; case .b2: "Vitamin B2"; case .niacin: "Niacin"; case .b6: "Vitamin B6"; case .folate: "Folat"; case .b12: "Vitamin B12"
         case .potassium: "Kalium"; case .calcium: "Calcium"; case .magnesium: "Magnesium"; case .iron: "Eisen"; case .zinc: "Zink"; case .iodine: "Jod"
         }

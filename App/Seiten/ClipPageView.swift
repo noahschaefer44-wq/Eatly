@@ -66,7 +66,7 @@ struct RecipeEditor: View {
                         }
                     }.scrollIndicators(.hidden)
                     TextField("Name", text: $r.title, axis: .vertical).font(.ui(26, .semibold))
-                    if !notes.isEmpty { Text("Gelesen aus: \(notes.joined(separator: ", ")). Schau kurz drüber, ich kann mich verhört haben.").font(.small).foregroundStyle(Ink.secondary).lineLimit(nil).fixedSize(horizontal: false, vertical: true) }
+                    if !notes.isEmpty { Text("Gelesen aus: \(notes.joined(separator: ", ")). Schau kurz drüber, ich kann mich verhört haben.").font(.small).foregroundStyle(Ink.secondary).lineLimit(nil).fixedSize(horizontal: false, vertical: true).padding(.horizontal, 2) }
                 }.listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
             }
             Section("Zutaten für \(r.serves)") {
