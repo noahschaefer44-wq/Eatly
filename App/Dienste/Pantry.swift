@@ -1,0 +1,139 @@
+import EatlyCore
+import SwiftUI
+
+/// Alles, was Eatly sich merkt. Liegt als eine Datei auf dem iPhone.
+struct Stand: Codable {
+    var ready = false
+    var shop = "edeka"
+    var wish = PlanWish()
+    var meals: [Meal] = []
+    var ticked: Set<String> = []
+    var extras: [Extra] = []
+    var prices = PriceBook()
+    var clips: [Recipe] = []
+    var inBudget = true
+    var seen: Set<String> = []
+    struct Extra: Codable, Identifiable, Hashable { var id = UUID(); var name: String }
+}
+
+@Observable @MainActor final class Pantry {
+    var state: Stand { didSet { later() } }
+    var place = Place.week
+    var clip: ClipJob?
+    private(set) var planning = false
+    let catalog = Catalog.shared
+    @ObservationIgnored private var saver: Task<Void, Never>?
+    private static let file = URL.applicationSupportDirectory.appending(path: "stand.json")
+
+    init() {
+        if let d = try? Data(contentsOf: Self.file) {
+            if let s = try? JSONDecoder().decode(Stand.self, from: d) { state = s; return }
+            // Unlesbares nicht überschreiben, sondern danebenlegen
+            try? d.write(to: Self.file.deletingLastPathComponent().appending(path: "stand-alt.json"))
+        }
+        state = Stand()
+    }
+    private func later() {
+        saver?.cancel()
+        saver = Task { try? await Task.sleep(for: .milliseconds(400)); if !Task.isCancelled { save() } }
+    }
+    func save() {
+        guard let d = try? JSONEncoder().encode(state) else { return }
+        try? FileManager.default.createDirectory(at: .applicationSupportDirectory, withIntermediateDirectories: true)
+        try? d.write(to: Self.file, options: .atomic)
+    }
+
+    var shop: Shop { catalog.shops.first { $0.id == state.shop } ?? catalog.shops[0] }
+    var recipes: [Recipe] { state.clips + catalog.recipes }
+    func recipe(_ id: String) -> Recipe? { recipes.first { $0.id == id } }
+
+    // MARK: Woche
+
+    /// Das nächste Essen: heute oder der erste Tag, der noch kommt
+    var next: Meal? { let t = Calendar.current.startOfDay(for: .now); return state.meals.first { $0.day >= t && !$0.cooked } ?? state.meals.first { $0.day >= t } }
+
+    func planWeek(from start: Date = .now) async {
+        await run(keep: [:], avoid: [], start: Calendar.current.startOfDay(for: start))
+        state.ticked = []
+    }
+    func swap(_ m: Meal) async {
+        let cooks = state.meals.filter { !$0.rest }
+        guard let spot = cooks.firstIndex(where: { $0.recipe == m.recipe }), let first = state.meals.first else { return }
+        var keep: [Int: String] = [:]
+        for (i, c) in cooks.enumerated() where i != spot { keep[i] = c.recipe }
+        await run(keep: keep, avoid: [m.recipe], start: first.day, nights: state.meals.count, rest: state.meals.contains(where: \.rest))
+    }
+    private func run(keep: [Int: String], avoid: Set<String>, start: Date, nights: Int? = nil, rest: Bool? = nil) async {
+        guard !planning else { return }
+        planning = true; defer { planning = false }
+        var w = state.wish
+        if let nights { w.nights = nights }; if let rest { w.doubleUp = rest }
+        let all = recipes, book = state.prices, shop = shop, cat = catalog, seed = UInt64.random(in: 1...UInt64.max)
+        let r = await Task.detached(priority: .userInitiated) { [w] in Planner.plan(w, recipes: all, book: book, shop: shop, catalog: cat, keep: keep, avoid: avoid, seed: seed) }.value
+        let cooked = Dictionary(state.meals.map { ($0.recipe, $0.cooked) }, uniquingKeysWith: { $0 || $1 })
+        var out: [Meal] = [], ids = r.recipes[...]
+        for i in 0..<(r.recipes.count + (r.restAt == nil ? 0 : 1)) {
+            guard let day = Calendar.current.date(byAdding: .day, value: i, to: start) else { continue }
+            if i == r.restAt, let last = out.last { out.append(Meal(day: day, recipe: last.recipe, rest: true)); continue }
+            guard let id = ids.popFirst() else { break }
+            out.append(Meal(day: day, recipe: id, cooked: keep.isEmpty ? false : cooked[id] ?? false))
+        }
+        state.meals = out; state.inBudget = r.inBudget
+    }
+    /// Setzt ein Gericht auf einen Tag. Ist der Tag belegt, wird getauscht.
+    func put(_ id: String, on day: Date) {
+        let d = Calendar.current.startOfDay(for: day)
+        if let i = state.meals.firstIndex(where: { Calendar.current.isDate($0.day, inSameDayAs: d) }) {
+            let old = state.meals[i].recipe
+            state.meals[i] = Meal(day: d, recipe: id)
+            // Ohne das Original gibt es auch keine Reste mehr davon
+            for j in state.meals.indices where state.meals[j].rest && state.meals[j].recipe == old && !state.meals.contains(where: { !$0.rest && $0.recipe == old }) { state.meals[j].recipe = id }
+        } else { state.meals.append(Meal(day: d, recipe: id)); state.meals.sort { $0.day < $1.day } }
+        state.inBudget = total <= state.wish.budget
+    }
+    func remove(_ m: Meal) { state.meals.removeAll { $0.id == m.id || $0.rest && $0.recipe == m.recipe && !m.rest } }
+    func cooked(_ m: Meal) { if let i = state.meals.firstIndex(where: { $0.id == m.id }) { state.meals[i].cooked.toggle() } }
+
+    // MARK: Einkauf
+
+    var basket: [BasketLine] {
+        Basket.lines(state.meals.filter { !$0.rest }.compactMap { m in
+            recipe(m.recipe).map { r in (r, state.wish.people * (state.meals.contains { $0.rest && $0.recipe == m.recipe } ? 2 : 1)) }
+        }, have: state.wish.have, book: state.prices, shop: shop, catalog: catalog)
+    }
+    var total: Double { Basket.total(basket) }
+    var openCount: Int { basket.filter { !$0.pantry && !state.ticked.contains($0.id) }.count + state.extras.filter { !state.ticked.contains($0.id.uuidString) }.count }
+    func tick(_ id: String) { if state.ticked.remove(id) == nil { state.ticked.insert(id) } }
+
+    // MARK: Swipen
+
+    func like(_ id: String) { state.wish.never.remove(id); state.wish.liked.insert(id); state.seen.insert(id) }
+    func never(_ id: String) { state.wish.liked.remove(id); state.wish.never.insert(id); state.seen.insert(id) }
+
+    // MARK: TikTok
+
+    func open(_ url: URL) {
+        guard url.scheme == "eatly", let link = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems?.first(where: { $0.name == "link" })?.value else { return }
+        take(link)
+    }
+    func take(_ text: String) {
+        guard let u = TikTok.link(in: text) else { return }
+        place = .book; clip = ClipJob(u)
+    }
+    func keep(_ r: Recipe, photo: UIImage?) {
+        if let photo { Photo.store(photo, for: r.id) }
+        if let i = state.clips.firstIndex(where: { $0.id == r.id }) { state.clips[i] = r } else { state.clips.insert(r, at: 0) }
+    }
+    func forget(_ r: Recipe) {
+        state.clips.removeAll { $0.id == r.id }; state.meals.removeAll { $0.recipe == r.id }; state.wish.liked.remove(r.id); Photo.drop(r.id)
+    }
+}
+
+extension Double { var euro: String { formatted(.currency(code: "EUR").locale(Locale(identifier: "de_DE"))) } }
+extension Date {
+    var dayName: String {
+        let c = Calendar.current
+        return c.isDateInToday(self) ? "Heute" : c.isDateInTomorrow(self) ? "Morgen" : formatted(.dateTime.locale(Locale(identifier: "de_DE")).weekday(.wide))
+    }
+    var shortDay: String { formatted(.dateTime.locale(Locale(identifier: "de_DE")).weekday(.abbreviated)).replacingOccurrences(of: ".", with: "") }
+}

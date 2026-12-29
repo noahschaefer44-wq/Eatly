@@ -1,0 +1,77 @@
+name: Eatly
+options:
+  bundleIdPrefix: app.eatly
+  developmentLanguage: de
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  EatlyCore:
+    path: EatlyCore
+targets:
+  Eatly:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes: [Bilder]
+      - path: App/Bilder
+        type: folder
+      - path: Gemeinsam
+    dependencies:
+      - package: EatlyCore
+      - target: EatlyTeilen
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Eatly
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: de
+        CADisableMinimumFrameDurationOnPhone: true
+        UILaunchScreen: { UIColorName: Grund }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIAppFonts: [Saira.ttf]
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: app.eatly.link
+            CFBundleURLSchemes: [eatly]
+        NSSpeechRecognitionUsageDescription: Eatly hört sich den Ton eines Videos an, wenn es keine Untertitel hat, und schreibt daraus das Rezept.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.eatly.kochen
+        PRODUCT_NAME: Eatly
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  EatlyTeilen:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Teilen
+      - path: Gemeinsam
+      - path: App/Fonts/Saira.ttf
+    dependencies:
+      - package: EatlyCore
+    info:
+      path: Teilen/Info.plist
+      properties:
+        CFBundleDisplayName: Eatly
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: de
+        UIAppFonts: [Saira.ttf]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: TeilenController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.eatly.kochen.teilen
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CURRENT_PROJECT_VERSION: "1"
+        SKIP_INSTALL: YES

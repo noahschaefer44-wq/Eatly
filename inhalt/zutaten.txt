@@ -1,0 +1,113 @@
+# key|Name|Gang|Packung|Einheit|Preis Vollsortimenter|kcal|Eiweiß|KH|Fett je 100 g|g pro Stück|Vorrat|Bildsuche|weitere Namen
+kartoffeln|Kartoffeln|og|2000|g|3.49|77|2|16|0.1|100||potatoes raw|kartoffel drillinge potato
+suesskartoffel|Süßkartoffeln|og|1000|g|2.99|86|1.6|20|0.1|250||sweet potatoes|süßkartoffel sweetpotato
+zwiebeln|Zwiebeln|og|1000|g|1.79|40|1.1|9|0.1|90||yellow onions|zwiebel onion
+rotezwiebeln|Rote Zwiebeln|og|500|g|1.79|40|1.1|9|0.1|90||red onions|
+knoblauch|Knoblauch|og|10|st|0.99|149|6.4|33|0.5|4||garlic bulb|knoblauchzehe knoblauchzehen garlic
+karotten|Karotten|og|1000|g|1.49|41|0.9|8|0.2|80||carrots bunch|karotte möhren möhre carrot
+paprika|Paprika|og|3|st|2.99|31|1|6|0.3|170||bell peppers red yellow|paprikas paprikaschote paprikaschoten
+tomaten|Tomaten|og|500|g|2.29|18|0.9|3.5|0.2|90||tomatoes on vine|tomate tomato
+kirschtomaten|Kirschtomaten|og|250|g|1.99|18|0.9|3.5|0.2|12||cherry tomatoes|cherrytomaten cocktailtomaten
+gurke|Gurke|og|1|st|1.29|15|0.7|2.5|0.1|400||cucumber|salatgurke cucumber
+zucchini|Zucchini|og|500|g|1.99|17|1.2|3|0.3|200||zucchini|courgette
+aubergine|Aubergine|og|1|st|1.49|25|1|6|0.2|300||eggplant aubergine|auberginen
+brokkoli|Brokkoli|og|500|g|1.99|34|2.8|4|0.4|400||broccoli|broccoli
+blumenkohl|Blumenkohl|og|1|st|2.99|25|1.9|3|0.3|700||cauliflower|
+spinat|Blattspinat (TK)|tk|450|g|1.79|23|2.9|1.5|0.4|||frozen spinach|spinat babyspinat blattspinat spinach
+champignons|Champignons|og|400|g|2.29|22|3.1|1|0.3|20||champignon mushrooms|pilze champignon mushrooms
+lauch|Lauch|og|1|st|1.29|31|1.5|3|0.3|250||leek vegetable|porree
+fruehlingszwiebeln|Frühlingszwiebeln|og|6|st|0.99|32|1.8|5|0.2|20||scallions spring onions|frühlingszwiebel lauchzwiebeln lauchzwiebel
+ingwer|Ingwer|og|100|g|0.99|80|1.8|16|0.8|||ginger root|ginger
+chili|Chilischote|og|2|st|1.29|40|1.9|7|0.4|10||red chili pepper|chilischoten chilli
+salat|Salatherz|og|2|st|1.79|15|1.4|2|0.2|200||romaine lettuce|römersalat salat kopfsalat eisbergsalat
+weisskohl|Weißkohl|og|1000|g|1.99|25|1.3|4.5|0.2|1000||white cabbage|kohl spitzkohl
+avocado|Avocado|og|1|st|1.49|160|2|2|15|150||avocado|avocados
+zitrone|Zitrone|og|1|st|0.69|29|1.1|3|0.3|90||lemon fruit|zitronen zitronensaft lemon
+limette|Limette|og|1|st|0.59|30|0.7|3|0.2|60||lime fruit|limetten limettensaft lime
+apfel|Äpfel|og|1000|g|2.79|52|0.3|12|0.2|150||apples|apfel apple
+petersilie|Petersilie|og|1|st|1.29|36|3|4|0.8|30||parsley|bund petersilie
+basilikum|Basilikum|og|1|st|1.99|23|3|1|0.6|30||basil plant|basil
+koriander|Koriander|og|1|st|1.49|23|2.1|1|0.5|30||coriander leaves|cilantro
+schnittlauch|Schnittlauch|og|1|st|1.29|30|3.3|2|0.7|25||chives|
+hackrind|Rinderhack|ff|500|g|7.49|215|20|0|15|||ground beef|rinderhackfleisch ground beef
+hackgemischt|Gemischtes Hack|ff|500|g|4.99|240|18|0|19|||minced meat|hackfleisch hack
+haehnchen|Hähnchenbrust|ff|400|g|5.49|107|23|0|1.5|200||raw chicken breast|hähnchen hähnchenbrustfilet hühnchen hähnchenfilet chicken pute putenbrust
+haehnchenschenkel|Hähnchenschenkel|ff|1000|g|5.49|190|18|0|13|250||raw chicken legs|hähnchenkeule chicken thighs
+schnitzel|Schweineschnitzel|ff|400|g|4.99|115|22|0|3|150||raw pork cutlet|schnitzelfleisch schweinefleisch
+speck|Speckwürfel|ff|200|g|2.29|280|17|1|24|||bacon cubes lardons|speck bacon guanciale schinkenwürfel pancetta
+kochschinken|Kochschinken|ff|200|g|2.29|110|20|1|3|||cooked ham slices|schinken ham
+bratwurst|Rostbratwürste|ff|300|g|3.99|290|14|1|26|25||nuremberg bratwurst|bratwurst bratwürste nürnberger würstchen
+leberkaese|Leberkäse|ff|300|g|3.49|280|13|1|25|||leberkäse sliced|leberkas fleischkäse
+lachs|Lachsfilet (TK)|tk|250|g|6.49|200|20|0|13|125||raw salmon fillet|lachs lachsfilet salmon
+fischstaebchen|Fischstäbchen (TK)|tk|450|g|3.49|195|13|19|8|30||fish fingers|
+garnelen|Garnelen (TK)|tk|225|g|5.49|80|18|0|1|||raw shrimp peeled|shrimps prawns
+thunfisch|Thunfisch (Dose)|vo|150|g|1.79|110|25|0|1|||canned tuna|tuna
+eier|Eier|ku|10|st|2.99|140|12.5|0.7|10|55||eggs carton|ei egg eggs
+milch|Milch|ku|1000|ml|1.29|64|3.4|4.8|3.5|||milk glass bottle|milk
+butter|Butter|ku|250|g|2.49|740|0.7|0.6|82|||butter stick|
+sahne|Sahne|ku|200|ml|1.29|290|2.4|3.2|30|||cream pitcher|schlagsahne kochsahne cream
+schmand|Schmand|ku|200|g|1.19|240|2.5|3|24|||sour cream|saure sahne creme fraiche crème fraîche
+joghurt|Naturjoghurt|ku|500|g|1.39|65|3.8|4.5|3.5|||plain yogurt bowl|joghurt griechischer joghurt
+quark|Magerquark|ku|500|g|1.79|67|12|4|0.2|||quark cheese|speisequark skyr
+frischkaese|Frischkäse|ku|200|g|1.59|250|5.5|4|24|||cream cheese|cream cheese
+kaese|Reibekäse|ku|200|g|2.29|370|25|1|29|||grated cheese|gouda emmentaler käse cheddar cheese
+bergkaese|Bergkäse|ku|200|g|3.99|400|28|0|32|||Bergkäse|
+mozzarella|Mozzarella|ku|125|g|1.29|250|18|1|19|125||mozzarella cheese ball|
+parmesan|Hartkäse gerieben|ku|100|g|2.29|400|33|1|29|||parmesan cheese|parmesan grana padano pecorino
+feta|Hirtenkäse|ku|200|g|2.29|260|17|1|21|200||feta cheese|feta fetakäse schafskäse
+halloumi|Grillkäse|ku|200|g|3.29|320|21|2|25|||halloumi cheese|halloumi
+tofu|Tofu|ku|400|g|2.79|130|14|2|8|200||tofu block|räuchertofu
+spaetzle|Frische Spätzle|ku|500|g|2.49|165|6|29|2|||spätzle|spätzle
+gnocchi|Gnocchi|ku|500|g|1.79|160|4|34|0.5|||gnocchi raw|
+schupfnudeln|Schupfnudeln|ku|500|g|1.99|160|4|32|1|||schupfnudeln|
+tortellini|Tortellini|ku|500|g|2.99|270|10|42|7|||tortellini|
+pizzateig|Pizzateig|ku|400|g|2.29|270|8|49|4|||pizza dough|flammkuchenteig hefeteig
+blaetterteig|Blätterteig|ku|275|g|1.79|380|5.5|36|24|||puff pastry dough|
+nudeln|Nudeln|vo|500|g|1.29|355|12|72|1.5|||penne pasta dry|pasta penne fusilli rigatoni makkaroni
+spaghetti|Spaghetti|vo|500|g|1.29|355|12|72|1.5|||spaghetti dry|linguine tagliatelle bandnudeln
+lasagneplatten|Lasagneplatten|vo|250|g|1.59|355|12|72|1.5|||lasagna sheets dry|
+reis|Reis|vo|1000|g|2.49|350|7|78|0.7|||white rice grains|basmatireis jasminreis rice basmati
+couscous|Couscous|vo|500|g|1.99|355|12|72|1|||couscous dry|
+linsen|Rote Linsen|vo|500|g|2.29|330|24|50|2|||red lentils|linsen lentils
+tellerlinsen|Linsen (Dose)|vo|530|g|1.29|85|6|12|0.5|||lentils cooked|
+kichererbsen|Kichererbsen (Dose)|vo|240|g|0.99|120|7|16|2.5|||chickpeas|chickpeas
+kidneybohnen|Kidneybohnen (Dose)|vo|255|g|0.99|105|8|14|0.6|||kidney beans|bohnen kidney
+mais|Mais (Dose)|vo|285|g|1.29|85|3|16|1.2|||sweet corn canned|corn
+tomatendose|Gehackte Tomaten|vo|400|g|0.99|22|1.2|3.5|0.2|||canned tomatoes|dosentomaten passierte tomaten passata stückige tomaten
+tomatenmark|Tomatenmark|vo|200|g|0.99|85|4.5|15|0.5|||tomato paste|
+kokosmilch|Kokosmilch|vo|400|ml|1.79|180|1.7|2.5|18|||coconut milk|coconut
+erdnussbutter|Erdnussmus|vo|350|g|2.99|620|26|13|50|||peanut butter|erdnussbutter peanut
+wraps|Weizen-Tortillas|br|6|st|1.99|310|8|52|7|62||flour tortillas|wrap tortilla tortillas
+fladenbrot|Fladenbrot|br|1|st|1.99|260|9|50|2|400||turkish pide bread|pita
+burgerbroetchen|Burgerbrötchen|br|4|st|1.79|280|9|48|5|60||hamburger buns|burger buns brioche
+brot|Bauernbrot|br|500|g|2.49|230|7|45|1.2|50||rye bread loaf|brot baguette
+toast|Toastbrot|br|500|g|1.49|260|8|48|3.5|25||toast bread sliced|toast
+knoedel|Semmelknödel|vo|6|st|2.29|150|5|27|2|100||semmelknödel|knödel
+semmelbroesel|Semmelbrösel|vo|400|g|1.19|360|11|72|2|||breadcrumbs|paniermehl panko
+mehl|Mehl|vo|1000|g|0.99|345|10|72|1|||wheat flour|weizenmehl flour
+ramen|Mie-Nudeln|vo|250|g|1.49|350|11|71|1.5|||dried noodles asian|mie eiernudeln ramennudeln udon reisnudeln
+sauerkraut|Sauerkraut|vo|500|g|1.29|20|1.5|2|0.2|||sauerkraut|
+erbsen|Erbsen (TK)|tk|450|g|1.99|80|6|11|0.5|||green peas frozen|erbse peas
+pommes|Pommes (TK)|tk|1000|g|2.79|150|2.5|24|5|||french fries frozen|
+wokgemuese|Wokgemüse (TK)|tk|600|g|2.79|40|2|6|0.5|||stir fry vegetables mix|asiagemüse
+oliven|Oliven|vo|150|g|1.79|200|1.3|2|20|||olives|
+pesto|Basilikumpesto|vo|190|g|2.49|430|5|7|42|||pesto genovese jar|pesto
+currypaste|Currypaste|vo|100|g|2.29|120|2.5|14|5|||red curry paste|rote currypaste
+sojasauce|Sojasauce|gw|150|ml|1.79|60|8|6|0||x|soy sauce|soy sauce
+olivenoel|Olivenöl|gw|500|ml|6.99|880|0|0|100||x|olive oil bottle|öl oil
+rapsoel|Rapsöl|gw|1000|ml|2.49|880|0|0|100||x|rapeseed oil|pflanzenöl sonnenblumenöl bratöl
+essig|Essig|gw|500|ml|1.49|20|0|0.5|0||x|vinegar bottle|balsamico weißweinessig
+senf|Senf|gw|200|ml|1.19|90|6|6|4||x|mustard jar|
+honig|Honig|gw|500|g|4.99|320|0.4|80|0||x|honey jar|
+bruehe|Gemüsebrühe|gw|120|g|2.49|200|8|30|5||x|bouillon powder|brühe gemüsebrühpulver hühnerbrühe
+paprikapulver|Paprikapulver|gw|50|g|1.49|280|14|34|13||x|paprika powder|
+curry|Currypulver|gw|40|g|1.49|325|14|56|14||x|curry powder|
+kreuzkuemmel|Kreuzkümmel|gw|40|g|1.79|375|18|34|22||x|cumin seeds|cumin
+oregano|Oregano|gw|10|g|1.29|265|9|26|4||x|dried oregano|italienische kräuter kräuter
+roestzwiebeln|Röstzwiebeln|vo|150|g|1.29|590|6|40|44|||crispy fried onions|
+ketchup|Ketchup|vo|500|ml|1.99|100|1.2|23|0.1||x|ketchup bottle|
+mayo|Mayonnaise|vo|250|ml|1.79|700|1|2|76||x|mayonnaise|mayo
+zucker|Zucker|gw|1000|g|1.29|400|0|100|0||x|sugar granulated|
+staerke|Speisestärke|gw|400|g|1.29|350|0.3|86|0.1||x|corn starch|stärke
+salz|Salz|gw|500|g|0.49|0|0|0|0||x|table salt|
+pfeffer|Pfeffer|gw|50|g|1.99|250|10|40|3||x|black pepper|

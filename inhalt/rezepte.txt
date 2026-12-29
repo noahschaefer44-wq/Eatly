@@ -1,0 +1,414 @@
+# id|Titel|Minuten|Tags|Geräte|Bildsuche   (Mengen für 2, {n} = Timer in Minuten)
+carbonara|Spaghetti Carbonara|20|schnell,mittelmeer|herd|spaghetti carbonara
+spaghetti 250, speck 100, eier 3, parmesan 60, pfeffer 2, salz 5
+Einen großen Topf Salzwasser aufkochen und die Spaghetti bissfest kochen. {9}
+Speck ohne Öl in der Pfanne knusprig auslassen, dann vom Herd ziehen. {6}
+Eier mit dem Hartkäse und viel Pfeffer verquirlen.
+Eine Tasse Nudelwasser aufheben, Nudeln abgießen und in die Pfanne geben. Der Herd bleibt aus.
+Eier-Käse-Mischung unterheben und so viel Nudelwasser dazugeben, dass es cremig wird, ohne zu stocken.
+---
+bolognese|Spaghetti Bolognese|45|wohlfuehl,eiweiss|herd|spaghetti bolognese
+spaghetti 250, hackgemischt 300, zwiebeln 90, knoblauch 1, karotten 80, tomatendose 400, tomatenmark 30, oregano 2, olivenoel 15, salz 5
+Zwiebel, Knoblauch und Karotte sehr fein würfeln.
+Hack im heißen Öl krümelig braten, bis es richtig braun ist. {8}
+Gemüse und Tomatenmark dazu, kurz mitrösten. {3}
+Tomaten und Oregano einrühren und bei kleiner Hitze köcheln lassen. {25}
+Währenddessen die Spaghetti in Salzwasser kochen. {9}
+Abschmecken und mit den Nudeln mischen.
+---
+aglio|Spaghetti Aglio e Olio|15|schnell,mittelmeer,veggie|herd|spaghetti aglio e olio
+spaghetti 250, knoblauch 4, chili 1, olivenoel 60, petersilie 0.5, parmesan 30, salz 5
+Spaghetti in Salzwasser kochen. {9}
+Knoblauch in feine Scheiben, Chili in Ringe schneiden.
+Beides im Öl bei kleiner Hitze ziehen lassen. Der Knoblauch soll nur hellgolden werden, sonst wird er bitter. {4}
+Nudeln tropfnass in die Pfanne geben, einen Schluck Nudelwasser dazu und schwenken.
+Mit Petersilie und Hartkäse servieren.
+---
+fetapasta|Ofen-Feta-Pasta|35|mittelmeer,veggie,wohlfuehl|herd+ofen/airfryer|baked feta pasta
+nudeln 250, feta 200, kirschtomaten 500, knoblauch 2, olivenoel 40, oregano 2, basilikum 0.5, salz 5
+Ofen auf 200 °C vorheizen, die Heißluftfritteuse auf 180 °C.
+Tomaten, Knoblauch, Öl und Oregano in einer Form mischen, den Käse in die Mitte setzen.
+Backen, bis die Tomaten platzen. {25}
+Nudeln in Salzwasser kochen, eine Tasse Wasser aufheben. {10}
+Käse und Tomaten mit einer Gabel zerdrücken, Nudeln und etwas Nudelwasser unterrühren.
+---
+pestopasta|Pesto-Nudeln mit Tomaten|15|schnell,mittelmeer,veggie|herd|pasta pesto cherry tomatoes
+nudeln 250, pesto 95, kirschtomaten 250, mozzarella 125, salz 5
+Nudeln in Salzwasser kochen und eine halbe Tasse Wasser aufheben. {10}
+Tomaten halbieren, Mozzarella zupfen.
+Nudeln mit Pesto und etwas Nudelwasser verrühren.
+Tomaten und Mozzarella unterheben.
+---
+thunfischpasta|Thunfisch-Tomaten-Nudeln|20|schnell,eiweiss,mittelmeer|herd|pasta with tuna tomato sauce
+nudeln 250, thunfisch 150, tomatendose 400, zwiebeln 90, knoblauch 1, oliven 40, olivenoel 15, salz 5
+Nudeln in Salzwasser kochen. {10}
+Zwiebel und Knoblauch würfeln und im Öl glasig braten. {4}
+Tomaten dazugeben und einkochen lassen. {8}
+Abgetropften Thunfisch und Oliven unterheben, mit den Nudeln mischen.
+---
+lasagne|Lasagne|75|wohlfuehl|herd+ofen|lasagna plate
+lasagneplatten 160, hackgemischt 350, tomatendose 800, zwiebeln 90, karotten 80, milch 350, butter 30, mehl 30, kaese 120, oregano 2, salz 5
+Zwiebel und Karotte würfeln und mit dem Hack kräftig anbraten. {10}
+Tomaten und Oregano dazu und köcheln lassen. {15}
+Butter schmelzen, Mehl einrühren, Milch nach und nach mit dem Schneebesen unterrühren und kurz köcheln lassen. {5}
+Ofen auf 180 °C vorheizen.
+Abwechselnd Hacksauce, Platten und weiße Sauce schichten, oben weiße Sauce und Käse.
+Backen, bis die Kruste braun ist. {35}
+Vor dem Anschneiden stehen lassen. {10}
+---
+gnocchipfanne|Knusprige Gnocchi mit Spinat|20|schnell,veggie,wohlfuehl|herd|gnocchi spinach
+gnocchi 500, spinat 225, frischkaese 100, kirschtomaten 125, knoblauch 1, rapsoel 20, parmesan 30, salz 3
+Gnocchi ohne Vorkochen im heißen Öl goldbraun braten und herausnehmen. {8}
+Knoblauch kurz anbraten, Spinat dazugeben und auftauen lassen. {6}
+Frischkäse und einen Schluck Wasser einrühren.
+Tomaten und Gnocchi unterheben und mit Hartkäse bestreuen.
+---
+tortellini|Tortellini alla Panna|15|schnell,wohlfuehl|herd|tortellini panna
+tortellini 500, kochschinken 100, sahne 200, erbsen 100, parmesan 30, salz 5, pfeffer 1
+Schinken in Streifen schneiden und kurz anbraten. {3}
+Sahne und Erbsen dazu und sämig einköcheln. {6}
+Tortellini nach Packung in Salzwasser ziehen lassen. {3}
+Alles mischen, mit Hartkäse und Pfeffer abschmecken.
+---
+margherita|Pizza Margherita|30|liefer,mittelmeer,veggie|ofen|pizza margherita
+pizzateig 400, tomatendose 200, mozzarella 250, basilikum 0.5, olivenoel 10, oregano 2, salz 2
+Ofen mit Blech auf 250 °C vorheizen. {15}
+Tomaten mit Oregano und Salz verrühren.
+Teig ausrollen, dünn bestreichen, Mozzarella darauf zupfen.
+Auf das heiße Blech ziehen und backen, bis der Rand Farbe hat. {10}
+Mit Basilikum und Öl fertig machen.
+---
+flammkuchen|Flammkuchen mit Speck|30|liefer,schnell|ofen|flammkuchen
+pizzateig 400, schmand 200, speck 100, zwiebeln 150, pfeffer 1, salz 2
+Ofen auf 250 °C vorheizen. {15}
+Zwiebeln in sehr feine Ringe schneiden.
+Teig so dünn wie möglich ausrollen und mit Schmand bestreichen.
+Zwiebeln und Speck verteilen, pfeffern.
+Backen, bis die Ränder dunkel werden. {11}
+---
+burger|Cheeseburger mit Pommes|35|liefer,eiweiss|herd+ofen/airfryer|cheeseburger fries
+hackrind 300, burgerbroetchen 2, kaese 50, tomaten 90, salat 0.5, zwiebeln 45, pommes 400, ketchup 30, mayo 20, salz 4, pfeffer 1
+Pommes nach Packung im Ofen oder in der Heißluftfritteuse knusprig machen. {22}
+Hack zu zwei flachen Pattys formen, etwas größer als das Brötchen. Erst jetzt salzen.
+Pattys bei starker Hitze braten und nur einmal wenden. Hack muss innen durch sein. {8}
+Käse auflegen und schmelzen lassen, Brötchen kurz anrösten.
+Mit Sauce, Salat, Tomate und Zwiebel stapeln.
+---
+doener|Döner-Bowl mit Hähnchen|30|liefer,eiweiss,leicht|herd|chicken doner plate salad
+haehnchen 400, joghurt 200, gurke 0.5, tomaten 180, weisskohl 200, rotezwiebeln 90, knoblauch 1, paprikapulver 6, kreuzkuemmel 3, reis 150, rapsoel 15, essig 15, salz 5
+Reis nach Packung kochen. {12}
+Hähnchen in dünne Streifen schneiden und mit Öl, Paprika, Kreuzkümmel und Salz mischen.
+Kohl hobeln und mit Essig und Salz weich kneten.
+Joghurt mit geriebenem Knoblauch und Salz verrühren.
+Hähnchen portionsweise scharf braten, bis es durch ist. {8}
+Alles in Schüsseln anrichten und mit Joghurtsauce übergießen.
+---
+butterchicken|Butter Chicken|40|liefer,wohlfuehl,eiweiss|herd|butter chicken
+haehnchen 400, joghurt 100, tomatendose 400, sahne 100, butter 30, zwiebeln 90, knoblauch 2, ingwer 15, curry 8, paprikapulver 4, reis 160, salz 5
+Hähnchen würfeln und mit Joghurt, der Hälfte vom Curry und Salz mischen. {10}
+Reis kochen. {12}
+Hähnchen in der halben Butter anbraten und herausnehmen. {6}
+Zwiebel, Knoblauch und Ingwer in der Pfanne weich braten, restliche Gewürze kurz mitrösten. {5}
+Tomaten dazu und einkochen. {8}
+Sahne, übrige Butter und Hähnchen unterrühren und ziehen lassen, bis das Fleisch durch ist. {6}
+---
+currykokos|Rotes Kokos-Curry|25|asiatisch,schnell,eiweiss|herd|thai red curry chicken
+haehnchen 300, kokosmilch 400, currypaste 40, paprika 1, brokkoli 250, reis 160, sojasauce 15, limette 0.5, rapsoel 10
+Reis kochen. {12}
+Hähnchen, Paprika und Brokkoli mundgerecht schneiden.
+Currypaste im Öl anrösten, bis sie duftet. {2}
+Kokosmilch einrühren und aufkochen.
+Hähnchen und Gemüse darin garen, bis das Fleisch durch ist. {10}
+Mit Sojasauce und Limette abschmecken.
+---
+eierreis|Gebratener Reis mit Ei|25|asiatisch,schnell,veggie|herd|egg fried rice
+reis 180, eier 4, erbsen 150, karotten 80, fruehlingszwiebeln 3, sojasauce 40, knoblauch 1, rapsoel 25
+Reis kochen und auf einem Teller ausdampfen lassen. Reis vom Vortag aus dem Kühlschrank geht noch besser. {12}
+Eier in der heißen Pfanne stocken lassen, zerteilen und herausnehmen. {2}
+Karotten klein würfeln und mit Knoblauch und Erbsen braten. {5}
+Reis dazu und ohne viel Rühren braten, bis er etwas röstet. {5}
+Ei, Sojasauce und Frühlingszwiebeln unterheben.
+---
+bratnudeln|Bratnudeln wie vom Imbiss|20|asiatisch,liefer,schnell|herd|chow mein
+ramen 250, wokgemuese 400, eier 2, sojasauce 50, knoblauch 1, ingwer 10, zucker 5, rapsoel 25
+Nudeln nach Packung garen und kalt abspülen. {4}
+Sojasauce mit Zucker verrühren.
+Gemüse bei großer Hitze braten, bis das Wasser weg ist. {7}
+Eier dazuschlagen und stocken lassen. {2}
+Nudeln, Knoblauch, Ingwer und Sauce dazu und kräftig braten. {4}
+---
+erdnussnudeln|Erdnuss-Nudeln|15|asiatisch,schnell,veggie|herd|peanut noodles
+ramen 250, erdnussbutter 80, sojasauce 40, limette 1, honig 10, knoblauch 1, gurke 0.5, fruehlingszwiebeln 2, chili 0.5
+Nudeln nach Packung kochen und eine Tasse Wasser aufheben. {4}
+Erdnussmus mit Sojasauce, Limettensaft, Honig, Knoblauch und etwas Nudelwasser glatt rühren.
+Gurke in Stifte, Frühlingszwiebeln und Chili in Ringe schneiden.
+Nudeln in der Sauce schwenken und belegen.
+---
+ramen|Blitz-Ramen mit Ei|25|asiatisch,wohlfuehl|herd|ramen bowl egg
+ramen 200, eier 2, champignons 200, spinat 100, fruehlingszwiebeln 2, knoblauch 2, ingwer 15, sojasauce 50, bruehe 15, rapsoel 10
+Eier wachsweich kochen, abschrecken und schälen. {7}
+Knoblauch, Ingwer und Pilze im Öl anbraten. {5}
+Mit 1 Liter Wasser aufgießen, Brühe und Sojasauce dazu und köcheln lassen. {8}
+Spinat in der Brühe auftauen, Nudeln darin garen. {4}
+In Schüsseln füllen, Ei halbieren und mit Frühlingszwiebeln belegen.
+---
+teriyakilachs|Teriyaki-Lachs mit Brokkoli|25|asiatisch,eiweiss,leicht|herd|teriyaki salmon rice
+lachs 250, brokkoli 400, reis 160, sojasauce 50, honig 25, knoblauch 1, ingwer 10, staerke 5, rapsoel 10
+Lachs auftauen und trocken tupfen. Reis kochen. {12}
+Sojasauce, Honig, Knoblauch, Ingwer, Stärke und etwas Wasser verrühren.
+Brokkoli in Röschen in wenig Wasser mit Deckel dämpfen. {5}
+Lachs auf der Hautseite braten, dann wenden. {7}
+Sauce angießen und dick einkochen, den Lachs darin wenden. {2}
+---
+tofupfanne|Knuspertofu mit Gemüse|25|asiatisch,veggie,leicht,eiweiss|herd|crispy tofu stir fry vegetables
+tofu 400, wokgemuese 400, staerke 25, sojasauce 40, honig 15, knoblauch 1, reis 150, rapsoel 30
+Reis kochen. {12}
+Tofu ausdrücken, würfeln und in Stärke wälzen.
+Tofu im Öl rundum knusprig braten und herausnehmen. {8}
+Gemüse scharf anbraten. {6}
+Sojasauce, Honig und Knoblauch dazu, Tofu unterheben und sofort essen.
+---
+garnelenpfanne|Knoblauch-Garnelen mit Brot|15|schnell,mittelmeer,eiweiss|herd|gambas al ajillo
+garnelen 225, knoblauch 4, chili 1, olivenoel 50, petersilie 0.5, zitrone 0.5, brot 250, salz 3
+Garnelen auftauen und gut trocken tupfen.
+Knoblauch in Scheiben mit Chili im Öl langsam erhitzen. {3}
+Garnelen dazu und braten, bis sie rundum rosa sind. {4}
+Zitrone und Petersilie darüber, mit Brot auftunken.
+---
+shakshuka|Shakshuka|25|schnell,veggie,mittelmeer,leicht|herd|shakshuka
+eier 4, tomatendose 400, paprika 1, zwiebeln 90, knoblauch 2, kreuzkuemmel 3, paprikapulver 4, olivenoel 20, fladenbrot 0.5, feta 100, salz 3
+Zwiebel und Paprika würfeln und im Öl weich braten. {7}
+Knoblauch und Gewürze kurz mitrösten. {1}
+Tomaten dazu und dick einkochen. {8}
+Vier Mulden drücken, Eier hineinschlagen und mit Deckel stocken lassen. {6}
+Käse darüber krümeln und mit Fladenbrot essen.
+---
+griechischerteller|Griechischer Bauernsalat|15|schnell,leicht,mittelmeer,veggie||greek salad
+feta 200, gurke 1, tomaten 250, rotezwiebeln 45, oliven 60, paprika 1, olivenoel 30, essig 15, oregano 2, fladenbrot 0.5, salz 2
+Gemüse grob schneiden, Zwiebel in feine Ringe.
+Mit Oliven, Öl, Essig, Oregano und Salz mischen.
+Hirtenkäse im Stück oben auflegen, mit Oregano und etwas Öl beträufeln.
+Mit Fladenbrot essen.
+---
+ofengemuese|Ofengemüse mit Feta|45|leicht,veggie,mittelmeer|ofen/airfryer|roasted vegetables feta
+kartoffeln 500, zucchini 200, paprika 1, rotezwiebeln 90, feta 200, olivenoel 35, oregano 3, joghurt 150, knoblauch 1, salz 4
+Ofen auf 200 °C vorheizen, die Heißluftfritteuse auf 190 °C.
+Kartoffeln in Spalten schneiden, mit Öl, Oregano und Salz mischen und vorbacken. {15}
+Restliches Gemüse grob schneiden, dazugeben, Käse darüber und weiterbacken. {25}
+Joghurt mit Knoblauch und Salz als Dip verrühren.
+---
+ofenlachs|Zitronenlachs vom Blech|30|leicht,eiweiss,mittelmeer|ofen|baked salmon lemon potatoes
+lachs 250, kartoffeln 500, zucchini 200, zitrone 1, olivenoel 25, knoblauch 1, salz 4, pfeffer 1
+Ofen auf 200 °C vorheizen. Kartoffeln klein würfeln und mit Öl und Salz vorbacken. {15}
+Zucchini in Scheiben dazugeben.
+Lachs auflegen, mit Knoblauch, Zitrone und Pfeffer würzen.
+Fertig backen, bis der Lachs sich leicht zerteilen lässt. {13}
+---
+couscoussalat|Couscous-Salat mit Kichererbsen|20|schnell,leicht,veggie,mittelmeer|herd/mikro|couscous salad chickpeas
+couscous 180, kichererbsen 240, gurke 0.5, tomaten 180, petersilie 1, zitrone 1, feta 100, olivenoel 30, bruehe 5, salz 2
+Couscous mit 200 ml kochender Brühe übergießen und abgedeckt quellen lassen. {8}
+Gurke und Tomaten klein würfeln, Petersilie hacken.
+Kichererbsen abspülen.
+Alles mit Zitrone, Öl und Käse mischen.
+---
+linsendal|Rotes Linsen-Dal|30|veggie,leicht,wohlfuehl,asiatisch|herd|dal red lentil curry
+linsen 200, kokosmilch 200, tomatendose 400, zwiebeln 90, knoblauch 2, ingwer 15, curry 8, kreuzkuemmel 3, reis 140, rapsoel 15, salz 4
+Zwiebel, Knoblauch und Ingwer würfeln und im Öl braten. {5}
+Gewürze dazu und kurz rösten. {1}
+Linsen, Tomaten, Kokosmilch und 300 ml Wasser dazu und köcheln lassen. {18}
+Reis kochen. {12}
+Kräftig salzen und mit Reis servieren.
+---
+chili|Chili con Carne|45|wohlfuehl,eiweiss|herd|chili con carne bowl
+hackrind 300, kidneybohnen 255, mais 140, tomatendose 400, paprika 1, zwiebeln 90, knoblauch 2, kreuzkuemmel 4, paprikapulver 5, chili 1, reis 140, rapsoel 10, salz 5
+Hack im Öl braun braten. {7}
+Zwiebel, Paprika, Knoblauch und Chili dazu. {5}
+Gewürze einrühren, Tomaten angießen und köcheln lassen. {20}
+Bohnen und Mais abgießen, dazugeben und erhitzen. {5}
+Reis kochen. {12}
+---
+burrito|Burrito mit Hack und Bohnen|30|liefer,eiweiss|herd|burrito beef beans
+wraps 4, hackrind 250, kidneybohnen 255, reis 80, kaese 60, salat 0.5, tomaten 90, schmand 80, kreuzkuemmel 3, paprikapulver 3, rapsoel 10, salz 4
+Reis kochen. {12}
+Hack im Öl braten, würzen, Bohnen dazugeben und leicht zerdrücken. {10}
+Wraps in der trockenen Pfanne kurz erwärmen.
+Mit Reis, Hack, Käse, Salat, Tomate und Schmand füllen und fest einrollen.
+Mit der Naht nach unten kurz anbraten, damit alles hält. {3}
+---
+quesadilla|Hähnchen-Quesadillas|25|schnell,liefer,eiweiss|herd|chicken quesadilla
+wraps 4, haehnchen 200, kaese 150, mais 140, paprika 1, schmand 80, paprikapulver 3, rapsoel 10, salz 2
+Hähnchen und Paprika klein würfeln und mit Paprikapulver durchbraten. {8}
+Mais unterrühren.
+Zwei Wraps belegen, mit Käse bestreuen und je einen Wrap darauflegen.
+In der Pfanne von beiden Seiten knusprig braten. {6}
+In Ecken schneiden und in Schmand dippen.
+---
+suesskartoffelbowl|Süßkartoffel-Bowl|40|leicht,veggie|ofen/airfryer|buddha bowl sweet potato chickpeas
+suesskartoffel 500, kichererbsen 240, avocado 1, salat 1, joghurt 100, zitrone 0.5, paprikapulver 4, olivenoel 25, salz 3
+Ofen auf 200 °C vorheizen, die Heißluftfritteuse auf 190 °C.
+Süßkartoffeln würfeln, Kichererbsen abtropfen, beides mit Öl, Paprika und Salz mischen.
+Rösten, zwischendurch einmal wenden. {28}
+Joghurt mit Zitrone und Salz verrühren.
+Salat, Avocado und Ofengemüse anrichten und Sauce darüber geben.
+---
+kaesespaetzle|Kässpatzen|30|bayerisch,wohlfuehl,veggie|herd|käsespätzle
+spaetzle 500, bergkaese 150, kaese 50, zwiebeln 270, butter 30, schnittlauch 0.5, salz 2, pfeffer 1
+Zwiebeln in Ringe schneiden und in der Butter langsam dunkelgolden schmoren. {18}
+Bergkäse reiben.
+Spätzle in einer zweiten Pfanne mit einem Schluck Wasser erhitzen. {5}
+Käse lagenweise unterheben, bis er Fäden zieht.
+Mit Zwiebeln, Schnittlauch und Pfeffer servieren.
+---
+schnitzel|Schnitzel mit Kartoffelsalat|50|bayerisch,wohlfuehl,eiweiss|herd|schnitzel kartoffelsalat
+schnitzel 300, kartoffeln 600, eier 1, mehl 30, semmelbroesel 70, zwiebeln 45, bruehe 5, essig 25, senf 10, rapsoel 120, schnittlauch 0.5, zitrone 0.5, salz 5
+Kartoffeln mit Schale weich kochen. {25}
+Heiße Brühe mit Essig, Senf und Zwiebelwürfeln verrühren.
+Kartoffeln pellen, in Scheiben in die Brühe geben, etwas Öl dazu und ziehen lassen. {15}
+Schnitzel dünn klopfen, salzen, in Mehl, Ei und Bröseln wenden.
+In reichlich heißem Öl schwimmend goldbraun braten. {6}
+Mit Zitrone servieren.
+---
+leberkas|Leberkäs mit Spiegelei|20|bayerisch,schnell|herd|leberkäse spiegelei
+leberkaese 300, eier 2, kartoffeln 500, zwiebeln 90, senf 20, rapsoel 25, salz 3
+Kartoffeln in dünne Scheiben schneiden und im Öl mit Deckel braten. {12}
+Zwiebeln dazu und offen knusprig weiterbraten. {5}
+Leberkäs in einer zweiten Pfanne von beiden Seiten bräunen. {5}
+Spiegeleier braten und auf den Leberkäs setzen. {3}
+Mit Senf servieren.
+---
+bratwurst|Rostbratwürste mit Sauerkraut|25|bayerisch,schnell|herd|nürnberger rostbratwurst sauerkraut
+bratwurst 300, sauerkraut 500, zwiebeln 90, apfel 150, brot 200, senf 20, rapsoel 15, bruehe 3, zucker 4
+Zwiebel und Apfel würfeln und im halben Öl anschwitzen. {4}
+Sauerkraut mit etwas Brühe und Zucker dazu und schmoren. {15}
+Würste langsam rundum braun braten. {9}
+Mit Brot und Senf servieren.
+---
+schwammerl|Rahmschwammerl mit Semmelknödeln|30|bayerisch,wohlfuehl,veggie|herd|rahmschwammerl semmelknödel
+champignons 400, knoedel 4, sahne 200, zwiebeln 90, butter 20, mehl 8, bruehe 5, petersilie 0.5, salz 3, pfeffer 1
+Knödel nach Packung in Salzwasser ziehen lassen. {18}
+Pilze in Scheiben schneiden und ohne Salz scharf anbraten. {7}
+Zwiebel und Butter dazu. {3}
+Mit Mehl bestäuben, 100 ml Brühe und Sahne angießen und sämig köcheln. {5}
+Mit Petersilie und Pfeffer abschmecken.
+---
+linsenspaetzle|Linsen mit Spätzle|25|wohlfuehl,schnell|herd|linsen mit spätzle
+tellerlinsen 530, spaetzle 400, speck 80, zwiebeln 90, karotten 80, tomatenmark 15, essig 20, senf 5, bruehe 4, salz 2
+Speck auslassen, Zwiebel und Karotte fein gewürfelt mitbraten. {7}
+Tomatenmark kurz rösten, 150 ml Brühe angießen.
+Linsen samt Flüssigkeit dazu und köcheln lassen. {10}
+Spätzle in heißem Wasser oder in der Pfanne erwärmen. {4}
+Linsen mit Essig und Senf kräftig abschmecken.
+---
+krautschupfnudeln|Schupfnudeln mit Kraut und Speck|20|bayerisch,schnell,wohlfuehl|herd|schupfnudeln sauerkraut
+schupfnudeln 500, sauerkraut 300, speck 100, zwiebeln 90, rapsoel 15, pfeffer 1
+Schupfnudeln im Öl rundum goldbraun braten und herausnehmen. {8}
+Speck und Zwiebel in derselben Pfanne braten. {5}
+Ausgedrücktes Kraut dazu und leicht bräunen. {6}
+Schupfnudeln unterheben und pfeffern.
+---
+fleischpflanzerl|Fleischpflanzerl mit Kartoffelbrei|40|bayerisch,wohlfuehl,eiweiss|herd|frikadellen kartoffelpüree
+hackgemischt 350, kartoffeln 600, eier 1, semmelbroesel 40, zwiebeln 90, senf 10, milch 120, butter 25, rapsoel 25, salz 6, pfeffer 1
+Kartoffeln schälen, würfeln und in Salzwasser weich kochen. {18}
+Hack mit Ei, Bröseln, feiner Zwiebel, Senf, Salz und Pfeffer verkneten.
+Sechs flache Pflanzerl formen und bei mittlerer Hitze durchbraten. {12}
+Kartoffeln abgießen und mit heißer Milch und Butter stampfen.
+---
+kartoffelsuppe|Kartoffelsuppe mit Würstel|35|wohlfuehl,bayerisch|herd+mixer|kartoffelsuppe würstchen
+kartoffeln 600, karotten 160, lauch 1, bratwurst 150, sahne 50, bruehe 12, butter 15, salz 3, pfeffer 1
+Kartoffeln, Karotten und Lauch klein schneiden und in Butter anschwitzen. {5}
+Mit 900 ml Wasser und Brühe aufgießen und weich kochen. {18}
+Würstel in Scheiben braten. {6}
+Suppe pürieren, Sahne einrühren und abschmecken.
+Mit Würsteln servieren.
+---
+karottensuppe|Karotten-Ingwer-Suppe|30|leicht,veggie,wohlfuehl|herd+mixer|carrot ginger soup
+karotten 600, ingwer 25, zwiebeln 90, kokosmilch 200, bruehe 10, limette 0.5, brot 150, rapsoel 10, salz 3
+Zwiebel, Ingwer und Karotten würfeln und im Öl anschwitzen. {5}
+700 ml Wasser und Brühe dazu und weich kochen. {17}
+Kokosmilch angießen und sehr fein pürieren.
+Mit Limette und Salz abschmecken, Brot dazu.
+---
+kaeselauch|Käse-Lauch-Suppe|30|wohlfuehl,schnell|herd|käse lauch suppe hackfleisch
+hackgemischt 250, lauch 2, frischkaese 200, kaese 50, bruehe 10, rapsoel 10, brot 150, pfeffer 1
+Hack im Öl krümelig braten. {6}
+Lauch in Ringen dazu und mitbraten. {4}
+700 ml Wasser und Brühe angießen und köcheln lassen. {10}
+Frischkäse und Käse einrühren, bis alles geschmolzen ist. Nicht mehr kochen.
+Mit Brot servieren.
+---
+ofenhaehnchen|Paprika-Hähnchen vom Blech|60|wohlfuehl,eiweiss|ofen|roast chicken legs potatoes
+haehnchenschenkel 600, kartoffeln 700, paprikapulver 8, knoblauch 3, zwiebeln 180, olivenoel 30, honig 8, salz 7
+Ofen auf 200 °C vorheizen.
+Kartoffeln und Zwiebeln in Spalten schneiden, mit Öl und Salz aufs Blech geben.
+Schenkel mit Öl, Paprika, Knoblauch, Honig und Salz einreiben und darauflegen.
+Backen, bis die Haut kross ist und klarer Saft austritt. {48}
+---
+chickennuggets|Knusperhähnchen mit Pommes|35|liefer,eiweiss|ofen/airfryer|chicken nuggets fries
+haehnchen 400, eier 1, semmelbroesel 80, mehl 30, pommes 400, paprikapulver 4, joghurt 100, senf 10, honig 10, rapsoel 20, salz 5
+Ofen auf 200 °C vorheizen, die Heißluftfritteuse auf 190 °C.
+Hähnchen in Stücke schneiden, mit Salz und Paprika würzen.
+In Mehl, Ei und Bröseln wenden und mit etwas Öl beträufeln.
+Pommes und Hähnchen backen, nach der Hälfte wenden. Das Fleisch muss durch sein. {22}
+Joghurt, Senf und Honig zum Dip verrühren.
+---
+fischstaebchen|Fischstäbchen mit Rahmspinat|30|schnell,wohlfuehl|herd+ofen/airfryer/herd|fischstäbchen spinat kartoffelpüree
+fischstaebchen 300, spinat 450, kartoffeln 500, sahne 80, butter 15, zwiebeln 45, salz 4
+Kartoffeln schälen und in Salzwasser kochen. {18}
+Fischstäbchen im Ofen, in der Heißluftfritteuse oder in der Pfanne knusprig machen. {12}
+Zwiebel in Butter anschwitzen, Spinat darin auftauen. {8}
+Sahne dazu, salzen und kurz köcheln lassen. {3}
+---
+omelett|Pilz-Käse-Omelett|15|schnell,leicht,eiweiss,veggie|herd|mushroom omelette
+eier 6, champignons 200, kaese 60, schnittlauch 0.5, butter 20, brot 150, salz 2, pfeffer 1
+Pilze in Scheiben scharf anbraten und herausnehmen. {5}
+Eier mit Salz und Pfeffer verquirlen.
+Butter in der Pfanne schmelzen, Eier hineingeben und bei kleiner Hitze stocken lassen. {4}
+Pilze und Käse auf eine Hälfte geben, zuklappen und kurz ziehen lassen. {1}
+Mit Schnittlauch und Brot servieren.
+---
+ofenkartoffel|Ofenkartoffel mit Kräuterquark|60|leicht,veggie,eiweiss|ofen/airfryer/mikro|baked potato quark
+kartoffeln 800, quark 400, joghurt 50, schnittlauch 1, gurke 0.5, olivenoel 15, salz 4, pfeffer 1
+Kartoffeln waschen, mehrmals einstechen und mit Öl und Salz einreiben.
+Bei 200 °C backen, bis eine Gabel leicht hineingeht. In der Mikrowelle reichen etwa 10 Minuten bei 800 Watt. {50}
+Quark mit Joghurt, Schnittlauch und geraspelter Gurke verrühren und würzen.
+Kartoffeln aufbrechen und füllen.
+---
+pfannkuchen|Pfannkuchen mit Apfel|25|schnell,veggie,wohlfuehl|herd|german pancakes apple
+mehl 200, milch 350, eier 3, apfel 300, zucker 20, butter 30, salz 1
+Mehl, Milch, Eier und Salz glatt rühren und quellen lassen. {10}
+Äpfel in dünne Scheiben schneiden.
+Butter in der Pfanne schmelzen, Apfelscheiben hineinlegen und Teig darüber gießen.
+Von beiden Seiten goldbraun braten. {5}
+Mit Zucker bestreuen.
+---
+blumenkohlcurry|Blumenkohl-Curry mit Kichererbsen|30|veggie,leicht,asiatisch|herd|cauliflower chickpea curry
+blumenkohl 1, kichererbsen 240, kokosmilch 400, tomatendose 200, zwiebeln 90, knoblauch 2, curry 10, reis 140, rapsoel 15, koriander 0.5, salz 4
+Reis kochen. {12}
+Zwiebel und Knoblauch im Öl anbraten, Curry kurz mitrösten. {4}
+Blumenkohl in kleinen Röschen, Kokosmilch und Tomaten dazu und mit Deckel garen. {14}
+Kichererbsen unterheben und erhitzen. {3}
+Mit Koriander servieren.
+---
+auberginenpasta|Pasta alla Norma|35|mittelmeer,veggie|herd|pasta alla norma
+nudeln 250, aubergine 1, tomatendose 400, knoblauch 2, basilikum 0.5, feta 80, olivenoel 50, salz 6
+Aubergine würfeln, salzen und stehen lassen, dann trocken tupfen. {10}
+Im Öl rundum braun braten und herausnehmen. {9}
+Knoblauch kurz anbraten, Tomaten dazu und einkochen. {10}
+Nudeln in Salzwasser kochen. {10}
+Alles mischen, Käse darüber krümeln und mit Basilikum servieren.
+---
+gyros|Hähnchen-Gyros mit Zaziki|35|liefer,mittelmeer,eiweiss|herd|chicken gyros tzatziki plate
+haehnchen 400, joghurt 250, gurke 0.5, knoblauch 2, rotezwiebeln 90, tomaten 180, fladenbrot 1, oregano 4, paprikapulver 4, zitrone 0.5, olivenoel 25, salz 5
+Hähnchen in Streifen schneiden und mit Öl, Oregano, Paprika und Zitrone marinieren. {10}
+Gurke raspeln, salzen und gut ausdrücken.
+Mit Joghurt und Knoblauch zu Zaziki rühren.
+Hähnchen portionsweise scharf braten, bis es durch ist. {9}
+Mit Zwiebeln, Tomaten und warmem Fladenbrot servieren.
+---
+reispfanne|Paprika-Reispfanne mit Hack|30|schnell,wohlfuehl|herd|ground beef rice skillet peppers
+hackgemischt 300, reis 180, paprika 2, mais 140, zwiebeln 90, tomatenmark 40, paprikapulver 6, bruehe 8, rapsoel 10, salz 3
+Hack im Öl braun braten. {6}
+Zwiebel und Paprika gewürfelt dazu. {4}
+Tomatenmark, Paprikapulver und den rohen Reis kurz mitrösten. {2}
+450 ml Wasser und Brühe angießen und mit Deckel leise garen. {15}
+Mais unterheben und ziehen lassen. {3}

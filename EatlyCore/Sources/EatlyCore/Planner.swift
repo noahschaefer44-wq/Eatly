@@ -1,0 +1,81 @@
+import Foundation
+
+public struct PlanWish: Codable, Equatable, Sendable {
+    public var people = 2.0
+    public var nights = 7
+    public var budget = 50.0
+    public var tastes: Set<Taste> = []
+    public var gadgets: Set<Gadget> = [.herd, .ofen]
+    public var liked: Set<String> = []
+    public var never: Set<String> = []
+    /// Reste, die weg müssen
+    public var have: Set<String> = []
+    /// Einmal doppelt kochen, am nächsten Tag aufwärmen
+    public var doubleUp = false
+    public init() {}
+}
+public struct PlanResult: Sendable { public var recipes: [String]; public var restAt: Int?; public var cost: Double; public var inBudget: Bool }
+
+struct Luck: RandomNumberGenerator { var s: UInt64; init(_ seed: UInt64) { s = seed | 1 }
+    mutating func next() -> UInt64 { s ^= s << 13; s ^= s >> 7; s ^= s << 17; return s } }
+
+public enum Planner {
+    /// Sucht die Woche, die schmeckt und an der Kasse passt. Gerechnet wird mit ganzen Packungen, deshalb lohnt es sich, wenn Gerichte sich Zutaten teilen.
+    /// `keep`: Plätze, die bleiben sollen (Index -> Rezept).
+    public static func plan(_ w: PlanWish, recipes all: [Recipe], book: PriceBook, shop: Shop, catalog: Catalog, keep: [Int: String] = [:], avoid: Set<String> = [], seed: UInt64) -> PlanResult {
+        var luck = Luck(seed &* 0x9E3779B97F4A7C15)
+        let kept = Set(keep.values)
+        var pool = all.filter { ($0.cookable(with: w.gadgets) && !w.never.contains($0.id) && !avoid.contains($0.id)) || kept.contains($0.id) }
+        // „Ohne Fleisch“ ist eine Grenze, kein Geschmack
+        if w.tastes.contains(.veggie) { pool = pool.filter { $0.tastes.contains(.veggie) || kept.contains($0.id) } }
+        let restAt = w.doubleUp && w.nights >= 3 ? 1 : nil      // Tag nach dem ersten Kochen
+        let slots = restAt == nil ? w.nights : w.nights - 1
+        guard !pool.isEmpty, slots > 0 else { return PlanResult(recipes: [], restAt: nil, cost: 0, inBudget: true) }
+        let byID = Dictionary(pool.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+        let wishes = w.tastes.subtracting([.veggie])
+
+        // Laune: sorgt dafür, dass nicht jede Woche dieselben sieben Gerichte gewinnen
+        let mood = Dictionary(pool.map { ($0.id, Double.random(in: 0...7, using: &luck)) }, uniquingKeysWith: { a, _ in a })
+        func fun(_ r: Recipe) -> Double {
+            var s = mood[r.id] ?? 0
+            if !wishes.isEmpty { s += Double(r.tastes.filter { wishes.contains($0) }.count) * 5 }
+            if w.liked.contains(r.id) { s += 7 }
+            s += Double(r.portions.filter { $0.food.map { w.have.contains($0) } ?? false }.count) * 6
+            return s
+        }
+        func cost(_ ids: [String]) -> Double {
+            Basket.total(Basket.lines(ids.enumerated().map { (byID[$1]!, w.people * (restAt != nil && $0 == 0 ? 2 : 1)) }, have: w.have, book: book, shop: shop, catalog: catalog))
+        }
+        func main(_ r: Recipe) -> String? { r.portions.first { p in ["nudeln", "spaghetti", "reis", "kartoffeln", "wraps", "ramen", "pizzateig", "spaetzle", "gnocchi", "tortellini", "schupfnudeln", "lasagneplatten"].contains(p.food ?? "") }?.food }
+        func score(_ ids: [String]) -> (Double, Double) {
+            let c = cost(ids), over = max(0, c - w.budget)
+            var s = ids.reduce(0) { $0 + fun(byID[$1]!) } - over * 12 - c * 0.05
+            let sides = ids.compactMap { id -> String? in let m = main(byID[id]!); return m == "spaghetti" ? "nudeln" : m }
+            let counts = Dictionary(grouping: sides, by: { $0 }).mapValues(\.count)
+            for n in counts.values where n > 2 { s -= Double(n - 2) * 5 }
+            for (a, b) in zip(sides, sides.dropFirst()) where a == b { s -= 2 }
+            s -= Double(ids.count - Set(ids).count) * 40
+            return (s, c)
+        }
+
+        var best: (ids: [String], s: Double, c: Double)?
+        for _ in 0..<5 {
+            var deck = pool.map(\.id).filter { !kept.contains($0) }; deck.shuffle(using: &luck)
+            var ids: [String] = []
+            for i in 0..<slots { ids.append(keep[i] ?? (deck.isEmpty ? pool.randomElement(using: &luck)!.id : deck.removeLast())) }
+            var now = score(ids), better = true, rounds = 0
+            while better && rounds < 6 {
+                better = false; rounds += 1
+                for i in 0..<slots where keep[i] == nil {
+                    for r in pool.shuffled(using: &luck) where !ids.contains(r.id) {
+                        let old = ids[i]; ids[i] = r.id
+                        let t = score(ids)
+                        if t.0 > now.0 + 0.01 { now = t; better = true } else { ids[i] = old }
+                    }
+                }
+            }
+            if best == nil || now.0 > best!.s { best = (ids, now.0, now.1) }
+        }
+        return PlanResult(recipes: best!.ids, restAt: restAt, cost: best!.c, inBudget: best!.c <= w.budget + 0.001)
+    }
+}

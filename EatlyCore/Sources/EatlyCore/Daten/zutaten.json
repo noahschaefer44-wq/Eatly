@@ -1,0 +1,1902 @@
+[
+{
+"id": "kartoffeln",
+"name": "Kartoffeln",
+"aisle": "og",
+"pack": 2000.0,
+"unit": "g",
+"price": 3.49,
+"kcal": 77.0,
+"protein": 2.0,
+"carbs": 16.0,
+"fat": 0.1,
+"pantry": false,
+"also": [
+"kartoffel",
+"drillinge",
+"potato"
+],
+"piece": 100.0
+},
+{
+"id": "suesskartoffel",
+"name": "Süßkartoffeln",
+"aisle": "og",
+"pack": 1000.0,
+"unit": "g",
+"price": 2.99,
+"kcal": 86.0,
+"protein": 1.6,
+"carbs": 20.0,
+"fat": 0.1,
+"pantry": false,
+"also": [
+"süßkartoffel",
+"sweetpotato"
+],
+"piece": 250.0
+},
+{
+"id": "zwiebeln",
+"name": "Zwiebeln",
+"aisle": "og",
+"pack": 1000.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 40.0,
+"protein": 1.1,
+"carbs": 9.0,
+"fat": 0.1,
+"pantry": false,
+"also": [
+"zwiebel",
+"onion"
+],
+"piece": 90.0
+},
+{
+"id": "rotezwiebeln",
+"name": "Rote Zwiebeln",
+"aisle": "og",
+"pack": 500.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 40.0,
+"protein": 1.1,
+"carbs": 9.0,
+"fat": 0.1,
+"pantry": false,
+"also": [],
+"piece": 90.0
+},
+{
+"id": "knoblauch",
+"name": "Knoblauch",
+"aisle": "og",
+"pack": 10.0,
+"unit": "st",
+"price": 0.99,
+"kcal": 149.0,
+"protein": 6.4,
+"carbs": 33.0,
+"fat": 0.5,
+"pantry": false,
+"also": [
+"knoblauchzehe",
+"knoblauchzehen",
+"garlic"
+],
+"piece": 4.0
+},
+{
+"id": "karotten",
+"name": "Karotten",
+"aisle": "og",
+"pack": 1000.0,
+"unit": "g",
+"price": 1.49,
+"kcal": 41.0,
+"protein": 0.9,
+"carbs": 8.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"karotte",
+"möhren",
+"möhre",
+"carrot"
+],
+"piece": 80.0
+},
+{
+"id": "paprika",
+"name": "Paprika",
+"aisle": "og",
+"pack": 3.0,
+"unit": "st",
+"price": 2.99,
+"kcal": 31.0,
+"protein": 1.0,
+"carbs": 6.0,
+"fat": 0.3,
+"pantry": false,
+"also": [
+"paprikas",
+"paprikaschote",
+"paprikaschoten"
+],
+"piece": 170.0
+},
+{
+"id": "tomaten",
+"name": "Tomaten",
+"aisle": "og",
+"pack": 500.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 18.0,
+"protein": 0.9,
+"carbs": 3.5,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"tomate",
+"tomato"
+],
+"piece": 90.0
+},
+{
+"id": "kirschtomaten",
+"name": "Kirschtomaten",
+"aisle": "og",
+"pack": 250.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 18.0,
+"protein": 0.9,
+"carbs": 3.5,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"cherrytomaten",
+"cocktailtomaten"
+],
+"piece": 12.0
+},
+{
+"id": "gurke",
+"name": "Gurke",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.29,
+"kcal": 15.0,
+"protein": 0.7,
+"carbs": 2.5,
+"fat": 0.1,
+"pantry": false,
+"also": [
+"salatgurke",
+"cucumber"
+],
+"piece": 400.0
+},
+{
+"id": "zucchini",
+"name": "Zucchini",
+"aisle": "og",
+"pack": 500.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 17.0,
+"protein": 1.2,
+"carbs": 3.0,
+"fat": 0.3,
+"pantry": false,
+"also": [
+"courgette"
+],
+"piece": 200.0
+},
+{
+"id": "aubergine",
+"name": "Aubergine",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.49,
+"kcal": 25.0,
+"protein": 1.0,
+"carbs": 6.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"auberginen"
+],
+"piece": 300.0
+},
+{
+"id": "brokkoli",
+"name": "Brokkoli",
+"aisle": "og",
+"pack": 500.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 34.0,
+"protein": 2.8,
+"carbs": 4.0,
+"fat": 0.4,
+"pantry": false,
+"also": [
+"broccoli"
+],
+"piece": 400.0
+},
+{
+"id": "blumenkohl",
+"name": "Blumenkohl",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 2.99,
+"kcal": 25.0,
+"protein": 1.9,
+"carbs": 3.0,
+"fat": 0.3,
+"pantry": false,
+"also": [],
+"piece": 700.0
+},
+{
+"id": "spinat",
+"name": "Blattspinat (TK)",
+"aisle": "tk",
+"pack": 450.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 23.0,
+"protein": 2.9,
+"carbs": 1.5,
+"fat": 0.4,
+"pantry": false,
+"also": [
+"spinat",
+"babyspinat",
+"blattspinat",
+"spinach"
+]
+},
+{
+"id": "champignons",
+"name": "Champignons",
+"aisle": "og",
+"pack": 400.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 22.0,
+"protein": 3.1,
+"carbs": 1.0,
+"fat": 0.3,
+"pantry": false,
+"also": [
+"pilze",
+"champignon",
+"mushrooms"
+],
+"piece": 20.0
+},
+{
+"id": "lauch",
+"name": "Lauch",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.29,
+"kcal": 31.0,
+"protein": 1.5,
+"carbs": 3.0,
+"fat": 0.3,
+"pantry": false,
+"also": [
+"porree"
+],
+"piece": 250.0
+},
+{
+"id": "fruehlingszwiebeln",
+"name": "Frühlingszwiebeln",
+"aisle": "og",
+"pack": 6.0,
+"unit": "st",
+"price": 0.99,
+"kcal": 32.0,
+"protein": 1.8,
+"carbs": 5.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"frühlingszwiebel",
+"lauchzwiebeln",
+"lauchzwiebel"
+],
+"piece": 20.0
+},
+{
+"id": "ingwer",
+"name": "Ingwer",
+"aisle": "og",
+"pack": 100.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 80.0,
+"protein": 1.8,
+"carbs": 16.0,
+"fat": 0.8,
+"pantry": false,
+"also": [
+"ginger"
+]
+},
+{
+"id": "chili",
+"name": "Chilischote",
+"aisle": "og",
+"pack": 2.0,
+"unit": "st",
+"price": 1.29,
+"kcal": 40.0,
+"protein": 1.9,
+"carbs": 7.0,
+"fat": 0.4,
+"pantry": false,
+"also": [
+"chilischoten",
+"chilli"
+],
+"piece": 10.0
+},
+{
+"id": "salat",
+"name": "Salatherz",
+"aisle": "og",
+"pack": 2.0,
+"unit": "st",
+"price": 1.79,
+"kcal": 15.0,
+"protein": 1.4,
+"carbs": 2.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"römersalat",
+"salat",
+"kopfsalat",
+"eisbergsalat"
+],
+"piece": 200.0
+},
+{
+"id": "weisskohl",
+"name": "Weißkohl",
+"aisle": "og",
+"pack": 1000.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 25.0,
+"protein": 1.3,
+"carbs": 4.5,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"kohl",
+"spitzkohl"
+],
+"piece": 1000.0
+},
+{
+"id": "avocado",
+"name": "Avocado",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.49,
+"kcal": 160.0,
+"protein": 2.0,
+"carbs": 2.0,
+"fat": 15.0,
+"pantry": false,
+"also": [
+"avocados"
+],
+"piece": 150.0
+},
+{
+"id": "zitrone",
+"name": "Zitrone",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 0.69,
+"kcal": 29.0,
+"protein": 1.1,
+"carbs": 3.0,
+"fat": 0.3,
+"pantry": false,
+"also": [
+"zitronen",
+"zitronensaft",
+"lemon"
+],
+"piece": 90.0
+},
+{
+"id": "limette",
+"name": "Limette",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 0.59,
+"kcal": 30.0,
+"protein": 0.7,
+"carbs": 3.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"limetten",
+"limettensaft",
+"lime"
+],
+"piece": 60.0
+},
+{
+"id": "apfel",
+"name": "Äpfel",
+"aisle": "og",
+"pack": 1000.0,
+"unit": "g",
+"price": 2.79,
+"kcal": 52.0,
+"protein": 0.3,
+"carbs": 12.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"apfel",
+"apple"
+],
+"piece": 150.0
+},
+{
+"id": "petersilie",
+"name": "Petersilie",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.29,
+"kcal": 36.0,
+"protein": 3.0,
+"carbs": 4.0,
+"fat": 0.8,
+"pantry": false,
+"also": [
+"bund",
+"petersilie"
+],
+"piece": 30.0
+},
+{
+"id": "basilikum",
+"name": "Basilikum",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.99,
+"kcal": 23.0,
+"protein": 3.0,
+"carbs": 1.0,
+"fat": 0.6,
+"pantry": false,
+"also": [
+"basil"
+],
+"piece": 30.0
+},
+{
+"id": "koriander",
+"name": "Koriander",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.49,
+"kcal": 23.0,
+"protein": 2.1,
+"carbs": 1.0,
+"fat": 0.5,
+"pantry": false,
+"also": [
+"cilantro"
+],
+"piece": 30.0
+},
+{
+"id": "schnittlauch",
+"name": "Schnittlauch",
+"aisle": "og",
+"pack": 1.0,
+"unit": "st",
+"price": 1.29,
+"kcal": 30.0,
+"protein": 3.3,
+"carbs": 2.0,
+"fat": 0.7,
+"pantry": false,
+"also": [],
+"piece": 25.0
+},
+{
+"id": "hackrind",
+"name": "Rinderhack",
+"aisle": "ff",
+"pack": 500.0,
+"unit": "g",
+"price": 7.49,
+"kcal": 215.0,
+"protein": 20.0,
+"carbs": 0.0,
+"fat": 15.0,
+"pantry": false,
+"also": [
+"rinderhackfleisch",
+"ground",
+"beef"
+]
+},
+{
+"id": "hackgemischt",
+"name": "Gemischtes Hack",
+"aisle": "ff",
+"pack": 500.0,
+"unit": "g",
+"price": 4.99,
+"kcal": 240.0,
+"protein": 18.0,
+"carbs": 0.0,
+"fat": 19.0,
+"pantry": false,
+"also": [
+"hackfleisch",
+"hack"
+]
+},
+{
+"id": "haehnchen",
+"name": "Hähnchenbrust",
+"aisle": "ff",
+"pack": 400.0,
+"unit": "g",
+"price": 5.49,
+"kcal": 107.0,
+"protein": 23.0,
+"carbs": 0.0,
+"fat": 1.5,
+"pantry": false,
+"also": [
+"hähnchen",
+"hähnchenbrustfilet",
+"hühnchen",
+"hähnchenfilet",
+"chicken",
+"pute",
+"putenbrust"
+],
+"piece": 200.0
+},
+{
+"id": "haehnchenschenkel",
+"name": "Hähnchenschenkel",
+"aisle": "ff",
+"pack": 1000.0,
+"unit": "g",
+"price": 5.49,
+"kcal": 190.0,
+"protein": 18.0,
+"carbs": 0.0,
+"fat": 13.0,
+"pantry": false,
+"also": [
+"hähnchenkeule",
+"chicken",
+"thighs"
+],
+"piece": 250.0
+},
+{
+"id": "schnitzel",
+"name": "Schweineschnitzel",
+"aisle": "ff",
+"pack": 400.0,
+"unit": "g",
+"price": 4.99,
+"kcal": 115.0,
+"protein": 22.0,
+"carbs": 0.0,
+"fat": 3.0,
+"pantry": false,
+"also": [
+"schnitzelfleisch",
+"schweinefleisch"
+],
+"piece": 150.0
+},
+{
+"id": "speck",
+"name": "Speckwürfel",
+"aisle": "ff",
+"pack": 200.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 280.0,
+"protein": 17.0,
+"carbs": 1.0,
+"fat": 24.0,
+"pantry": false,
+"also": [
+"speck",
+"bacon",
+"guanciale",
+"schinkenwürfel",
+"pancetta"
+]
+},
+{
+"id": "kochschinken",
+"name": "Kochschinken",
+"aisle": "ff",
+"pack": 200.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 110.0,
+"protein": 20.0,
+"carbs": 1.0,
+"fat": 3.0,
+"pantry": false,
+"also": [
+"schinken",
+"ham"
+]
+},
+{
+"id": "bratwurst",
+"name": "Rostbratwürste",
+"aisle": "ff",
+"pack": 300.0,
+"unit": "g",
+"price": 3.99,
+"kcal": 290.0,
+"protein": 14.0,
+"carbs": 1.0,
+"fat": 26.0,
+"pantry": false,
+"also": [
+"bratwurst",
+"bratwürste",
+"nürnberger",
+"würstchen"
+],
+"piece": 25.0
+},
+{
+"id": "leberkaese",
+"name": "Leberkäse",
+"aisle": "ff",
+"pack": 300.0,
+"unit": "g",
+"price": 3.49,
+"kcal": 280.0,
+"protein": 13.0,
+"carbs": 1.0,
+"fat": 25.0,
+"pantry": false,
+"also": [
+"leberkas",
+"fleischkäse"
+]
+},
+{
+"id": "lachs",
+"name": "Lachsfilet (TK)",
+"aisle": "tk",
+"pack": 250.0,
+"unit": "g",
+"price": 6.49,
+"kcal": 200.0,
+"protein": 20.0,
+"carbs": 0.0,
+"fat": 13.0,
+"pantry": false,
+"also": [
+"lachs",
+"lachsfilet",
+"salmon"
+],
+"piece": 125.0
+},
+{
+"id": "fischstaebchen",
+"name": "Fischstäbchen (TK)",
+"aisle": "tk",
+"pack": 450.0,
+"unit": "g",
+"price": 3.49,
+"kcal": 195.0,
+"protein": 13.0,
+"carbs": 19.0,
+"fat": 8.0,
+"pantry": false,
+"also": [],
+"piece": 30.0
+},
+{
+"id": "garnelen",
+"name": "Garnelen (TK)",
+"aisle": "tk",
+"pack": 225.0,
+"unit": "g",
+"price": 5.49,
+"kcal": 80.0,
+"protein": 18.0,
+"carbs": 0.0,
+"fat": 1.0,
+"pantry": false,
+"also": [
+"shrimps",
+"prawns"
+]
+},
+{
+"id": "thunfisch",
+"name": "Thunfisch (Dose)",
+"aisle": "vo",
+"pack": 150.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 110.0,
+"protein": 25.0,
+"carbs": 0.0,
+"fat": 1.0,
+"pantry": false,
+"also": [
+"tuna"
+]
+},
+{
+"id": "eier",
+"name": "Eier",
+"aisle": "ku",
+"pack": 10.0,
+"unit": "st",
+"price": 2.99,
+"kcal": 140.0,
+"protein": 12.5,
+"carbs": 0.7,
+"fat": 10.0,
+"pantry": false,
+"also": [
+"ei",
+"egg",
+"eggs"
+],
+"piece": 55.0
+},
+{
+"id": "milch",
+"name": "Milch",
+"aisle": "ku",
+"pack": 1000.0,
+"unit": "ml",
+"price": 1.29,
+"kcal": 64.0,
+"protein": 3.4,
+"carbs": 4.8,
+"fat": 3.5,
+"pantry": false,
+"also": [
+"milk"
+]
+},
+{
+"id": "butter",
+"name": "Butter",
+"aisle": "ku",
+"pack": 250.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 740.0,
+"protein": 0.7,
+"carbs": 0.6,
+"fat": 82.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "sahne",
+"name": "Sahne",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "ml",
+"price": 1.29,
+"kcal": 290.0,
+"protein": 2.4,
+"carbs": 3.2,
+"fat": 30.0,
+"pantry": false,
+"also": [
+"schlagsahne",
+"kochsahne",
+"cream"
+]
+},
+{
+"id": "schmand",
+"name": "Schmand",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 1.19,
+"kcal": 240.0,
+"protein": 2.5,
+"carbs": 3.0,
+"fat": 24.0,
+"pantry": false,
+"also": [
+"saure",
+"sahne",
+"creme",
+"fraiche",
+"crème",
+"fraîche"
+]
+},
+{
+"id": "joghurt",
+"name": "Naturjoghurt",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 1.39,
+"kcal": 65.0,
+"protein": 3.8,
+"carbs": 4.5,
+"fat": 3.5,
+"pantry": false,
+"also": [
+"joghurt",
+"griechischer",
+"joghurt"
+]
+},
+{
+"id": "quark",
+"name": "Magerquark",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 67.0,
+"protein": 12.0,
+"carbs": 4.0,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"speisequark",
+"skyr"
+]
+},
+{
+"id": "frischkaese",
+"name": "Frischkäse",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 1.59,
+"kcal": 250.0,
+"protein": 5.5,
+"carbs": 4.0,
+"fat": 24.0,
+"pantry": false,
+"also": [
+"cream",
+"cheese"
+]
+},
+{
+"id": "kaese",
+"name": "Reibekäse",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 370.0,
+"protein": 25.0,
+"carbs": 1.0,
+"fat": 29.0,
+"pantry": false,
+"also": [
+"gouda",
+"emmentaler",
+"käse",
+"cheddar",
+"cheese"
+]
+},
+{
+"id": "bergkaese",
+"name": "Bergkäse",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 3.99,
+"kcal": 400.0,
+"protein": 28.0,
+"carbs": 0.0,
+"fat": 32.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "mozzarella",
+"name": "Mozzarella",
+"aisle": "ku",
+"pack": 125.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 250.0,
+"protein": 18.0,
+"carbs": 1.0,
+"fat": 19.0,
+"pantry": false,
+"also": [],
+"piece": 125.0
+},
+{
+"id": "parmesan",
+"name": "Hartkäse gerieben",
+"aisle": "ku",
+"pack": 100.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 400.0,
+"protein": 33.0,
+"carbs": 1.0,
+"fat": 29.0,
+"pantry": false,
+"also": [
+"parmesan",
+"grana",
+"padano",
+"pecorino"
+]
+},
+{
+"id": "feta",
+"name": "Hirtenkäse",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 260.0,
+"protein": 17.0,
+"carbs": 1.0,
+"fat": 21.0,
+"pantry": false,
+"also": [
+"feta",
+"fetakäse",
+"schafskäse"
+],
+"piece": 200.0
+},
+{
+"id": "halloumi",
+"name": "Grillkäse",
+"aisle": "ku",
+"pack": 200.0,
+"unit": "g",
+"price": 3.29,
+"kcal": 320.0,
+"protein": 21.0,
+"carbs": 2.0,
+"fat": 25.0,
+"pantry": false,
+"also": [
+"halloumi"
+]
+},
+{
+"id": "tofu",
+"name": "Tofu",
+"aisle": "ku",
+"pack": 400.0,
+"unit": "g",
+"price": 2.79,
+"kcal": 130.0,
+"protein": 14.0,
+"carbs": 2.0,
+"fat": 8.0,
+"pantry": false,
+"also": [
+"räuchertofu"
+],
+"piece": 200.0
+},
+{
+"id": "spaetzle",
+"name": "Frische Spätzle",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 165.0,
+"protein": 6.0,
+"carbs": 29.0,
+"fat": 2.0,
+"pantry": false,
+"also": [
+"spätzle"
+]
+},
+{
+"id": "gnocchi",
+"name": "Gnocchi",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 160.0,
+"protein": 4.0,
+"carbs": 34.0,
+"fat": 0.5,
+"pantry": false,
+"also": []
+},
+{
+"id": "schupfnudeln",
+"name": "Schupfnudeln",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 160.0,
+"protein": 4.0,
+"carbs": 32.0,
+"fat": 1.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "tortellini",
+"name": "Tortellini",
+"aisle": "ku",
+"pack": 500.0,
+"unit": "g",
+"price": 2.99,
+"kcal": 270.0,
+"protein": 10.0,
+"carbs": 42.0,
+"fat": 7.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "pizzateig",
+"name": "Pizzateig",
+"aisle": "ku",
+"pack": 400.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 270.0,
+"protein": 8.0,
+"carbs": 49.0,
+"fat": 4.0,
+"pantry": false,
+"also": [
+"flammkuchenteig",
+"hefeteig"
+]
+},
+{
+"id": "blaetterteig",
+"name": "Blätterteig",
+"aisle": "ku",
+"pack": 275.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 380.0,
+"protein": 5.5,
+"carbs": 36.0,
+"fat": 24.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "nudeln",
+"name": "Nudeln",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 355.0,
+"protein": 12.0,
+"carbs": 72.0,
+"fat": 1.5,
+"pantry": false,
+"also": [
+"pasta",
+"penne",
+"fusilli",
+"rigatoni",
+"makkaroni"
+]
+},
+{
+"id": "spaghetti",
+"name": "Spaghetti",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 355.0,
+"protein": 12.0,
+"carbs": 72.0,
+"fat": 1.5,
+"pantry": false,
+"also": [
+"linguine",
+"tagliatelle",
+"bandnudeln"
+]
+},
+{
+"id": "lasagneplatten",
+"name": "Lasagneplatten",
+"aisle": "vo",
+"pack": 250.0,
+"unit": "g",
+"price": 1.59,
+"kcal": 355.0,
+"protein": 12.0,
+"carbs": 72.0,
+"fat": 1.5,
+"pantry": false,
+"also": []
+},
+{
+"id": "reis",
+"name": "Reis",
+"aisle": "vo",
+"pack": 1000.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 350.0,
+"protein": 7.0,
+"carbs": 78.0,
+"fat": 0.7,
+"pantry": false,
+"also": [
+"basmatireis",
+"jasminreis",
+"rice",
+"basmati"
+]
+},
+{
+"id": "couscous",
+"name": "Couscous",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 355.0,
+"protein": 12.0,
+"carbs": 72.0,
+"fat": 1.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "linsen",
+"name": "Rote Linsen",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 330.0,
+"protein": 24.0,
+"carbs": 50.0,
+"fat": 2.0,
+"pantry": false,
+"also": [
+"linsen",
+"lentils"
+]
+},
+{
+"id": "tellerlinsen",
+"name": "Linsen (Dose)",
+"aisle": "vo",
+"pack": 530.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 85.0,
+"protein": 6.0,
+"carbs": 12.0,
+"fat": 0.5,
+"pantry": false,
+"also": []
+},
+{
+"id": "kichererbsen",
+"name": "Kichererbsen (Dose)",
+"aisle": "vo",
+"pack": 240.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 120.0,
+"protein": 7.0,
+"carbs": 16.0,
+"fat": 2.5,
+"pantry": false,
+"also": [
+"chickpeas"
+]
+},
+{
+"id": "kidneybohnen",
+"name": "Kidneybohnen (Dose)",
+"aisle": "vo",
+"pack": 255.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 105.0,
+"protein": 8.0,
+"carbs": 14.0,
+"fat": 0.6,
+"pantry": false,
+"also": [
+"bohnen",
+"kidney"
+]
+},
+{
+"id": "mais",
+"name": "Mais (Dose)",
+"aisle": "vo",
+"pack": 285.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 85.0,
+"protein": 3.0,
+"carbs": 16.0,
+"fat": 1.2,
+"pantry": false,
+"also": [
+"corn"
+]
+},
+{
+"id": "tomatendose",
+"name": "Gehackte Tomaten",
+"aisle": "vo",
+"pack": 400.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 22.0,
+"protein": 1.2,
+"carbs": 3.5,
+"fat": 0.2,
+"pantry": false,
+"also": [
+"dosentomaten",
+"passierte",
+"tomaten",
+"passata",
+"stückige",
+"tomaten"
+]
+},
+{
+"id": "tomatenmark",
+"name": "Tomatenmark",
+"aisle": "vo",
+"pack": 200.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 85.0,
+"protein": 4.5,
+"carbs": 15.0,
+"fat": 0.5,
+"pantry": false,
+"also": []
+},
+{
+"id": "kokosmilch",
+"name": "Kokosmilch",
+"aisle": "vo",
+"pack": 400.0,
+"unit": "ml",
+"price": 1.79,
+"kcal": 180.0,
+"protein": 1.7,
+"carbs": 2.5,
+"fat": 18.0,
+"pantry": false,
+"also": [
+"coconut"
+]
+},
+{
+"id": "erdnussbutter",
+"name": "Erdnussmus",
+"aisle": "vo",
+"pack": 350.0,
+"unit": "g",
+"price": 2.99,
+"kcal": 620.0,
+"protein": 26.0,
+"carbs": 13.0,
+"fat": 50.0,
+"pantry": false,
+"also": [
+"erdnussbutter",
+"peanut"
+]
+},
+{
+"id": "wraps",
+"name": "Weizen-Tortillas",
+"aisle": "br",
+"pack": 6.0,
+"unit": "st",
+"price": 1.99,
+"kcal": 310.0,
+"protein": 8.0,
+"carbs": 52.0,
+"fat": 7.0,
+"pantry": false,
+"also": [
+"wrap",
+"tortilla",
+"tortillas"
+],
+"piece": 62.0
+},
+{
+"id": "fladenbrot",
+"name": "Fladenbrot",
+"aisle": "br",
+"pack": 1.0,
+"unit": "st",
+"price": 1.99,
+"kcal": 260.0,
+"protein": 9.0,
+"carbs": 50.0,
+"fat": 2.0,
+"pantry": false,
+"also": [
+"pita"
+],
+"piece": 400.0
+},
+{
+"id": "burgerbroetchen",
+"name": "Burgerbrötchen",
+"aisle": "br",
+"pack": 4.0,
+"unit": "st",
+"price": 1.79,
+"kcal": 280.0,
+"protein": 9.0,
+"carbs": 48.0,
+"fat": 5.0,
+"pantry": false,
+"also": [
+"burger",
+"buns",
+"brioche"
+],
+"piece": 60.0
+},
+{
+"id": "brot",
+"name": "Bauernbrot",
+"aisle": "br",
+"pack": 500.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 230.0,
+"protein": 7.0,
+"carbs": 45.0,
+"fat": 1.2,
+"pantry": false,
+"also": [
+"brot",
+"baguette"
+],
+"piece": 50.0
+},
+{
+"id": "toast",
+"name": "Toastbrot",
+"aisle": "br",
+"pack": 500.0,
+"unit": "g",
+"price": 1.49,
+"kcal": 260.0,
+"protein": 8.0,
+"carbs": 48.0,
+"fat": 3.5,
+"pantry": false,
+"also": [
+"toast"
+],
+"piece": 25.0
+},
+{
+"id": "knoedel",
+"name": "Semmelknödel",
+"aisle": "vo",
+"pack": 6.0,
+"unit": "st",
+"price": 2.29,
+"kcal": 150.0,
+"protein": 5.0,
+"carbs": 27.0,
+"fat": 2.0,
+"pantry": false,
+"also": [
+"knödel"
+],
+"piece": 100.0
+},
+{
+"id": "semmelbroesel",
+"name": "Semmelbrösel",
+"aisle": "vo",
+"pack": 400.0,
+"unit": "g",
+"price": 1.19,
+"kcal": 360.0,
+"protein": 11.0,
+"carbs": 72.0,
+"fat": 2.0,
+"pantry": false,
+"also": [
+"paniermehl",
+"panko"
+]
+},
+{
+"id": "mehl",
+"name": "Mehl",
+"aisle": "vo",
+"pack": 1000.0,
+"unit": "g",
+"price": 0.99,
+"kcal": 345.0,
+"protein": 10.0,
+"carbs": 72.0,
+"fat": 1.0,
+"pantry": false,
+"also": [
+"weizenmehl",
+"flour"
+]
+},
+{
+"id": "ramen",
+"name": "Mie-Nudeln",
+"aisle": "vo",
+"pack": 250.0,
+"unit": "g",
+"price": 1.49,
+"kcal": 350.0,
+"protein": 11.0,
+"carbs": 71.0,
+"fat": 1.5,
+"pantry": false,
+"also": [
+"mie",
+"eiernudeln",
+"ramennudeln",
+"udon",
+"reisnudeln"
+]
+},
+{
+"id": "sauerkraut",
+"name": "Sauerkraut",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 20.0,
+"protein": 1.5,
+"carbs": 2.0,
+"fat": 0.2,
+"pantry": false,
+"also": []
+},
+{
+"id": "erbsen",
+"name": "Erbsen (TK)",
+"aisle": "tk",
+"pack": 450.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 80.0,
+"protein": 6.0,
+"carbs": 11.0,
+"fat": 0.5,
+"pantry": false,
+"also": [
+"erbse",
+"peas"
+]
+},
+{
+"id": "pommes",
+"name": "Pommes (TK)",
+"aisle": "tk",
+"pack": 1000.0,
+"unit": "g",
+"price": 2.79,
+"kcal": 150.0,
+"protein": 2.5,
+"carbs": 24.0,
+"fat": 5.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "wokgemuese",
+"name": "Wokgemüse (TK)",
+"aisle": "tk",
+"pack": 600.0,
+"unit": "g",
+"price": 2.79,
+"kcal": 40.0,
+"protein": 2.0,
+"carbs": 6.0,
+"fat": 0.5,
+"pantry": false,
+"also": [
+"asiagemüse"
+]
+},
+{
+"id": "oliven",
+"name": "Oliven",
+"aisle": "vo",
+"pack": 150.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 200.0,
+"protein": 1.3,
+"carbs": 2.0,
+"fat": 20.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "pesto",
+"name": "Basilikumpesto",
+"aisle": "vo",
+"pack": 190.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 430.0,
+"protein": 5.0,
+"carbs": 7.0,
+"fat": 42.0,
+"pantry": false,
+"also": [
+"pesto"
+]
+},
+{
+"id": "currypaste",
+"name": "Currypaste",
+"aisle": "vo",
+"pack": 100.0,
+"unit": "g",
+"price": 2.29,
+"kcal": 120.0,
+"protein": 2.5,
+"carbs": 14.0,
+"fat": 5.0,
+"pantry": false,
+"also": [
+"rote",
+"currypaste"
+]
+},
+{
+"id": "sojasauce",
+"name": "Sojasauce",
+"aisle": "gw",
+"pack": 150.0,
+"unit": "ml",
+"price": 1.79,
+"kcal": 60.0,
+"protein": 8.0,
+"carbs": 6.0,
+"fat": 0.0,
+"pantry": true,
+"also": [
+"soy",
+"sauce"
+]
+},
+{
+"id": "olivenoel",
+"name": "Olivenöl",
+"aisle": "gw",
+"pack": 500.0,
+"unit": "ml",
+"price": 6.99,
+"kcal": 880.0,
+"protein": 0.0,
+"carbs": 0.0,
+"fat": 100.0,
+"pantry": true,
+"also": [
+"öl",
+"oil"
+]
+},
+{
+"id": "rapsoel",
+"name": "Rapsöl",
+"aisle": "gw",
+"pack": 1000.0,
+"unit": "ml",
+"price": 2.49,
+"kcal": 880.0,
+"protein": 0.0,
+"carbs": 0.0,
+"fat": 100.0,
+"pantry": true,
+"also": [
+"pflanzenöl",
+"sonnenblumenöl",
+"bratöl"
+]
+},
+{
+"id": "essig",
+"name": "Essig",
+"aisle": "gw",
+"pack": 500.0,
+"unit": "ml",
+"price": 1.49,
+"kcal": 20.0,
+"protein": 0.0,
+"carbs": 0.5,
+"fat": 0.0,
+"pantry": true,
+"also": [
+"balsamico",
+"weißweinessig"
+]
+},
+{
+"id": "senf",
+"name": "Senf",
+"aisle": "gw",
+"pack": 200.0,
+"unit": "ml",
+"price": 1.19,
+"kcal": 90.0,
+"protein": 6.0,
+"carbs": 6.0,
+"fat": 4.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "honig",
+"name": "Honig",
+"aisle": "gw",
+"pack": 500.0,
+"unit": "g",
+"price": 4.99,
+"kcal": 320.0,
+"protein": 0.4,
+"carbs": 80.0,
+"fat": 0.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "bruehe",
+"name": "Gemüsebrühe",
+"aisle": "gw",
+"pack": 120.0,
+"unit": "g",
+"price": 2.49,
+"kcal": 200.0,
+"protein": 8.0,
+"carbs": 30.0,
+"fat": 5.0,
+"pantry": true,
+"also": [
+"brühe",
+"gemüsebrühpulver",
+"hühnerbrühe"
+]
+},
+{
+"id": "paprikapulver",
+"name": "Paprikapulver",
+"aisle": "gw",
+"pack": 50.0,
+"unit": "g",
+"price": 1.49,
+"kcal": 280.0,
+"protein": 14.0,
+"carbs": 34.0,
+"fat": 13.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "curry",
+"name": "Currypulver",
+"aisle": "gw",
+"pack": 40.0,
+"unit": "g",
+"price": 1.49,
+"kcal": 325.0,
+"protein": 14.0,
+"carbs": 56.0,
+"fat": 14.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "kreuzkuemmel",
+"name": "Kreuzkümmel",
+"aisle": "gw",
+"pack": 40.0,
+"unit": "g",
+"price": 1.79,
+"kcal": 375.0,
+"protein": 18.0,
+"carbs": 34.0,
+"fat": 22.0,
+"pantry": true,
+"also": [
+"cumin"
+]
+},
+{
+"id": "oregano",
+"name": "Oregano",
+"aisle": "gw",
+"pack": 10.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 265.0,
+"protein": 9.0,
+"carbs": 26.0,
+"fat": 4.0,
+"pantry": true,
+"also": [
+"italienische",
+"kräuter",
+"kräuter"
+]
+},
+{
+"id": "roestzwiebeln",
+"name": "Röstzwiebeln",
+"aisle": "vo",
+"pack": 150.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 590.0,
+"protein": 6.0,
+"carbs": 40.0,
+"fat": 44.0,
+"pantry": false,
+"also": []
+},
+{
+"id": "ketchup",
+"name": "Ketchup",
+"aisle": "vo",
+"pack": 500.0,
+"unit": "ml",
+"price": 1.99,
+"kcal": 100.0,
+"protein": 1.2,
+"carbs": 23.0,
+"fat": 0.1,
+"pantry": true,
+"also": []
+},
+{
+"id": "mayo",
+"name": "Mayonnaise",
+"aisle": "vo",
+"pack": 250.0,
+"unit": "ml",
+"price": 1.79,
+"kcal": 700.0,
+"protein": 1.0,
+"carbs": 2.0,
+"fat": 76.0,
+"pantry": true,
+"also": [
+"mayo"
+]
+},
+{
+"id": "zucker",
+"name": "Zucker",
+"aisle": "gw",
+"pack": 1000.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 400.0,
+"protein": 0.0,
+"carbs": 100.0,
+"fat": 0.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "staerke",
+"name": "Speisestärke",
+"aisle": "gw",
+"pack": 400.0,
+"unit": "g",
+"price": 1.29,
+"kcal": 350.0,
+"protein": 0.3,
+"carbs": 86.0,
+"fat": 0.1,
+"pantry": true,
+"also": [
+"stärke"
+]
+},
+{
+"id": "salz",
+"name": "Salz",
+"aisle": "gw",
+"pack": 500.0,
+"unit": "g",
+"price": 0.49,
+"kcal": 0.0,
+"protein": 0.0,
+"carbs": 0.0,
+"fat": 0.0,
+"pantry": true,
+"also": []
+},
+{
+"id": "pfeffer",
+"name": "Pfeffer",
+"aisle": "gw",
+"pack": 50.0,
+"unit": "g",
+"price": 1.99,
+"kcal": 250.0,
+"protein": 10.0,
+"carbs": 40.0,
+"fat": 3.0,
+"pantry": true,
+"also": []
+}
+]

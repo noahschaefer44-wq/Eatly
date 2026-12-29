@@ -1,0 +1,104 @@
+[
+{
+"id": "edeka",
+"name": "Edeka",
+"kind": "Supermarkt",
+"level": 1.0
+},
+{
+"id": "rewe",
+"name": "Rewe",
+"kind": "Supermarkt",
+"level": 1.0
+},
+{
+"id": "aldi",
+"name": "Aldi Süd",
+"kind": "Discounter",
+"level": 0.9
+},
+{
+"id": "lidl",
+"name": "Lidl",
+"kind": "Discounter",
+"level": 0.9
+},
+{
+"id": "penny",
+"name": "Penny",
+"kind": "Discounter",
+"level": 0.9
+},
+{
+"id": "netto",
+"name": "Netto",
+"kind": "Discounter",
+"level": 0.9
+},
+{
+"id": "norma",
+"name": "Norma",
+"kind": "Discounter",
+"level": 0.9
+},
+{
+"id": "kaufland",
+"name": "Kaufland",
+"kind": "Großer Markt",
+"level": 0.95
+},
+{
+"id": "vmarkt",
+"name": "V-Markt",
+"kind": "Großer Markt",
+"level": 0.97
+},
+{
+"id": "globus",
+"name": "Globus",
+"kind": "Großer Markt",
+"level": 0.97
+},
+{
+"id": "marktkauf",
+"name": "Marktkauf",
+"kind": "Großer Markt",
+"level": 1.0
+},
+{
+"id": "feneberg",
+"name": "Feneberg",
+"kind": "Supermarkt",
+"level": 1.1
+},
+{
+"id": "nahkauf",
+"name": "Nahkauf",
+"kind": "Supermarkt",
+"level": 1.12
+},
+{
+"id": "diska",
+"name": "Diska",
+"kind": "Discounter",
+"level": 0.93
+},
+{
+"id": "mixmarkt",
+"name": "Mix Markt",
+"kind": "Osteuropäisch",
+"level": 1.0
+},
+{
+"id": "alnatura",
+"name": "Alnatura",
+"kind": "Bio",
+"level": 1.4
+},
+{
+"id": "denns",
+"name": "Denns Biomarkt",
+"kind": "Bio",
+"level": 1.5
+}
+]

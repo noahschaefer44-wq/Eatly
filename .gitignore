@@ -1,0 +1,12 @@
+build/
+build.log
+.build/
+SourcePackages/
+*.xcodeproj
+App/Info.plist
+Teilen/Info.plist
+.DS_Store
+Payload/
+*.ipa
+Package.resolved
+__pycache__/

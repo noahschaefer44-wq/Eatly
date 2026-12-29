@@ -1,0 +1,37 @@
+import EatlyCore
+import SwiftUI
+
+@main struct EatlyApp: App {
+    @State private var box = Pantry()
+    var body: some Scene {
+        WindowGroup {
+            RootView().environment(box).tint(Ink.accent).buttonStyle(PressStyle())
+                .onOpenURL { box.open($0) }
+        }
+    }
+}
+enum Place: String { case week, list, swipe, book }
+
+struct RootView: View {
+    @Environment(Pantry.self) private var box
+    @Environment(\.scenePhase) private var phase
+    var body: some View {
+        @Bindable var box = box
+        ZStack {
+            Ink.ground.ignoresSafeArea()
+            if box.state.ready {
+                TabView(selection: $box.place) {
+                    Tab("Woche", systemImage: "fork.knife", value: Place.week) { WeekPage() }
+                    Tab("Einkauf", systemImage: "basket", value: Place.list) { ListPage() }.badge(box.openCount)
+                    Tab("Swipen", systemImage: "hand.draw", value: Place.swipe) { SwipePage() }
+                    Tab("Rezepte", systemImage: "book", value: Place.book) { BookPage() }
+                }
+            } else { SetupFlow() }
+        }
+        .sheet(item: $box.clip) { ClipPageView(job: $0).environment(box) }
+        .onChange(of: phase) { _, p in if p != .active { box.save() } }
+        #if targetEnvironment(simulator)
+        .task { box.stage() }
+        #endif
+    }
+}

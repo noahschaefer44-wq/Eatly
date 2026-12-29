@@ -1,0 +1,18 @@
+# id|Name|Art|Preisniveau (1 = Vollsortimenter)|Logosuche
+edeka|Edeka|Supermarkt|1.0|Edeka
+rewe|Rewe|Supermarkt|1.0|Rewe
+aldi|Aldi Süd|Discounter|0.9|Aldi Süd
+lidl|Lidl|Discounter|0.9|Lidl
+penny|Penny|Discounter|0.9|Penny Markt
+netto|Netto|Discounter|0.9|Netto Marken-Discount
+norma|Norma|Discounter|0.9|Norma
+kaufland|Kaufland|Großer Markt|0.95|Kaufland
+vmarkt|V-Markt|Großer Markt|0.97|V-Markt
+globus|Globus|Großer Markt|0.97|Globus Handelshof
+marktkauf|Marktkauf|Großer Markt|1.0|Marktkauf
+feneberg|Feneberg|Supermarkt|1.1|Feneberg
+nahkauf|Nahkauf|Supermarkt|1.12|Nahkauf
+diska|Diska|Discounter|0.93|Diska
+mixmarkt|Mix Markt|Osteuropäisch|1.0|Mix Markt
+alnatura|Alnatura|Bio|1.4|Alnatura
+denns|Denns Biomarkt|Bio|1.5|Denns Biomarkt

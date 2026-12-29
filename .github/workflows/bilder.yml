@@ -1,0 +1,49 @@
+name: Bildschirmfotos
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [aufbau]
+
+concurrency:
+  group: bilder-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bilder:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - name: Bauen
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1); sudo xcode-select -s "$X"
+          brew install xcodegen; xcodegen generate
+          xcodebuild -project Eatly.xcodeproj -scheme Eatly -configuration Debug -destination 'generic/platform=iOS Simulator' ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+            -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGNING_REQUIRED=NO CODE_SIGN_STYLE=Manual ENABLE_DEBUG_DYLIB=NO build > build.log 2>&1 || { grep -E "error:|fatal" build.log | sort -u | head -60; tail -15 build.log; exit 1; }
+      - name: Fotografieren
+        run: |
+          mkdir -p bilder
+          ID=$(xcrun simctl list devices available | grep -E "iPhone 17 Pro \(" | tail -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b
+          xcrun simctl status_bar $ID override --time 9:41 --batteryState charged --batteryLevel 100 || true
+          xcrun simctl install $ID build/Build/Products/Debug-iphonesimulator/Eatly.app
+          B=app.eatly.kochen
+          shot() { xcrun simctl terminate $ID $B 2>/dev/null || true; xcrun simctl launch $ID $B "${@:3}" 2>&1 | tail -1 || true; sleep $2; xcrun simctl io $ID screenshot bilder/$1.png >/dev/null 2>&1; }
+          shot frage_0 25
+          for n in 1 2 3 4 5; do shot frage_$n 7 -schritt $n; done
+          for o in week list swipe book; do shot $o 9 -buehne YES -ort $o; done
+          shot rezept 9 -buehne YES -ort week -rezept shakshuka
+          shot kochen 9 -buehne YES -ort week -rezept shakshuka -kochen YES
+          shot roulette 9 -buehne YES -ort week -rad YES
+          shot einstellungen 9 -buehne YES -ort week -einst YES
+          shot tiktok_1 4 -buehne YES -ort book -tiktok "https://vm.tiktok.com/ZGdVyU1fY/"
+          sleep 45; xcrun simctl io $ID screenshot bilder/tiktok_2.png
+          xcrun simctl ui $ID appearance dark
+          for o in week list swipe; do shot dunkel_$o 9 -buehne YES -ort $o; done
+          xcrun simctl ui $ID appearance light; xcrun simctl ui $ID content_size accessibility-large
+          for o in week list; do shot gross_$o 9 -buehne YES -ort $o; done
+          find ~/Library/Logs/DiagnosticReports -name 'Eatly*' -exec cp {} bilder/ \; || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: bilder, path: bilder }
