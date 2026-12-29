@@ -10,6 +10,7 @@ import UIKit
     static func url(_ name: String) -> URL? {
         let mine = own.appending(path: name + ".jpg")
         if FileManager.default.fileExists(atPath: mine.path) { return mine }
+        let name = name == "zutat-risottoreis" ? "zutat-reis" : name
         for e in ["jpg", "png"] { if let u = Bundle.main.url(forResource: name, withExtension: e, subdirectory: "Bilder") { return u } }
         return nil
     }
@@ -26,6 +27,7 @@ import UIKit
         try? i.jpegData(compressionQuality: 0.85)?.write(to: own.appending(path: name + ".jpg"), options: .atomic)
         for px in [270, 600, 1400] { cache.removeObject(forKey: "\(name)-\(px)" as NSString) }
     }
+    static func data(_ name: String) -> Data? { try? Data(contentsOf: own.appending(path: name + ".jpg")) }
     static func drop(_ name: String) { try? FileManager.default.removeItem(at: own.appending(path: name + ".jpg")) }
 }
 

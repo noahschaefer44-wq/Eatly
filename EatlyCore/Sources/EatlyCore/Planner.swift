@@ -10,9 +10,22 @@ public struct PlanWish: Codable, Equatable, Sendable {
     public var never: Set<String> = []
     /// Reste, die weg müssen
     public var have: Set<String> = []
+    /// Angebrochenes aus der letzten Woche, mit Menge
+    public var stock: [String: Double] = [:]
+    /// Zutaten, die nie vorkommen sollen
+    public var dislikes: Set<String> = []
+    /// Montag bis Freitag höchstens so viele Minuten
+    public var weekdayMax: Int?
     /// Einmal doppelt kochen, am nächsten Tag aufwärmen
     public var doubleUp = false
     public init() {}
+    public init(from decoder: Decoder) throws {
+        self.init()
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        func get<T: Decodable>(_ k: CodingKeys, _ into: inout T) { if let v = try? c.decodeIfPresent(T.self, forKey: k) { into = v } }
+        get(.people, &people); get(.nights, &nights); get(.budget, &budget); get(.tastes, &tastes); get(.gadgets, &gadgets); get(.liked, &liked); get(.never, &never)
+        get(.have, &have); get(.stock, &stock); get(.dislikes, &dislikes); weekdayMax = try? c.decodeIfPresent(Int.self, forKey: .weekdayMax); get(.doubleUp, &doubleUp)
+    }
 }
 public struct PlanResult: Sendable { public var recipes: [String]; public var restAt: Int?; public var cost: Double; public var inBudget: Bool }
 
@@ -22,10 +35,11 @@ struct Luck: RandomNumberGenerator { var s: UInt64; init(_ seed: UInt64) { s = s
 public enum Planner {
     /// Sucht die Woche, die schmeckt und an der Kasse passt. Gerechnet wird mit ganzen Packungen, deshalb lohnt es sich, wenn Gerichte sich Zutaten teilen.
     /// `keep`: Plätze, die bleiben sollen (Index -> Rezept).
-    public static func plan(_ w: PlanWish, recipes all: [Recipe], book: PriceBook, shop: Shop, catalog: Catalog, keep: [Int: String] = [:], avoid: Set<String> = [], seed: UInt64) -> PlanResult {
+    public static func plan(_ w: PlanWish, recipes all: [Recipe], book: PriceBook, shop: Shop, catalog: Catalog, keep: [Int: String] = [:], avoid: Set<String> = [], limits: [Int?] = [], seed: UInt64) -> PlanResult {
         var luck = Luck(seed &* 0x9E3779B97F4A7C15)
         let kept = Set(keep.values)
         var pool = all.filter { ($0.cookable(with: w.gadgets) && !w.never.contains($0.id) && !avoid.contains($0.id)) || kept.contains($0.id) }
+        if !w.dislikes.isEmpty { pool = pool.filter { r in kept.contains(r.id) || !r.portions.contains { $0.food.map { w.dislikes.contains($0) } ?? false } } }
         // „Ohne Fleisch“ ist eine Grenze, kein Geschmack
         if w.tastes.contains(.veggie) { pool = pool.filter { $0.tastes.contains(.veggie) || kept.contains($0.id) } }
         let restAt = w.doubleUp && w.nights >= 3 ? 1 : nil      // Tag nach dem ersten Kochen
@@ -40,11 +54,11 @@ public enum Planner {
             var s = mood[r.id] ?? 0
             if !wishes.isEmpty { s += Double(r.tastes.filter { wishes.contains($0) }.count) * 5 }
             if w.liked.contains(r.id) { s += 7 }
-            s += Double(r.portions.filter { $0.food.map { w.have.contains($0) } ?? false }.count) * 6
+            s += Double(r.portions.filter { $0.food.map { w.have.contains($0) || (w.stock[$0] ?? 0) > 0 } ?? false }.count) * 6
             return s
         }
         func cost(_ ids: [String]) -> Double {
-            Basket.total(Basket.lines(ids.enumerated().map { (byID[$1]!, w.people * (restAt != nil && $0 == 0 ? 2 : 1)) }, have: w.have, book: book, shop: shop, catalog: catalog))
+            Basket.total(Basket.lines(ids.enumerated().map { (byID[$1]!, w.people * (restAt != nil && $0 == 0 ? 2 : 1)) }, have: w.have, stock: w.stock, book: book, shop: shop, catalog: catalog))
         }
         func main(_ r: Recipe) -> String? { r.portions.first { p in ["nudeln", "spaghetti", "reis", "kartoffeln", "wraps", "ramen", "pizzateig", "spaetzle", "gnocchi", "tortellini", "schupfnudeln", "lasagneplatten"].contains(p.food ?? "") }?.food }
         func score(_ ids: [String]) -> (Double, Double) {
@@ -55,6 +69,7 @@ public enum Planner {
             for n in counts.values where n > 2 { s -= Double(n - 2) * 5 }
             for (a, b) in zip(sides, sides.dropFirst()) where a == b { s -= 2 }
             s -= Double(ids.count - Set(ids).count) * 40
+            for (i, id) in ids.enumerated() { let day = restAt.map { i >= $0 ? i + 1 : i } ?? i; if day < limits.count, let m = limits[day], byID[id]!.minutes > m { s -= 30 } }
             return (s, c)
         }
 

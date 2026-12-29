@@ -29,6 +29,8 @@ public struct BasketLine: Identifiable, Hashable, Sendable {
     /// Titel der Gerichte, die das brauchen
     public var dishes: [String]
     public var pantry: Bool
+    /// Was nach der Woche von den Packungen übrig bleibt
+    public var left: Double = 0
 }
 
 public struct Meal: Codable, Hashable, Sendable, Identifiable {
@@ -44,7 +46,7 @@ public struct Meal: Codable, Hashable, Sendable, Identifiable {
 public enum Basket {
     /// Was wirklich an der Kasse liegt: ganze Packungen, Gewürze extra, Vorhandenes weggelassen.
     /// `have`: Zutaten, die schon da sind.
-    public static func lines(_ dishes: [(recipe: Recipe, people: Double)], have: Set<String>, book: PriceBook, shop: Shop, catalog: Catalog) -> [BasketLine] {
+    public static func lines(_ dishes: [(recipe: Recipe, people: Double)], have: Set<String>, stock: [String: Double] = [:], book: PriceBook, shop: Shop, catalog: Catalog) -> [BasketLine] {
         var sum: [String: BasketLine] = [:], order: [String] = []
         for d in dishes {
             let k = d.people / Double(max(1, d.recipe.serves))
@@ -63,8 +65,13 @@ public enum Basket {
         return order.compactMap { key in
             guard var l = sum[key] else { return nil }
             if let f = l.food {
+                if let s = stock[f.id], let n = l.need {
+                    if s >= n * 0.98 { return nil }
+                    l.need = n - s
+                }
                 l.packs = max(1, Int(((l.need ?? 0) / f.pack - 0.02).rounded(.up)))
                 l.price = Double(l.packs) * book.price(f, in: shop); l.own = book.isOwn(f, in: shop)
+                l.left = max(0, Double(l.packs) * f.pack - (l.need ?? f.pack))
             } else { l.price = PriceBook.up(PriceBook.unknown * shop.level) }
             return l
         }

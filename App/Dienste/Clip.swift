@@ -49,14 +49,16 @@ import Vision
             if let t = page.track, let d = try? await Self.load(t.url) { spoken = TikTok.words(vtt: String(decoding: d, as: UTF8.self)) }
             let written = Reader.recipe(caption: page.caption, spoken: "", id: "", c)
             // Steht das Rezept schon in der Beschreibung, spart sich Eatly das Video
-            if written.portions.count < 4 || written.steps.isEmpty && spoken.count < 80 {
+            let enough = written.portions.count >= 4 && (!written.steps.isEmpty || spoken.count >= 80)
+            do {
                 if let v = page.video, let d = try? await Self.load(v) {
                     let file = URL.temporaryDirectory.appending(path: "clip-\(id.uuidString).mp4")
                     try? d.write(to: file); defer { try? FileManager.default.removeItem(at: file) }
-                    if spoken.count < 80 { phase = .listen; if let s = await Self.listen(file, language: page.language), s.count > spoken.count { spoken = s; notes.append("selbst zugehört") } }
+                    if spoken.count < 80, !enough { phase = .listen; if let s = await Self.listen(file, language: page.language), s.count > spoken.count { spoken = s; notes.append("selbst zugehört") } }
                     phase = .look
-                    let look = await Self.look(file)
+                    let look = await Self.look(file, text: !enough)
                     seen = look.text; photos += look.frames
+                    if let best = look.best { photo = best }
                 } else if !page.pictures.isEmpty {
                     phase = .look
                     var all: [String] = []
@@ -124,20 +126,21 @@ import Vision
         private let lock = NSLock(); private var used = false
         func run(_ work: () -> Void) { lock.lock(); let go = !used; used = true; lock.unlock(); if go { work() } }
     }
-    private static func look(_ file: URL) async -> (text: String, frames: [UIImage]) {
+    private static func look(_ file: URL, text: Bool) async -> (text: String, frames: [UIImage], best: UIImage?) {
         let film = AVURLAsset(url: file)
-        guard let length = try? await film.load(.duration).seconds, length > 0 else { return ("", []) }
+        guard let length = try? await film.load(.duration).seconds, length > 0 else { return ("", [], nil) }
         let gen = AVAssetImageGenerator(asset: film)
         gen.appliesPreferredTrackTransform = true; gen.maximumSize = CGSize(width: 1080, height: 1080)
         let n = min(26, max(6, Int(length / 2)))
-        var lines: [String] = [], known = Set<String>(), frames: [UIImage] = []
+        var lines: [String] = [], known = Set<String>(), shots: [(UIImage, Double)] = []
         for i in 0..<n {
             guard let cg = try? await gen.image(at: CMTime(seconds: length * (Double(i) + 0.5) / Double(n), preferredTimescale: 600)).image else { continue }
-            for l in await words(cg) where known.insert(l.lowercased()).inserted { lines.append(l) }
-            // Zum Aussuchen: hinten im Video ist das Gericht meistens fertig
-            if i >= n - 7 { frames.append(UIImage(cgImage: cg)) }
+            if text { for l in await words(cg) where known.insert(l.lowercased()).inserted { lines.append(l) } }
+            // Hinten im Video ist das Gericht meistens fertig, das gibt einen kleinen Vorsprung
+            shots.append((UIImage(cgImage: cg), await Eye.taste(cg) + 0.25 * Double(i) / Double(n)))
         }
-        return (lines.joined(separator: "\n"), frames.reversed())
+        let top = shots.sorted { $0.1 > $1.1 }
+        return (lines.joined(separator: "\n"), top.prefix(8).map(\.0), top.first.flatMap { $0.1 > 0.55 ? $0.0 : nil })
     }
     private static func words(_ cg: CGImage) async -> [String] {
         await Task.detached(priority: .userInitiated) {

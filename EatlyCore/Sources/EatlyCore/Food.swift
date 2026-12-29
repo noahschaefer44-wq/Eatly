@@ -14,7 +14,8 @@ public enum Unit: String, Codable, Sendable { case g, ml, st }
 /// Zutat aus dem eingebauten Katalog. Preise sind Schätzpreise für eine ganze Packung im Vollsortimenter.
 public struct Food: Codable, Hashable, Sendable, Identifiable {
     public var id: String, name: String, aisle: Aisle, pack: Double, unit: Unit, price: Double
-    public var kcal: Double, protein: Double, carbs: Double, fat: Double
+    /// Nährwerte je 100 g, aus dem Bundeslebensmittelschlüssel
+    public var per100: Nutrition
     /// Gewicht eines Stücks, auch für Zutaten, die nach Gramm verkauft werden
     public var piece: Double?
     /// Steht meist schon zu Hause (Öl, Salz, Gewürze)
@@ -80,8 +81,6 @@ public struct Shop: Codable, Hashable, Sendable, Identifiable {
     public var level: Double
 }
 
-public struct Nutrition: Hashable, Sendable { public var kcal = 0.0, protein = 0.0, carbs = 0.0, fat = 0.0 }
-
 /// Alles, was fest in der App steckt.
 public struct Catalog: Sendable {
     public var foods: [Food], recipes: [Recipe], shops: [Shop]
@@ -129,14 +128,16 @@ public struct Catalog: Sendable {
         return nil
     }
 
+    /// Je Portion, aus den rohen Zutaten gerechnet
     public func nutrition(_ r: Recipe) -> Nutrition {
         var n = Nutrition()
         for p in r.portions {
             guard let f = food(p.food), let a = p.amount else { continue }
-            let g = f.grams(a) / 100
-            n.kcal += f.kcal * g; n.protein += f.protein * g; n.carbs += f.carbs * g; n.fat += f.fat * g
+            // Vom Bratöl bleibt beim Ausbacken das meiste in der Pfanne, vom Nudelwasser-Salz das meiste im Topf
+            let used = f.id == "rapsoel" && a > 60 ? 25 : a
+            n = n + f.per100 * (f.grams(used) / 100)
         }
-        let s = Double(max(1, r.serves))
-        return Nutrition(kcal: n.kcal / s, protein: n.protein / s, carbs: n.carbs / s, fat: n.fat / s)
+        if r.portions.contains(where: { ["nudeln", "spaghetti", "gnocchi", "tortellini"].contains($0.food ?? "") }), let s = r.portions.first(where: { $0.food == "salz" })?.amount { n[.salt] = max(0, n[.salt] - s * 0.7) }
+        return n * (1 / Double(max(1, r.serves)))
     }
 }

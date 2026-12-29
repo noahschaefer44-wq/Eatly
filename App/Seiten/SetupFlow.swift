@@ -136,16 +136,5 @@ struct GadgetPick: View {
 }
 struct HavePick: View {
     @Environment(Pantry.self) private var box
-    @State private var search = ""
-    var body: some View {
-        let foods = box.catalog.foods.filter { !$0.pantry && (search.isEmpty || $0.name.localizedCaseInsensitiveContains(search)) }
-            .sorted { box.state.wish.have.contains($0.id) && !box.state.wish.have.contains($1.id) }
-        VStack(alignment: .leading, spacing: 20) {
-            Title("Was muss weg?", "Was du schon hast, plane ich ein und lasse es auf der Einkaufsliste weg.")
-            TextField("Suchen", text: $search).font(.read).padding(.horizontal, 14).frame(height: 48).background(Ink.plate, in: .rect(cornerRadius: 14, style: .continuous)).submitLabel(.done).autocorrectionDisabled()
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
-                ForEach(foods) { f in PickTile(name: "zutat-" + f.id, title: f.name, on: box.state.wish.have.contains(f.id), height: 84) { if box.state.wish.have.remove(f.id) == nil { box.state.wish.have.insert(f.id) } } }
-            }
-        }
-    }
+    var body: some View { FoodPick(title: "Was muss weg?", note: "Was du schon hast, plane ich ein und lasse es auf der Einkaufsliste weg.", chosen: Binding(get: { box.state.wish.have }, set: { box.state.wish.have = $0 })) }
 }

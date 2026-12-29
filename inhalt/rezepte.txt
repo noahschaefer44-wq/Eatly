@@ -412,3 +412,199 @@ Zwiebel und Paprika gewürfelt dazu. {4}
 Tomatenmark, Paprikapulver und den rohen Reis kurz mitrösten. {2}
 450 ml Wasser und Brühe angießen und mit Deckel leise garen. {15}
 Mais unterheben und ziehen lassen. {3}
+---
+kuerbissuppe|Kürbissuppe mit Kokos|35|leicht,veggie,wohlfuehl|herd+mixer|x
+kuerbis 700, karotten 160, zwiebeln 90, ingwer 15, kokosmilch 200, bruehe 10, limette 0.5, brot 150, rapsoel 10, salz 3
+Kürbis entkernen und mit Schale würfeln, Karotten und Zwiebel klein schneiden.
+Alles mit Ingwer im Öl anschwitzen. {6}
+700 ml Wasser und Brühe dazu und weich kochen. {18}
+Kokosmilch angießen und fein pürieren.
+Mit Limette und Salz abschmecken, Brot dazu.
+---
+gulasch|Rindergulasch mit Nudeln|140|wohlfuehl,eiweiss,bayerisch|herd|x
+gulasch 500, zwiebeln 270, paprika 1, tomatenmark 40, paprikapulver 10, knoblauch 1, bruehe 10, nudeln 200, rapsoel 20, salz 5
+Fleisch trocken tupfen und in zwei Portionen kräftig anbraten. {8}
+Zwiebeln grob würfeln und im selben Topf goldbraun braten. {8}
+Tomatenmark und Paprikapulver kurz mitrösten, mit 500 ml Wasser und Brühe ablöschen.
+Fleisch zurück in den Topf und mit Deckel leise schmoren. {90}
+Paprika in Streifen dazu und offen weiterköcheln, bis das Fleisch zerfällt. {20}
+Nudeln in Salzwasser kochen und dazu servieren. {10}
+---
+tacos|Tacos mit Rinderhack|25|liefer,schnell,eiweiss|herd|x
+wraps 4, hackrind 300, salat 0.5, tomaten 180, rotezwiebeln 45, kaese 60, schmand 80, limette 1, kreuzkuemmel 3, paprikapulver 4, rapsoel 10, salz 4
+Hack im Öl krümelig braun braten. {8}
+Gewürze, Salz und einen Schluck Wasser dazu und einkochen. {2}
+Salat, Tomaten und Zwiebel fein schneiden.
+Wraps in der trockenen Pfanne erwärmen und halbieren.
+Füllen, mit Schmand und Limette fertig machen.
+---
+lachsbowl|Lachs-Bowl mit Avocado|25|leicht,eiweiss,asiatisch|herd|x
+lachs 250, reis 160, avocado 1, gurke 0.5, karotten 80, sojasauce 40, honig 10, limette 1, fruehlingszwiebeln 2, rapsoel 10
+Lachs auftauen. Reis kochen und etwas abkühlen lassen. {12}
+Lachs würfeln und rundum braten, bis er innen nicht mehr glasig ist. {6}
+Sojasauce, Honig und Limettensaft verrühren.
+Gurke, Karotte und Avocado klein schneiden.
+Alles auf den Reis legen und mit Sauce beträufeln.
+---
+fajitas|Hähnchen-Fajitas|25|liefer,schnell,eiweiss|herd|x
+haehnchen 300, paprika 2, zwiebeln 90, wraps 4, schmand 80, limette 1, kreuzkuemmel 4, paprikapulver 5, rapsoel 20, salz 4
+Hähnchen, Paprika und Zwiebel in Streifen schneiden.
+Hähnchen mit Gewürzen und Salz mischen und scharf anbraten, bis es durch ist. {7}
+Herausnehmen, Gemüse in derselben Pfanne braten. Es darf noch Biss haben. {6}
+Hähnchen zurück in die Pfanne, Limette darüber.
+In warmen Wraps mit Schmand essen.
+---
+risotto|Pilzrisotto|40|wohlfuehl,veggie,mittelmeer|herd|x
+risottoreis 200, champignons 300, zwiebeln 90, knoblauch 1, bruehe 14, parmesan 50, butter 30, petersilie 0.5, olivenoel 15, pfeffer 1
+Einen Liter Wasser mit der Brühe heiß halten.
+Pilze in Scheiben scharf anbraten und herausnehmen. {7}
+Zwiebel und Knoblauch im Öl glasig braten, Reis kurz mitrösten. {4}
+Brühe kellenweise angießen und rühren. Erst nachgießen, wenn sie fast weg ist. {20}
+Butter und Hartkäse einrühren, Pilze und Petersilie unterheben.
+---
+minestrone|Minestrone|35|leicht,veggie,mittelmeer|herd|x
+karotten 160, zucchini 200, lauch 0.5, kartoffeln 200, kidneybohnen 255, tomatendose 400, nudeln 80, bruehe 12, olivenoel 15, parmesan 30, basilikum 0.5
+Gemüse klein würfeln und im Öl anschwitzen. {6}
+Tomaten, 800 ml Wasser und Brühe dazu und köcheln lassen. {12}
+Nudeln und abgespülte Bohnen in der Suppe garen. {10}
+Mit Hartkäse und Basilikum servieren.
+---
+falafelwrap|Falafel im Fladenbrot|20|liefer,schnell,veggie|herd/ofen/airfryer|x
+falafel 200, fladenbrot 1, joghurt 150, gurke 0.5, tomaten 180, salat 0.5, rotezwiebeln 45, knoblauch 1, zitrone 0.5, rapsoel 15, salz 2
+Falafel in Pfanne, Ofen oder Heißluftfritteuse knusprig machen. {10}
+Joghurt mit Knoblauch, Zitrone und Salz verrühren.
+Gemüse in dünne Scheiben schneiden.
+Brot aufwärmen, aufschneiden, bestreichen und füllen.
+---
+avocadobrot|Avocado-Brot mit Ei|10|schnell,leicht,veggie|herd|x
+brot 200, avocado 1, eier 4, zitrone 0.5, chili 0.5, salz 2, pfeffer 1
+Wasser in einer Pfanne sieden lassen, Eier einzeln hineingleiten und ziehen lassen. {4}
+Brot rösten.
+Avocado in Scheiben auf das Brot legen, Zitrone und Salz darüber.
+Eier aufsetzen, mit Chili und Pfeffer bestreuen.
+---
+gratin|Kartoffelgratin mit Salat|65|wohlfuehl,veggie|ofen|x
+kartoffeln 700, sahne 200, milch 150, kaese 80, knoblauch 1, salat 1, olivenoel 15, essig 10, salz 5, pfeffer 1
+Ofen auf 180 °C vorheizen, eine Form mit Knoblauch ausreiben.
+Kartoffeln in sehr dünne Scheiben hobeln und einschichten.
+Sahne, Milch, Salz und Pfeffer verrühren und darübergießen.
+Mit Käse bestreuen und backen, bis eine Messerspitze leicht durchgeht. {50}
+Salat mit Öl und Essig anmachen.
+---
+caesar|Caesar Salad mit Hähnchen|25|leicht,eiweiss,schnell|herd|x
+haehnchen 300, salat 2, brot 100, parmesan 40, joghurt 100, mayo 30, senf 5, zitrone 0.5, knoblauch 1, olivenoel 25, salz 3, pfeffer 1
+Hähnchen salzen und im Öl braten, bis es durch ist, dann ruhen lassen. {14}
+Brot würfeln und im Bratfett knusprig rösten. {4}
+Joghurt, Mayonnaise, Senf, Zitrone, Knoblauch und die Hälfte vom Käse verrühren.
+Salat zupfen und im Dressing wenden.
+Hähnchen aufschneiden und mit Brotwürfeln und Käse darauflegen.
+---
+macncheese|Mac and Cheese|30|wohlfuehl,liefer,veggie|herd|x
+nudeln 250, kaese 150, milch 350, butter 25, mehl 25, senf 5, salz 5, pfeffer 1
+Nudeln eine Minute kürzer als angegeben kochen. {8}
+Butter schmelzen, Mehl einrühren und kurz anschwitzen. {2}
+Milch nach und nach mit dem Schneebesen einrühren und sämig köcheln. {5}
+Vom Herd ziehen, Käse und Senf darin schmelzen.
+Nudeln unterheben und sofort essen.
+---
+suesssauer|Hähnchen süß-sauer|30|asiatisch,liefer|herd|x
+haehnchen 350, paprika 2, zwiebeln 90, reis 160, staerke 30, ketchup 50, essig 30, zucker 20, sojasauce 25, rapsoel 30
+Reis kochen. {12}
+Hähnchen würfeln, in Stärke wälzen und im Öl knusprig durchbraten. {9}
+Paprika und Zwiebel in Stücken kurz scharf braten. {4}
+Ketchup, Essig, Zucker, Sojasauce und 100 ml Wasser verrühren, angießen und eindicken lassen. {3}
+Hähnchen unterheben und mit Reis servieren.
+---
+garnelenpasta|Garnelen-Linguine|20|schnell,mittelmeer,eiweiss|herd|x
+spaghetti 250, garnelen 225, kirschtomaten 250, knoblauch 3, chili 0.5, olivenoel 35, petersilie 0.5, zitrone 0.5, salz 5
+Garnelen auftauen und trocken tupfen.
+Nudeln in Salzwasser kochen, eine Tasse Wasser aufheben. {9}
+Garnelen im Öl von beiden Seiten anbraten und herausnehmen. {3}
+Knoblauch, Chili und halbierte Tomaten schmoren, bis sie Saft lassen. {5}
+Nudeln, Garnelen, etwas Nudelwasser, Zitrone und Petersilie unterheben.
+---
+koreabowl|Koreanische Hack-Bowl|25|asiatisch,schnell,eiweiss|herd|x
+hackrind 300, reis 160, karotten 80, gurke 0.5, spinat 100, eier 2, sojasauce 45, honig 20, knoblauch 2, ingwer 10, chili 0.5, rapsoel 15
+Reis kochen. {12}
+Hack im Öl braun braten. {7}
+Sojasauce, Honig, Knoblauch, Ingwer und Chili dazu und einkochen. {2}
+Karotte und Gurke in feine Stifte schneiden, Spinat kurz in der Pfanne auftauen. {4}
+Spiegeleier braten und alles auf dem Reis anrichten. {3}
+---
+gefuelltepaprika|Gefüllte Paprika|55|wohlfuehl,eiweiss|herd+ofen|x
+paprika 3, hackgemischt 300, reis 80, zwiebeln 90, tomatendose 400, kaese 50, paprikapulver 4, oregano 2, rapsoel 10, salz 5
+Ofen auf 180 °C vorheizen. Reis halb gar kochen. {8}
+Zwiebel würfeln und mit rohem Hack, Reis und Gewürzen verkneten.
+Paprika halbieren, entkernen und füllen.
+Tomaten in eine Form geben, Paprika hineinsetzen und mit Käse bestreuen.
+Backen, bis das Hack durch und die Paprika weich ist. {38}
+---
+halloumiburger|Halloumi-Burger|20|liefer,schnell,veggie|herd|x
+halloumi 200, burgerbroetchen 2, tomaten 90, salat 0.5, rotezwiebeln 45, joghurt 80, zitrone 0.5, honig 10, olivenoel 10
+Joghurt mit Zitrone und Honig verrühren.
+Brötchen anrösten. {2}
+Grillkäse in Scheiben im Öl goldbraun braten. {5}
+Mit Salat, Tomate, Zwiebel und Sauce stapeln und sofort essen. Kalt wird der Käse zäh.
+---
+tomatensuppe|Tomatensuppe mit Käsetoast|30|wohlfuehl,veggie|herd+mixer|x
+tomatendose 800, zwiebeln 90, knoblauch 2, sahne 80, bruehe 6, zucker 5, toast 100, kaese 80, basilikum 0.5, butter 15, olivenoel 15, salz 3
+Zwiebel und Knoblauch im Öl weich braten. {5}
+Tomaten, 200 ml Wasser, Brühe und Zucker dazu und köcheln lassen. {15}
+Toast mit Käse belegen, zusammenklappen und in Butter knusprig braten. {5}
+Suppe pürieren, Sahne einrühren und mit Basilikum servieren.
+---
+maultaschen|Geröstete Maultaschen mit Ei|15|schnell,wohlfuehl,bayerisch|herd|x
+maultaschen 300, eier 3, zwiebeln 90, schnittlauch 0.5, butter 20, salat 1, essig 10, rapsoel 10, salz 2
+Maultaschen in Streifen schneiden.
+Zwiebel in der Butter goldbraun braten. {5}
+Maultaschen dazu und rundum anrösten. {5}
+Verquirlte Eier darübergießen und stocken lassen. {2}
+Mit Schnittlauch und Salat servieren.
+---
+kaiserschmarrn|Kaiserschmarrn mit Apfelmus|30|bayerisch,veggie,wohlfuehl|herd+mixer/herd|x
+mehl 130, milch 220, eier 4, zucker 30, butter 35, apfel 300, salz 1
+Äpfel würfeln und mit etwas Wasser weich dünsten, dann zerdrücken. {10}
+Eier trennen, Eiweiß mit Salz steif schlagen.
+Mehl, Milch, Eigelb und die Hälfte vom Zucker glatt rühren, Eischnee unterheben.
+Teig in Butter bei mittlerer Hitze backen, bis die Unterseite braun ist. {5}
+Wenden, fertig backen und mit zwei Gabeln zerreißen. {4}
+Restlichen Zucker darüber und kurz karamellisieren.
+---
+lachspasta|Lachs-Sahne-Nudeln|20|schnell,wohlfuehl,eiweiss|herd|x
+nudeln 250, lachs 250, sahne 200, spinat 150, zwiebeln 45, zitrone 0.5, rapsoel 10, salz 5, pfeffer 1
+Lachs auftauen und würfeln. Nudeln kochen. {10}
+Zwiebel im Öl glasig braten, Spinat dazu und auftauen lassen. {6}
+Sahne angießen und kurz einkochen. {3}
+Lachs in der Sauce gar ziehen lassen. {4}
+Mit Zitrone und Pfeffer abschmecken, Nudeln unterheben.
+---
+tortilla|Spanische Tortilla|40|mittelmeer,veggie,wohlfuehl|herd|x
+kartoffeln 500, eier 5, zwiebeln 180, olivenoel 50, salat 1, essig 10, salz 4
+Kartoffeln und Zwiebeln in dünne Scheiben schneiden.
+Im Öl bei kleiner Hitze mit Deckel weich garen, ohne dass sie braun werden. {18}
+Eier mit Salz verquirlen, Kartoffeln unterheben und ziehen lassen. {5}
+In der Pfanne stocken lassen, mit einem Teller wenden und fertig braten. {8}
+In Stücken mit Salat servieren.
+---
+steak|Steak mit Ofenkartoffeln|45|eiweiss,wohlfuehl|herd+ofen/airfryer|x
+steak 400, kartoffeln 600, knoblauch 2, butter 25, salat 1, olivenoel 25, essig 10, salz 5, pfeffer 2
+Steaks eine halbe Stunde vorher aus dem Kühlschrank nehmen.
+Kartoffeln in Spalten mit Öl und Salz bei 200 °C backen. {32}
+Steaks trocken tupfen, salzen und in der sehr heißen Pfanne braten, je Seite zwei bis drei Minuten. {5}
+Butter und Knoblauch dazu, Steaks damit übergießen und ruhen lassen. {5}
+Mit Pfeffer, Kartoffeln und Salat servieren.
+---
+salamipizza|Pizza Salami|25|liefer|ofen|x
+pizzateig 400, tomatendose 200, kaese 120, salami 80, oregano 2, olivenoel 10, salz 2
+Ofen mit Blech auf 250 °C vorheizen. {15}
+Tomaten mit Oregano und Salz verrühren.
+Teig ausrollen, bestreichen, mit Käse und Salami belegen.
+Auf das heiße Blech ziehen und knusprig backen. {10}
+---
+linsensuppe|Rote Linsensuppe|25|leicht,veggie,schnell,wohlfuehl|herd+mixer/herd|x
+linsen 200, karotten 160, zwiebeln 90, knoblauch 1, tomatenmark 30, kreuzkuemmel 4, paprikapulver 3, bruehe 12, zitrone 1, fladenbrot 0.5, olivenoel 20
+Zwiebel, Karotten und Knoblauch würfeln und im Öl anschwitzen. {5}
+Tomatenmark und Gewürze kurz rösten.
+Linsen, 900 ml Wasser und Brühe dazu und weich kochen. {15}
+Glatt pürieren oder stückig lassen, mit Zitrone abschmecken.
+Mit Fladenbrot servieren.

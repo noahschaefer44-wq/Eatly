@@ -15,7 +15,7 @@ struct WeekPage: View {
                     VStack(alignment: .leading, spacing: 0) {
                         if !box.state.meals.isEmpty { money.padding(.bottom, 8) }
                         ForEach(box.state.meals.filter { $0.id != box.next?.id }) { m in if let r = box.recipe(m.recipe) { row(m, r); Line() } }
-                        if !box.state.meals.isEmpty { WordKey("Neue Woche ab heute") { Task { await box.planWeek() } }.padding(.top, 8) }
+                        if !box.state.meals.isEmpty { WordKey("Neue Woche ab heute") { Task { await box.newWeek() } }.padding(.top, 8) }
                     }.padding(.horizontal, 20).padding(.bottom, 32)
                 }
             }
@@ -79,7 +79,7 @@ struct WeekPage: View {
             HStack { Spacer(); RoundKey(icon: "ellipsis", label: "Einstellungen") { settings = true } }
             Title("Noch nichts geplant", "Ich suche dir \(box.state.wish.nights) Gerichte, die in dein Budget passen.")
             SlimeView(mood: .asleep).frame(height: 180).frame(maxWidth: .infinity)
-            WideKey("Woche planen") { Task { await box.planWeek() } }
+            WideKey("Woche planen") { Task { await box.newWeek() } }
         }.padding(20)
     }
 }

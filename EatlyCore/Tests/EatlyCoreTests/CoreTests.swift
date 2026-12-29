@@ -71,3 +71,27 @@ func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
     let b = Reader.recipe(caption: "Nudelauflauf 𝐙𝐮𝐭𝐚𝐭𝐞𝐧: 1️⃣ 250g Nudeln (gekocht) 2️⃣ 200ml Sahne 3️⃣ ½ Brokkoli 𝐙𝐮𝐛𝐞𝐫𝐞𝐢𝐭𝐮𝐧𝐠: 1️⃣ Nudeln 5 min vorkochen. 2️⃣ Alles 20 min backen.", spoken: "", id: "", c)
     #expect(b.portions.map(\.amount) == [250, 200, 200]); #expect(b.steps.map(\.minutes) == [5, 20])
 }
+@Test func nutrients() {
+    for r in c.recipes { let n = c.nutrition(r); #expect((300...1500).contains(n.kcal), "\(r.id) \(n.kcal)"); print(r.id, Int(n.kcal), "kcal", Int(n[.protein]), "g E", String(format: "%.1f g Salz", n[.salt]), n.best(3).map(\.name)) }
+    #expect(nutrientText(0.5, .b1) == "0,5 mg"); #expect(nutrientText(12.4, .iron) == "12 mg"); #expect(nutrientText(0, .iron) == "0 mg")
+}
+@Test func edibles() {
+    let b = EdibleBook.shared; #expect(b.all.count > 4000)
+    for q in ["banane", "apfel", "döner", "vollkornbrot", "kaffee", "haferflocken", "cola", "ei", "käsekuchen"] { let r = b.search(q); print(q, r.prefix(4).map(\.name)); #expect(!r.isEmpty, "\(q)") }
+    #expect(b.search("banane").first?.name == "Banane roh")
+}
+@Test func barcode() throws {
+    let j = #"{"product":{"product_name":"Skyr","brands":"Arla,X","serving_quantity":"150","nutriments":{"energy-kcal_100g":63,"proteins_100g":11,"calcium_100g":0.15}}}"#
+    let p = Barcode.read(Data(j.utf8)); #expect(p?.name == "Arla Skyr"); #expect(p?.per100[.calcium] == 150); #expect(p?.serving == 150); #expect(Barcode.url("abc") == nil)
+}
+@Test func leftovers() {
+    let r = c.recipes.first { $0.id == "carbonara" }!
+    let l = Basket.lines([(r, 2)], have: [], book: PriceBook(), shop: shop("edeka"), catalog: c).first { $0.id == "spaghetti" }!
+    #expect(l.left == 250)
+    #expect(!Basket.lines([(r, 2)], have: [], stock: ["spaghetti": 250], book: PriceBook(), shop: shop("edeka"), catalog: c).contains { $0.id == "spaghetti" })
+}
+@Test func planLimits() {
+    var w = PlanWish(); w.weekdayMax = 25; w.dislikes = ["champignons"]; w.budget = 90
+    let p = Planner.plan(w, recipes: c.recipes, book: PriceBook(), shop: shop("rewe"), catalog: c, limits: [25, 25, 25, 25, 25, nil, nil], seed: 11)
+    for (i, id) in p.recipes.enumerated() { let r = c.recipes.first { $0.id == id }!; if i < 5 { #expect(r.minutes <= 25, "\(id)") }; #expect(!r.portions.contains { $0.food == "champignons" }) }
+}

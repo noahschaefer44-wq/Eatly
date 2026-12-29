@@ -11,6 +11,8 @@ struct RecipePage: View {
     @State private var cook = false
     @State private var edit = false
     @State private var gone = false
+    @State private var note = false
+    @State private var words = ""
     private var r: Recipe { box.recipe(recipe.id) ?? recipe }
     private var factor: Double { Double(people) / Double(max(1, r.serves)) }
     var body: some View {
@@ -22,7 +24,8 @@ struct RecipePage: View {
                     Text(facts).font(.read).foregroundStyle(Ink.secondary).padding(.top, 4)
                     if let a = r.author, let s = r.source, let u = URL(string: s) { WordKey("Video von @\(a)") { openURL(u) } }
                     HStack(spacing: 20) { planMenu; WordKey(box.state.wish.liked.contains(r.id) ? "Gemerkt" : "Merken") { if box.state.wish.liked.contains(r.id) { box.state.wish.liked.remove(r.id) } else { box.like(r.id) } } }.padding(.top, 4)
-                    food.padding(.top, 16)
+                    if let n = box.state.notes[r.id], !n.isEmpty { Text("Beim nächsten Mal: \(n)").font(.read).foregroundStyle(Ink.primary).padding(14).frame(maxWidth: .infinity, alignment: .leading).background(Ink.plate, in: .rect(cornerRadius: 16, style: .continuous)).padding(.top, 10) }
+                    if box.state.detail > 0 { NutritionView(food: box.catalog.nutrition(r), per: "pro Teller").padding(.top, 20) }
                     HStack { Text("Zutaten").font(.ui(22, .semibold)).foregroundStyle(Ink.primary); Spacer(); Text("für").font(.read).foregroundStyle(Ink.secondary); Counter(title: "Personen", value: $people, range: 1...12) }.padding(.top, 28).padding(.bottom, 4)
                     ForEach(r.portions) { p in portion(p); Line() }
                     if r.guessed { Text("Im Video fehlten Mengen. Trag sie nach, dann stimmt auch die Einkaufsliste.").font(.small).foregroundStyle(Ink.secondary).padding(.top, 10) }
@@ -33,6 +36,7 @@ struct RecipePage: View {
                             VStack(alignment: .leading, spacing: 2) { Text(s.text).font(.read).foregroundStyle(Ink.primary).lineSpacing(3); if let m = s.minutes { Text("\(m) Minuten").font(.small).foregroundStyle(Ink.secondary) } }
                         }.padding(.vertical, 8).fixedSize(horizontal: false, vertical: true)
                     }
+                    WordKey(box.state.notes[r.id] == nil ? "Notiz für das nächste Mal" : "Notiz ändern") { words = box.state.notes[r.id] ?? ""; note = true }.padding(.top, 12)
                 }.padding(.horizontal, 20).padding(.top, 20).padding(.bottom, 24)
             }
         }
@@ -41,7 +45,8 @@ struct RecipePage: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar { if r.source != nil { ToolbarItem(placement: .primaryAction) { Menu { Button("Bearbeiten", systemImage: "pencil") { edit = true }; Button("Löschen", systemImage: "trash", role: .destructive) { gone = true } } label: { Image(systemName: "ellipsis") }.accessibilityLabel("Rezept ändern") } } }
         .confirmationDialog("„\(r.title)“ löschen?", isPresented: $gone, titleVisibility: .visible) { Button("Löschen", role: .destructive) { dismiss(); box.forget(r) } }
-        .fullScreenCover(isPresented: $cook) { CookPage(recipe: r, factor: factor) { if let meal, !meal.cooked { box.cooked(meal) } } }
+        .alert("Beim nächsten Mal", isPresented: $note) { TextField("Weniger Salz, mehr Knoblauch", text: $words); Button("Merken") { let t = words.trimmingCharacters(in: .whitespaces); box.state.notes[r.id] = t.isEmpty ? nil : t }; Button("Abbrechen", role: .cancel) {} }
+        .fullScreenCover(isPresented: $cook) { CookPage(recipe: r, factor: factor) { if let meal, !meal.cooked { box.cooked(meal) }; if box.state.diaryOn { box.eat(r) } } }
         .sheet(isPresented: $edit) { NavigationStack { RecipeEditor(recipe: r, photos: [], photo: Photo.image(r.id, side: 600)) { new, pic in box.keep(new, photo: pic); edit = false } } }
         .onAppear { if people == 0 { people = Int(box.state.wish.people) } }
         #if targetEnvironment(simulator)
@@ -61,23 +66,6 @@ struct RecipePage: View {
                 }
             }
         } label: { Text("Einplanen").font(.ui(17, .medium)).foregroundStyle(Ink.accent).frame(minHeight: 44).contentShape(Rectangle()) }
-    }
-    @ViewBuilder private var food: some View {
-        let n = box.catalog.nutrition(r)
-        if n.kcal > 50 {
-            let parts = [("Eiweiß", n.protein, Ink.accent), ("Kohlenhydrate", n.carbs, pair(0xD07A1C, 0xFFB45C)), ("Fett", n.fat, pair(0x2B5FD0, 0x8AAEFF))]
-            let all = max(1, n.protein * 4 + n.carbs * 4 + n.fat * 9)
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Rund \(Int((n.kcal / 10).rounded()) * 10) kcal pro Teller").font(.ui(17, .medium)).foregroundStyle(Ink.primary)
-                GeometryReader { g in
-                    HStack(spacing: 3) { ForEach(parts, id: \.0) { p in RoundedRectangle(cornerRadius: 4).fill(p.2).frame(width: max(4, (g.size.width - 6) * (p.0 == "Fett" ? 9 : 4) * p.1 / all)) } }
-                }.frame(height: 10).accessibilityHidden(true)
-                ViewThatFits { HStack(spacing: 16) { legend(parts) }; VStack(alignment: .leading, spacing: 4) { legend(parts) } }
-            }
-        }
-    }
-    private func legend(_ parts: [(String, Double, Color)]) -> some View {
-        ForEach(parts, id: \.0) { p in HStack(spacing: 6) { Circle().fill(p.2).frame(width: 8, height: 8); Text("\(p.0) \(Int(p.1.rounded())) g").font(.small).foregroundStyle(Ink.secondary).lineLimit(1) } }
     }
     private func portion(_ p: Portion) -> some View {
         HStack(spacing: 14) {

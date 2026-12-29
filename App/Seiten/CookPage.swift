@@ -5,6 +5,7 @@ import UserNotifications
 
 /// Ein Schritt, groß genug, um ihn vom Herd aus zu lesen. Timer laufen beim Blättern weiter.
 struct CookPage: View {
+    @Environment(Pantry.self) private var box
     @Environment(\.dismiss) private var dismiss
     @Environment(\.accessibilityReduceMotion) private var still
     var recipe: Recipe
@@ -64,6 +65,7 @@ struct CookPage: View {
             Spacer()
             SlimeView(mood: .happy, talking: true, inside: Photo.image(recipe.id, side: 80)).frame(width: 210, height: 222)
             Text("Meine Portion hab ich schon").font(.ui(26, .semibold)).foregroundStyle(Ink.primary).multilineTextAlignment(.center)
+            if box.state.diaryOn { Text("Ein Teller kommt ins Tagebuch.").font(.read).foregroundStyle(Ink.secondary) }
             Spacer()
         }.frame(maxWidth: .infinity)
     }

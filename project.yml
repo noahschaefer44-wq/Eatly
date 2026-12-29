@@ -35,6 +35,7 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLName: app.eatly.link
             CFBundleURLSchemes: [eatly]
+        NSCameraUsageDescription: Eatly fotografiert dein Essen fürs Tagebuch und liest Strichcodes. Die Fotos bleiben auf dem iPhone.
         NSSpeechRecognitionUsageDescription: Eatly hört sich den Ton eines Videos an, wenn es keine Untertitel hat, und schreibt daraus das Rezept.
     settings:
       base:

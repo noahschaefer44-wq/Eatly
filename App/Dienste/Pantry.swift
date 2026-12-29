@@ -14,17 +14,36 @@ struct Stand: Codable {
     /// false: Der Planer hat gesucht und nichts Günstigeres gefunden
     var inBudget = true
     var seen: Set<String> = []
+    /// Nährwerte: 0 aus, 1 Makros, 2 alles
+    var detail = 1
+    var diaryOn = true
+    var diary: [Bite] = []
+    /// „Beim nächsten Mal“ je Rezept
+    var notes: [String: String] = [:]
+    init() {}
+    /// Fehlt in einer älteren Datei ein Feld, behält es seinen Standard. Sonst wäre nach einem Update alles weg.
+    init(from decoder: Decoder) throws {
+        self.init()
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        func get<T: Decodable>(_ k: CodingKeys, _ into: inout T) { if let v = try? c.decodeIfPresent(T.self, forKey: k) { into = v } }
+        get(.ready, &ready); get(.shop, &shop); get(.wish, &wish); get(.meals, &meals); get(.ticked, &ticked); get(.extras, &extras); get(.prices, &prices); get(.clips, &clips)
+        get(.inBudget, &inBudget); get(.seen, &seen); get(.detail, &detail); get(.diaryOn, &diaryOn); get(.diary, &diary); get(.notes, &notes)
+    }
     struct Extra: Codable, Identifiable, Hashable { var id = UUID(); var name: String }
 }
 
 @Observable @MainActor final class Pantry {
-    var state: Stand { didSet { later() } }
+    var state: Stand { didSet { stamp += 1; later() } }
+    @ObservationIgnored private var stamp = 0
+    @ObservationIgnored private var kept: (stamp: Int, lines: [BasketLine])?
     var place = Place.week
     var clip: ClipJob?
     private(set) var planning = false
     let catalog = Catalog.shared
     @ObservationIgnored private var saver: Task<Void, Never>?
-    private static let file = URL.applicationSupportDirectory.appending(path: "stand.json")
+    nonisolated static let file = URL.applicationSupportDirectory.appending(path: "stand.json")
+    /// Reste, nach denen vor der neuen Woche gefragt wird
+    var asking: [Leftover]?
 
     init() {
         if let d = try? Data(contentsOf: Self.file) {
@@ -53,6 +72,20 @@ struct Stand: Codable {
     /// Das nächste Essen: heute oder der erste Tag, der noch kommt
     var next: Meal? { let t = Calendar.current.startOfDay(for: .now); return state.meals.first { $0.day >= t && !$0.cooked } ?? state.meals.first { $0.day >= t } }
 
+    struct Leftover: Identifiable, Hashable { var food: Food; var amount: Double; var on: Bool; var id: String { food.id } }
+    /// Neue Woche. Wurde eingekauft, fragt Eatly erst, was vom letzten Mal noch da ist.
+    func newWeek() async {
+        let rest = basket.filter { !$0.pantry && state.ticked.contains($0.id) && $0.left > 0 }.compactMap { l -> Leftover? in
+            guard let f = l.food, f.aisle != .ff, l.left / f.pack > 0.12 || f.unit == .st && l.left >= 1 else { return nil }
+            return Leftover(food: f, amount: l.left, on: [.vo, .tk].contains(f.aisle) || ["kartoffeln", "zwiebeln", "rotezwiebeln", "karotten", "knoblauch", "eier", "butter", "kaese", "parmesan"].contains(f.id))
+        }
+        if rest.isEmpty { state.wish.stock = [:]; await planWeek() } else { asking = rest }
+    }
+    func answer(_ rest: [Leftover]) async {
+        asking = nil
+        state.wish.stock = Dictionary(rest.filter(\.on).map { ($0.id, $0.amount) }, uniquingKeysWith: +)
+        await planWeek()
+    }
     func planWeek(from start: Date = .now) async {
         await run(keep: [:], avoid: [], start: Calendar.current.startOfDay(for: start))
         state.ticked = []
@@ -69,8 +102,12 @@ struct Stand: Codable {
         planning = true; defer { planning = false }
         var w = state.wish
         if let nights { w.nights = nights }; if let rest { w.doubleUp = rest }
+        let limits = (0..<w.nights).map { i -> Int? in
+            guard let d = Calendar.current.date(byAdding: .day, value: i, to: start) else { return nil }
+            return Calendar.current.isDateInWeekend(d) ? nil : w.weekdayMax
+        }
         let all = recipes, book = state.prices, shop = shop, cat = catalog, seed = UInt64.random(in: 1...UInt64.max)
-        let r = await Task.detached(priority: .userInitiated) { [w] in Planner.plan(w, recipes: all, book: book, shop: shop, catalog: cat, keep: keep, avoid: avoid, seed: seed) }.value
+        let r = await Task.detached(priority: .userInitiated) { [w] in Planner.plan(w, recipes: all, book: book, shop: shop, catalog: cat, keep: keep, avoid: avoid, limits: limits, seed: seed) }.value
         let cooked = Dictionary(state.meals.map { ($0.recipe, $0.cooked) }, uniquingKeysWith: { $0 || $1 })
         var out: [Meal] = [], ids = r.recipes[...]
         for i in 0..<(r.recipes.count + (r.restAt == nil ? 0 : 1)) {
@@ -98,9 +135,13 @@ struct Stand: Codable {
     // MARK: Einkauf
 
     var basket: [BasketLine] {
-        Basket.lines(state.meals.filter { !$0.rest }.compactMap { m in
-            recipe(m.recipe).map { r in (r, state.wish.people * (state.meals.contains { $0.rest && $0.recipe == m.recipe } ? 2 : 1)) }
-        }, have: state.wish.have, book: state.prices, shop: shop, catalog: catalog)
+        let now = state
+        if let kept, kept.stamp == stamp { return kept.lines }
+        let made = Basket.lines(now.meals.filter { !$0.rest }.compactMap { m in
+            recipe(m.recipe).map { r in (r, now.wish.people * (now.meals.contains { $0.rest && $0.recipe == m.recipe } ? 2 : 1)) }
+        }, have: state.wish.have, stock: state.wish.stock, book: state.prices, shop: shop, catalog: catalog)
+        kept = (stamp, made)
+        return made
     }
     var total: Double { Basket.total(basket) }
     var openCount: Int { basket.filter { !$0.pantry && !state.ticked.contains($0.id) }.count + state.extras.filter { !state.ticked.contains($0.id.uuidString) }.count }
@@ -110,6 +151,32 @@ struct Stand: Codable {
 
     func like(_ id: String) { state.wish.never.remove(id); state.wish.liked.insert(id); state.seen.insert(id) }
     func never(_ id: String) { state.wish.liked.remove(id); state.wish.never.insert(id); state.seen.insert(id) }
+
+    // MARK: Tagebuch
+
+    func eat(_ name: String, _ grams: Double?, _ food: Nutrition, photo: String? = nil, on day: Date = .now) {
+        let c = Calendar.current, when = c.isDateInToday(day) ? .now : c.date(bySettingHour: 12, minute: 0, second: 0, of: day) ?? day
+        state.diary.append(Bite(when: when, name: name, grams: grams, food: food, photo: photo))
+    }
+    func eat(_ r: Recipe) { eat(r.title, nil, catalog.nutrition(r), photo: r.id) }
+    func eaten(on day: Date) -> [Bite] { state.diary.filter { Calendar.current.isDate($0.when, inSameDayAs: day) }.sorted { $0.when < $1.when } }
+    func drop(_ b: Bite) { state.diary.removeAll { $0.id == b.id }; if let p = b.photo, p.hasPrefix("bissen-") { Photo.drop(p) } }
+
+    // MARK: Sicherung
+
+    struct Backup: Codable { var version = 1; var stand: Stand; var photos: [String: Data] }
+    func backup() throws -> URL {
+        let names = state.clips.map(\.id) + state.diary.compactMap(\.photo).filter { $0.hasPrefix("bissen-") }
+        let d = try JSONEncoder().encode(Backup(stand: state, photos: Dictionary(names.compactMap { n in Photo.data(n).map { (n, $0) } }, uniquingKeysWith: { a, _ in a })))
+        let u = URL.temporaryDirectory.appending(path: "Eatly-Sicherung.json"); try d.write(to: u, options: .atomic)
+        return u
+    }
+    func restore(_ u: URL) throws {
+        let open = u.startAccessingSecurityScopedResource(); defer { if open { u.stopAccessingSecurityScopedResource() } }
+        let b = try JSONDecoder().decode(Backup.self, from: Data(contentsOf: u))
+        for (n, d) in b.photos where n.range(of: "^(clip|bissen)-[A-Za-z0-9-]+$", options: .regularExpression) != nil { if let i = UIImage(data: d) { Photo.store(i, for: n) } }
+        state = b.stand; save()
+    }
 
     // MARK: TikTok
 

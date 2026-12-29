@@ -111,3 +111,10 @@ zucker|Zucker|gw|1000|g|1.29|400|0|100|0||x|sugar granulated|
 staerke|Speisestärke|gw|400|g|1.29|350|0.3|86|0.1||x|corn starch|stärke
 salz|Salz|gw|500|g|0.49|0|0|0|0||x|table salt|
 pfeffer|Pfeffer|gw|50|g|1.99|250|10|40|3||x|black pepper|
+kuerbis|Hokkaido-Kürbis|og|1000|g|2.99|||||1000||hokkaido|kürbis hokkaido kürbisse
+gulasch|Rindergulasch|ff|500|g|8.99|||||||x|gulaschfleisch rindergulaschfleisch rindfleisch
+steak|Rumpsteak|ff|200|g|6.99|||||200||x|steaks rindersteak
+risottoreis|Risottoreis|vo|500|g|2.49|||||||risotto rice|arborio
+falafel|Falafel|ku|200|g|2.99|||||||falafel|
+maultaschen|Maultaschen|ku|300|g|2.99|||||||maultaschen|
+salami|Salami in Scheiben|ff|100|g|1.99|||||||salami|

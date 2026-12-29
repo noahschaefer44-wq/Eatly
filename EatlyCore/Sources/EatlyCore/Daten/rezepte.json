@@ -5660,5 +5660,2791 @@
 "minutes": 3
 }
 ]
+},
+{
+"id": "kuerbissuppe",
+"title": "Kürbissuppe mit Kokos",
+"minutes": 35,
+"tastes": [
+"leicht",
+"veggie",
+"wohlfuehl"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"mixer"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "BD875F55-5F9B-5753-A583-12900B14E06D",
+"food": "kuerbis",
+"name": "Hokkaido-Kürbis",
+"amount": 700.0,
+"unit": "g"
+},
+{
+"id": "6A442B9A-D276-58D6-A5A2-8F602492E5E7",
+"food": "karotten",
+"name": "Karotten",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "6EE475D3-9E69-5EB2-9D4F-A77EFA58BEDC",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "C87FACBF-0A39-503E-893A-396D42B5924F",
+"food": "ingwer",
+"name": "Ingwer",
+"amount": 15.0,
+"unit": "g"
+},
+{
+"id": "D503766A-046F-5AC9-B77F-9C01683F2207",
+"food": "kokosmilch",
+"name": "Kokosmilch",
+"amount": 200.0,
+"unit": "ml"
+},
+{
+"id": "0C87BFE7-EC73-5C8B-8802-A518D5B689A6",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "F379E140-00CE-5D78-BD40-4D44E4E44297",
+"food": "limette",
+"name": "Limette",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "A5A86FA9-E91F-5F43-B391-1D119EA6D483",
+"food": "brot",
+"name": "Bauernbrot",
+"amount": 150.0,
+"unit": "g"
+},
+{
+"id": "75D9AA53-39F6-5E7F-BC9C-F0C335DC8FFF",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "7092858D-4D05-50EE-B795-DF3D30B9DDAB",
+"food": "salz",
+"name": "Salz",
+"amount": 3.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "D1C85F7D-BC14-5FB6-9D74-F227921F9E4B",
+"text": "Kürbis entkernen und mit Schale würfeln, Karotten und Zwiebel klein schneiden."
+},
+{
+"id": "54A01D39-4EBC-5BE1-BE5A-E9C8CD0F0082",
+"text": "Alles mit Ingwer im Öl anschwitzen.",
+"minutes": 6
+},
+{
+"id": "A84798C4-D61D-5A01-A4E8-350CE872A38A",
+"text": "700 ml Wasser und Brühe dazu und weich kochen.",
+"minutes": 18
+},
+{
+"id": "BA83AD3D-9D16-5C3C-96F3-43B326DBD8F6",
+"text": "Kokosmilch angießen und fein pürieren."
+},
+{
+"id": "3902D52F-CA29-5F3C-9F28-620A0F28A13D",
+"text": "Mit Limette und Salz abschmecken, Brot dazu."
+}
+]
+},
+{
+"id": "gulasch",
+"title": "Rindergulasch mit Nudeln",
+"minutes": 140,
+"tastes": [
+"wohlfuehl",
+"eiweiss",
+"bayerisch"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "C1427191-A9CD-5859-9B98-EA79877C048A",
+"food": "gulasch",
+"name": "Rindergulasch",
+"amount": 500.0,
+"unit": "g"
+},
+{
+"id": "7CD4EA1F-DB0C-5E06-8F0E-89069657E4A9",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 270.0,
+"unit": "g"
+},
+{
+"id": "66BC2C48-18D0-5C0E-AD59-CF2E28420F34",
+"food": "paprika",
+"name": "Paprika",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "39E557DC-FC2C-55BB-AF15-5A4DA1EE55CF",
+"food": "tomatenmark",
+"name": "Tomatenmark",
+"amount": 40.0,
+"unit": "g"
+},
+{
+"id": "BA0714FC-2D64-5CA8-92B9-1FA0941910AC",
+"food": "paprikapulver",
+"name": "Paprikapulver",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "98AF4F50-3329-5AA4-81CD-6F1F3A87AF60",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "EE03D849-FC0D-51B8-8067-352610741172",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "43681A54-D964-5450-8248-E6B11D46FE51",
+"food": "nudeln",
+"name": "Nudeln",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "49F18276-5758-5BB4-BCA8-E3C2A0E738E2",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 20.0,
+"unit": "ml"
+},
+{
+"id": "66E2974E-D40E-5C36-93EA-A349B4BEB94D",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "6A0616FF-F909-572E-842B-07F7A4364DBD",
+"text": "Fleisch trocken tupfen und in zwei Portionen kräftig anbraten.",
+"minutes": 8
+},
+{
+"id": "ABE9B61B-2A4E-5EDA-AA80-0A9DB6DBF812",
+"text": "Zwiebeln grob würfeln und im selben Topf goldbraun braten.",
+"minutes": 8
+},
+{
+"id": "941E7908-535C-5934-926D-EB925F354A63",
+"text": "Tomatenmark und Paprikapulver kurz mitrösten, mit 500 ml Wasser und Brühe ablöschen."
+},
+{
+"id": "13E61F2C-44B6-5DB0-BFAD-C2801FCC44E2",
+"text": "Fleisch zurück in den Topf und mit Deckel leise schmoren.",
+"minutes": 90
+},
+{
+"id": "449B470F-DF1A-5581-AC27-4011DAF5F3C2",
+"text": "Paprika in Streifen dazu und offen weiterköcheln, bis das Fleisch zerfällt.",
+"minutes": 20
+},
+{
+"id": "55B5DF66-38BE-59C5-AF47-4337A0821FA2",
+"text": "Nudeln in Salzwasser kochen und dazu servieren.",
+"minutes": 10
+}
+]
+},
+{
+"id": "tacos",
+"title": "Tacos mit Rinderhack",
+"minutes": 25,
+"tastes": [
+"liefer",
+"schnell",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "FA16163D-0B5A-5F38-9F03-A986A7D95659",
+"food": "wraps",
+"name": "Weizen-Tortillas",
+"amount": 4.0,
+"unit": "st"
+},
+{
+"id": "58472A5B-09B1-5B05-96BF-258F92B5CA60",
+"food": "hackrind",
+"name": "Rinderhack",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "5D25B9F0-4BEE-5443-A38B-C92AB4F5D24D",
+"food": "salat",
+"name": "Salatherz",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "975858F4-D6D7-5B29-BBB6-DBCA510D8A84",
+"food": "tomaten",
+"name": "Tomaten",
+"amount": 180.0,
+"unit": "g"
+},
+{
+"id": "F9C6C754-2857-5B36-AA7B-EDDFFEB7DE63",
+"food": "rotezwiebeln",
+"name": "Rote Zwiebeln",
+"amount": 45.0,
+"unit": "g"
+},
+{
+"id": "7C632C14-3E3F-5CE5-A89B-32E8C449EA6A",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 60.0,
+"unit": "g"
+},
+{
+"id": "00A54D2F-C6B6-5A03-9E59-B3D42BAFB9C4",
+"food": "schmand",
+"name": "Schmand",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "2591F6D5-8956-53CB-BB36-F1290CA5473A",
+"food": "limette",
+"name": "Limette",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "F1C25898-45CE-5E3E-86F1-E247FA66A6D2",
+"food": "kreuzkuemmel",
+"name": "Kreuzkümmel",
+"amount": 3.0,
+"unit": "g"
+},
+{
+"id": "536E6596-7F32-5985-9BB3-D41E9A74DF46",
+"food": "paprikapulver",
+"name": "Paprikapulver",
+"amount": 4.0,
+"unit": "g"
+},
+{
+"id": "CB220FAA-2AC0-59E5-9F88-0098EE7263B6",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "0619AEC7-1D4F-5615-937E-3E76DDC2ADD1",
+"food": "salz",
+"name": "Salz",
+"amount": 4.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "07FB5A24-4DC9-5AF6-B6EB-155F8AAEDDE0",
+"text": "Hack im Öl krümelig braun braten.",
+"minutes": 8
+},
+{
+"id": "C51A024C-620D-5037-B82C-00BED7B81737",
+"text": "Gewürze, Salz und einen Schluck Wasser dazu und einkochen.",
+"minutes": 2
+},
+{
+"id": "2FADB213-B930-5D20-A373-20B11B1B0467",
+"text": "Salat, Tomaten und Zwiebel fein schneiden."
+},
+{
+"id": "8BCC536E-F371-5BE3-9906-B8558C405B97",
+"text": "Wraps in der trockenen Pfanne erwärmen und halbieren."
+},
+{
+"id": "AEC8AC6E-813E-5C91-A931-3443B03E805A",
+"text": "Füllen, mit Schmand und Limette fertig machen."
+}
+]
+},
+{
+"id": "lachsbowl",
+"title": "Lachs-Bowl mit Avocado",
+"minutes": 25,
+"tastes": [
+"leicht",
+"eiweiss",
+"asiatisch"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "160A1E0E-A424-5ED6-9A30-70AC06C84805",
+"food": "lachs",
+"name": "Lachsfilet (TK)",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "DA41264D-E3AC-5E79-BC14-4B854FF374E0",
+"food": "reis",
+"name": "Reis",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "AD4698B2-E336-5AFE-BFF0-1BEEAA0D4C78",
+"food": "avocado",
+"name": "Avocado",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "CEA1A1F6-4291-5DCE-A10B-ECE6F240615B",
+"food": "gurke",
+"name": "Gurke",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "88C34BD3-E529-5799-8E66-EDAA34D4961A",
+"food": "karotten",
+"name": "Karotten",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "5B2D1F86-94E5-5173-82EC-7D9C05B72700",
+"food": "sojasauce",
+"name": "Sojasauce",
+"amount": 40.0,
+"unit": "ml"
+},
+{
+"id": "82338C7A-E123-514D-8DA1-D05824191E83",
+"food": "honig",
+"name": "Honig",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "3E979E14-3F6B-5AD0-89A9-7BB86607FE9F",
+"food": "limette",
+"name": "Limette",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "5C985535-358C-517F-946C-ECC05A09DCE5",
+"food": "fruehlingszwiebeln",
+"name": "Frühlingszwiebeln",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "E7EF0271-F9CA-519C-A95B-3DD64EB26A4C",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+}
+],
+"steps": [
+{
+"id": "9AADD9FE-707C-595D-A139-9851EBFEA029",
+"text": "Lachs auftauen. Reis kochen und etwas abkühlen lassen.",
+"minutes": 12
+},
+{
+"id": "15385FC8-FD5A-560B-93FB-1031EC434E3F",
+"text": "Lachs würfeln und rundum braten, bis er innen nicht mehr glasig ist.",
+"minutes": 6
+},
+{
+"id": "B143272F-F19B-5C4F-862B-7E3C7C441DF6",
+"text": "Sojasauce, Honig und Limettensaft verrühren."
+},
+{
+"id": "EBFB3D23-9466-55F5-B314-45E0448ADA7B",
+"text": "Gurke, Karotte und Avocado klein schneiden."
+},
+{
+"id": "EFA4CAE9-2390-5884-9B1F-8938889B05EF",
+"text": "Alles auf den Reis legen und mit Sauce beträufeln."
+}
+]
+},
+{
+"id": "fajitas",
+"title": "Hähnchen-Fajitas",
+"minutes": 25,
+"tastes": [
+"liefer",
+"schnell",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "F092193E-1B73-5078-9E94-665CE6251BEF",
+"food": "haehnchen",
+"name": "Hähnchenbrust",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "CBFA7F3C-82DD-59B6-98C9-08543D1BFBCA",
+"food": "paprika",
+"name": "Paprika",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "F3631E5C-9BFF-5D50-8307-51A76919C0BF",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "D2018604-5486-59F6-9165-BAF3BBAE3166",
+"food": "wraps",
+"name": "Weizen-Tortillas",
+"amount": 4.0,
+"unit": "st"
+},
+{
+"id": "0120A71B-FAAE-5B7D-BA59-93561AB162F3",
+"food": "schmand",
+"name": "Schmand",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "DD7F19F2-7D2A-508D-881C-67C7F8C58C81",
+"food": "limette",
+"name": "Limette",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "CE871B20-8EE0-533E-B705-4197179A7296",
+"food": "kreuzkuemmel",
+"name": "Kreuzkümmel",
+"amount": 4.0,
+"unit": "g"
+},
+{
+"id": "0883FD98-A51A-56DC-8E10-29A8278B8DB1",
+"food": "paprikapulver",
+"name": "Paprikapulver",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "CBA0D074-C7DB-586E-91E6-17EFEA5DE866",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 20.0,
+"unit": "ml"
+},
+{
+"id": "14435707-EAC5-544B-83EA-A5C601F953AE",
+"food": "salz",
+"name": "Salz",
+"amount": 4.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "CB2FF8C8-A7BA-52BB-A6F3-4A011E9704B5",
+"text": "Hähnchen, Paprika und Zwiebel in Streifen schneiden."
+},
+{
+"id": "AEA5A57D-4EA0-53BA-84BC-FC4C4CF4D0C3",
+"text": "Hähnchen mit Gewürzen und Salz mischen und scharf anbraten, bis es durch ist.",
+"minutes": 7
+},
+{
+"id": "4BD5B2BB-C7DE-579A-AC78-DEDB15C49B2D",
+"text": "Herausnehmen, Gemüse in derselben Pfanne braten. Es darf noch Biss haben.",
+"minutes": 6
+},
+{
+"id": "063EA20B-4666-5877-8F45-C5DF22FFCAB1",
+"text": "Hähnchen zurück in die Pfanne, Limette darüber."
+},
+{
+"id": "484424EE-2705-5030-AB54-E35CC073C69E",
+"text": "In warmen Wraps mit Schmand essen."
+}
+]
+},
+{
+"id": "risotto",
+"title": "Pilzrisotto",
+"minutes": 40,
+"tastes": [
+"wohlfuehl",
+"veggie",
+"mittelmeer"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "55E7BA0A-FDF5-59DD-90DE-610BE562D415",
+"food": "risottoreis",
+"name": "Risottoreis",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "E8AC0F51-11EA-5AA4-9D96-98267C007410",
+"food": "champignons",
+"name": "Champignons",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "72747883-9E46-5AF1-ABAD-BE53C497C58A",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "874E3699-2E34-559E-A321-35F7D99FA3C6",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "144793A2-1000-5E16-8B92-7C9AFFBA093A",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 14.0,
+"unit": "g"
+},
+{
+"id": "42360E4D-CF9D-5CDE-BE2B-665EF29198F2",
+"food": "parmesan",
+"name": "Hartkäse gerieben",
+"amount": 50.0,
+"unit": "g"
+},
+{
+"id": "FC22384E-7187-5FEF-AD70-34CA3B7EFCFB",
+"food": "butter",
+"name": "Butter",
+"amount": 30.0,
+"unit": "g"
+},
+{
+"id": "A860A28C-3F89-538A-83A8-2C4DCC4E164C",
+"food": "petersilie",
+"name": "Petersilie",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "2AAAD213-B06E-55D5-9582-1562349C6D3E",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 15.0,
+"unit": "ml"
+},
+{
+"id": "306B8BE0-D783-50AE-9F90-2832F8FFBC74",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "6D7954AA-414A-5315-B8A4-BFF217A27B8A",
+"text": "Einen Liter Wasser mit der Brühe heiß halten."
+},
+{
+"id": "994995F2-7912-5EFB-9118-5DB150D640E7",
+"text": "Pilze in Scheiben scharf anbraten und herausnehmen.",
+"minutes": 7
+},
+{
+"id": "C117C5A9-4CDA-5C55-BDA5-02475FD8CE59",
+"text": "Zwiebel und Knoblauch im Öl glasig braten, Reis kurz mitrösten.",
+"minutes": 4
+},
+{
+"id": "937A6F7A-3012-539B-ABF0-0B52CAE3654A",
+"text": "Brühe kellenweise angießen und rühren. Erst nachgießen, wenn sie fast weg ist.",
+"minutes": 20
+},
+{
+"id": "EC0E28E0-9CC5-5F74-BA6A-852879C6E73A",
+"text": "Butter und Hartkäse einrühren, Pilze und Petersilie unterheben."
+}
+]
+},
+{
+"id": "minestrone",
+"title": "Minestrone",
+"minutes": 35,
+"tastes": [
+"leicht",
+"veggie",
+"mittelmeer"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "58ADF9ED-BAE1-5948-98E4-06201EAFB748",
+"food": "karotten",
+"name": "Karotten",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "7811BA7F-8BC2-50D4-880A-2C2D7539538F",
+"food": "zucchini",
+"name": "Zucchini",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "6D4E2A9C-D571-5EA2-9858-3565AC8048EB",
+"food": "lauch",
+"name": "Lauch",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "DB3647D4-5C47-5356-AC25-AA75111B8CD9",
+"food": "kartoffeln",
+"name": "Kartoffeln",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "9DBE513C-96CF-5F06-A774-245553C09080",
+"food": "kidneybohnen",
+"name": "Kidneybohnen (Dose)",
+"amount": 255.0,
+"unit": "g"
+},
+{
+"id": "A97DF333-B332-51A9-8CB5-37A4BA9BA99B",
+"food": "tomatendose",
+"name": "Gehackte Tomaten",
+"amount": 400.0,
+"unit": "g"
+},
+{
+"id": "9254F33C-3B22-56B8-B1C7-CF169BDA1FC9",
+"food": "nudeln",
+"name": "Nudeln",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "66C07884-D604-5988-A5EB-A82744F7B872",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 12.0,
+"unit": "g"
+},
+{
+"id": "ABCB7D40-5C81-525F-A8B1-5383408D118E",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 15.0,
+"unit": "ml"
+},
+{
+"id": "3F6A1A46-828D-521C-B7F3-3BCC9911E2AC",
+"food": "parmesan",
+"name": "Hartkäse gerieben",
+"amount": 30.0,
+"unit": "g"
+},
+{
+"id": "E0B98621-1325-5352-957A-75875B190F28",
+"food": "basilikum",
+"name": "Basilikum",
+"amount": 0.5,
+"unit": "st"
+}
+],
+"steps": [
+{
+"id": "40F95F87-B91C-582B-86EC-BE2D3A7955CC",
+"text": "Gemüse klein würfeln und im Öl anschwitzen.",
+"minutes": 6
+},
+{
+"id": "F44FC4D0-2CE1-5DB6-8C84-C7986D149CDA",
+"text": "Tomaten, 800 ml Wasser und Brühe dazu und köcheln lassen.",
+"minutes": 12
+},
+{
+"id": "0B4D152C-A7A6-5D11-9B6B-319249DB91A5",
+"text": "Nudeln und abgespülte Bohnen in der Suppe garen.",
+"minutes": 10
+},
+{
+"id": "A00EA756-375F-5AF0-ADF5-8F88965036F1",
+"text": "Mit Hartkäse und Basilikum servieren."
+}
+]
+},
+{
+"id": "falafelwrap",
+"title": "Falafel im Fladenbrot",
+"minutes": 20,
+"tastes": [
+"liefer",
+"schnell",
+"veggie"
+],
+"gadgets": [
+[
+"herd",
+"ofen",
+"airfryer"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "D65F2C46-1D8E-56E1-8D32-CCC4F00B1B5A",
+"food": "falafel",
+"name": "Falafel",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "DBDA676A-56D6-5E01-A9D3-07C3E808FC13",
+"food": "fladenbrot",
+"name": "Fladenbrot",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "A0DA4507-A671-513C-A5EF-41B37CBBCF6C",
+"food": "joghurt",
+"name": "Naturjoghurt",
+"amount": 150.0,
+"unit": "g"
+},
+{
+"id": "735A4646-991C-5FA5-938C-8AFFCB77C1C2",
+"food": "gurke",
+"name": "Gurke",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "E9BDA115-36E5-5EDA-872C-212ADC72987C",
+"food": "tomaten",
+"name": "Tomaten",
+"amount": 180.0,
+"unit": "g"
+},
+{
+"id": "FC729F1E-3FA4-532B-890A-9AE69B6CF7D8",
+"food": "salat",
+"name": "Salatherz",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "FE4F0D58-7144-504C-85C2-4F9C6DB8DEA6",
+"food": "rotezwiebeln",
+"name": "Rote Zwiebeln",
+"amount": 45.0,
+"unit": "g"
+},
+{
+"id": "691C965C-A5D7-5948-9D91-B3D46FAC47D7",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "7E58F751-CECF-5BFD-8A6F-4419F3FF01D6",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "BBCBD7DE-931C-56DB-8A04-1726EE0F8E6A",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 15.0,
+"unit": "ml"
+},
+{
+"id": "C82B92E3-B126-56E6-B7F6-0CD57C36F07A",
+"food": "salz",
+"name": "Salz",
+"amount": 2.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "E1EB413D-1CEF-5799-A759-C3F429C73EA0",
+"text": "Falafel in Pfanne, Ofen oder Heißluftfritteuse knusprig machen.",
+"minutes": 10
+},
+{
+"id": "E71D9330-4EBE-5107-B7D1-D90322A9C88F",
+"text": "Joghurt mit Knoblauch, Zitrone und Salz verrühren."
+},
+{
+"id": "D25AD6E8-FF82-51ED-B30B-1B99942C91F4",
+"text": "Gemüse in dünne Scheiben schneiden."
+},
+{
+"id": "1D5A013F-EF46-50BA-840C-480E332D55DD",
+"text": "Brot aufwärmen, aufschneiden, bestreichen und füllen."
+}
+]
+},
+{
+"id": "avocadobrot",
+"title": "Avocado-Brot mit Ei",
+"minutes": 10,
+"tastes": [
+"schnell",
+"leicht",
+"veggie"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "B23AA13A-0A10-52F9-BAAE-D615F49CDA03",
+"food": "brot",
+"name": "Bauernbrot",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "370E004E-31A7-5F62-BB37-4756C6363090",
+"food": "avocado",
+"name": "Avocado",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "28298F12-0B12-50E1-ADB6-8773CB4CAC15",
+"food": "eier",
+"name": "Eier",
+"amount": 4.0,
+"unit": "st"
+},
+{
+"id": "DCC17C11-892A-5DCC-B0DE-57EA534A6A69",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "17F9FD23-CDCD-53F6-8043-D972600E8050",
+"food": "chili",
+"name": "Chilischote",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "AEBD88F1-4B0B-5767-B634-5D6CBEE490A3",
+"food": "salz",
+"name": "Salz",
+"amount": 2.0,
+"unit": "g"
+},
+{
+"id": "4C4412C4-D2D3-5E4F-9BF7-B0123A486710",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "9C05ABDD-950D-59FA-9760-19B9918B2606",
+"text": "Wasser in einer Pfanne sieden lassen, Eier einzeln hineingleiten und ziehen lassen.",
+"minutes": 4
+},
+{
+"id": "7E47E5B1-6C59-589C-8906-E50F203FEBC4",
+"text": "Brot rösten."
+},
+{
+"id": "56C47265-4665-52B2-A01B-2AB1CF8DA5FC",
+"text": "Avocado in Scheiben auf das Brot legen, Zitrone und Salz darüber."
+},
+{
+"id": "36502C28-33CB-521A-9454-789D9A945BB2",
+"text": "Eier aufsetzen, mit Chili und Pfeffer bestreuen."
+}
+]
+},
+{
+"id": "gratin",
+"title": "Kartoffelgratin mit Salat",
+"minutes": 65,
+"tastes": [
+"wohlfuehl",
+"veggie"
+],
+"gadgets": [
+[
+"ofen"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "8BE81148-D7EB-5509-89F1-6A3ACE958091",
+"food": "kartoffeln",
+"name": "Kartoffeln",
+"amount": 700.0,
+"unit": "g"
+},
+{
+"id": "51E363E2-F54B-57A9-B04E-CFCC225B4A22",
+"food": "sahne",
+"name": "Sahne",
+"amount": 200.0,
+"unit": "ml"
+},
+{
+"id": "B6AFD5AC-4332-5C2B-B936-99D1D9D08206",
+"food": "milch",
+"name": "Milch",
+"amount": 150.0,
+"unit": "ml"
+},
+{
+"id": "BD2ADE76-D4F8-5E9B-A7FB-4822B4347D22",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "18ABC149-6A8D-5AC3-8350-BC594E5AF258",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "6B296D44-D946-55B5-80AE-1CAEEF6840CD",
+"food": "salat",
+"name": "Salatherz",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "5AF8E228-D268-5FC5-A6C4-83CB846D8DBD",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 15.0,
+"unit": "ml"
+},
+{
+"id": "C3435993-2E77-5779-BA02-5121C25233FE",
+"food": "essig",
+"name": "Essig",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "A8E76FFE-6EF8-5BCD-B4C1-FED29A900AE3",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "2873FE36-FEEE-5017-85D5-D2B8A6562AEF",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "6DCE7908-F0CD-553C-80BC-F93BE3534D80",
+"text": "Ofen auf 180 °C vorheizen, eine Form mit Knoblauch ausreiben."
+},
+{
+"id": "389BFF45-A522-5847-A7DE-398F35DB34D7",
+"text": "Kartoffeln in sehr dünne Scheiben hobeln und einschichten."
+},
+{
+"id": "E0041007-D545-5C98-88F9-3DB7BB6D06A5",
+"text": "Sahne, Milch, Salz und Pfeffer verrühren und darübergießen."
+},
+{
+"id": "0E00B9CB-775E-5D6E-BD97-9DC2EAFA70D4",
+"text": "Mit Käse bestreuen und backen, bis eine Messerspitze leicht durchgeht.",
+"minutes": 50
+},
+{
+"id": "F3FE466A-C861-5015-BB3D-DF4DAED1C420",
+"text": "Salat mit Öl und Essig anmachen."
+}
+]
+},
+{
+"id": "caesar",
+"title": "Caesar Salad mit Hähnchen",
+"minutes": 25,
+"tastes": [
+"leicht",
+"eiweiss",
+"schnell"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "F520CC55-6BCF-5350-AC58-C4EDF81BD39E",
+"food": "haehnchen",
+"name": "Hähnchenbrust",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "4421CCC9-4F44-502E-B501-74236BF7AFA3",
+"food": "salat",
+"name": "Salatherz",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "B3B1703A-610B-5FB6-9623-B2B7E07FA8CE",
+"food": "brot",
+"name": "Bauernbrot",
+"amount": 100.0,
+"unit": "g"
+},
+{
+"id": "DE67D108-21D7-5477-A2C2-C6254105BDA5",
+"food": "parmesan",
+"name": "Hartkäse gerieben",
+"amount": 40.0,
+"unit": "g"
+},
+{
+"id": "A2CCFEF9-B077-5C16-B9ED-9B10EA4BD54A",
+"food": "joghurt",
+"name": "Naturjoghurt",
+"amount": 100.0,
+"unit": "g"
+},
+{
+"id": "16BAF834-0A09-594C-8C9F-B7193A133DFC",
+"food": "mayo",
+"name": "Mayonnaise",
+"amount": 30.0,
+"unit": "ml"
+},
+{
+"id": "A794AAB5-DD21-50F7-8553-905633B48FBA",
+"food": "senf",
+"name": "Senf",
+"amount": 5.0,
+"unit": "ml"
+},
+{
+"id": "2C5586EA-9676-5A57-A9CB-FB6AD4A32365",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "C6215637-14DD-5862-AB1A-2B7CA694A2A6",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "80BB551C-1C60-5E3B-81CC-DF650B21A711",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 25.0,
+"unit": "ml"
+},
+{
+"id": "D4E71EF8-44F6-57C3-AE75-34B94F1D6DAE",
+"food": "salz",
+"name": "Salz",
+"amount": 3.0,
+"unit": "g"
+},
+{
+"id": "18DC6362-E0F3-5E75-B8C4-BC77EB4AE94A",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "72FCB6AB-22FF-58F0-9248-4881D9EEE9E5",
+"text": "Hähnchen salzen und im Öl braten, bis es durch ist, dann ruhen lassen.",
+"minutes": 14
+},
+{
+"id": "93EB6581-2885-5B57-8772-32FF88DEB4B1",
+"text": "Brot würfeln und im Bratfett knusprig rösten.",
+"minutes": 4
+},
+{
+"id": "8B111FB5-F324-55D2-AC4A-15F61B7FC8AC",
+"text": "Joghurt, Mayonnaise, Senf, Zitrone, Knoblauch und die Hälfte vom Käse verrühren."
+},
+{
+"id": "C12A0838-584A-54D7-9575-108592D60624",
+"text": "Salat zupfen und im Dressing wenden."
+},
+{
+"id": "66E60199-D359-5B85-8A30-CD6332CA67A3",
+"text": "Hähnchen aufschneiden und mit Brotwürfeln und Käse darauflegen."
+}
+]
+},
+{
+"id": "macncheese",
+"title": "Mac and Cheese",
+"minutes": 30,
+"tastes": [
+"wohlfuehl",
+"liefer",
+"veggie"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "0BED669F-461B-5B2B-8168-0294338753DB",
+"food": "nudeln",
+"name": "Nudeln",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "60DBAB3E-77BF-5A36-AA88-DD5F6904A409",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 150.0,
+"unit": "g"
+},
+{
+"id": "432D0C18-9D9E-5C59-9DF9-14F1BD9445DE",
+"food": "milch",
+"name": "Milch",
+"amount": 350.0,
+"unit": "ml"
+},
+{
+"id": "CE58A577-49B1-5AE1-A198-DFFE9AEB68C4",
+"food": "butter",
+"name": "Butter",
+"amount": 25.0,
+"unit": "g"
+},
+{
+"id": "5CA971C4-CEAB-53DD-9E1F-9A74D15BA099",
+"food": "mehl",
+"name": "Mehl",
+"amount": 25.0,
+"unit": "g"
+},
+{
+"id": "6C975F53-526B-53CB-92D5-0596359B4BFF",
+"food": "senf",
+"name": "Senf",
+"amount": 5.0,
+"unit": "ml"
+},
+{
+"id": "EC59696F-79DC-5144-8ABB-568E8C17C1F8",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "B5500152-C45B-556B-821D-00A0CE48DC60",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "C272AE16-F2C0-51E7-B89C-5A887BA50BAD",
+"text": "Nudeln eine Minute kürzer als angegeben kochen.",
+"minutes": 8
+},
+{
+"id": "75A4F3A0-53F2-56AF-B84B-8248144B5586",
+"text": "Butter schmelzen, Mehl einrühren und kurz anschwitzen.",
+"minutes": 2
+},
+{
+"id": "4EF02EE9-94DB-5C59-B6F2-62C00BE33C78",
+"text": "Milch nach und nach mit dem Schneebesen einrühren und sämig köcheln.",
+"minutes": 5
+},
+{
+"id": "EA9F8BA6-6EB4-5BE6-862F-739EAFE287D3",
+"text": "Vom Herd ziehen, Käse und Senf darin schmelzen."
+},
+{
+"id": "D01F66CF-80B1-5686-A4B7-35C11E498791",
+"text": "Nudeln unterheben und sofort essen."
+}
+]
+},
+{
+"id": "suesssauer",
+"title": "Hähnchen süß-sauer",
+"minutes": 30,
+"tastes": [
+"asiatisch",
+"liefer"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "030F54F3-755F-5EAD-9B9A-4DD03E82B501",
+"food": "haehnchen",
+"name": "Hähnchenbrust",
+"amount": 350.0,
+"unit": "g"
+},
+{
+"id": "FE82E309-1709-58AE-907D-DDA84B1640B1",
+"food": "paprika",
+"name": "Paprika",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "92361184-B3A0-536B-AEAC-B549E0BCE798",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "F58A05CF-7541-53FA-857C-484F4CD781A3",
+"food": "reis",
+"name": "Reis",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "5217BA5D-3A17-54F0-A123-F90412B2A42A",
+"food": "staerke",
+"name": "Speisestärke",
+"amount": 30.0,
+"unit": "g"
+},
+{
+"id": "2C3F8ABD-DF8E-5396-86A7-36A5E0461D08",
+"food": "ketchup",
+"name": "Ketchup",
+"amount": 50.0,
+"unit": "ml"
+},
+{
+"id": "E303D3A1-D622-5DB1-A7EE-3B3E28BF46E3",
+"food": "essig",
+"name": "Essig",
+"amount": 30.0,
+"unit": "ml"
+},
+{
+"id": "51E0333F-BCB4-5D1E-9EF3-F6C2858C9207",
+"food": "zucker",
+"name": "Zucker",
+"amount": 20.0,
+"unit": "g"
+},
+{
+"id": "58DF0708-06DC-58F8-AC9F-5DE2549674B6",
+"food": "sojasauce",
+"name": "Sojasauce",
+"amount": 25.0,
+"unit": "ml"
+},
+{
+"id": "4D343653-E177-5AD7-93B2-031247A8441E",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 30.0,
+"unit": "ml"
+}
+],
+"steps": [
+{
+"id": "B6F0FFAF-055A-5E72-AACD-2205A4CF475F",
+"text": "Reis kochen.",
+"minutes": 12
+},
+{
+"id": "0C4482F2-4ED0-5162-BBFA-FAC05A6CEEBF",
+"text": "Hähnchen würfeln, in Stärke wälzen und im Öl knusprig durchbraten.",
+"minutes": 9
+},
+{
+"id": "3E0250C0-DD30-5E19-9D2C-6E990D50585C",
+"text": "Paprika und Zwiebel in Stücken kurz scharf braten.",
+"minutes": 4
+},
+{
+"id": "4FD96B8C-41B1-56A0-9491-9E7BB2B9C79C",
+"text": "Ketchup, Essig, Zucker, Sojasauce und 100 ml Wasser verrühren, angießen und eindicken lassen.",
+"minutes": 3
+},
+{
+"id": "7BF06523-A2CA-5631-BE91-6A0A310AA7D7",
+"text": "Hähnchen unterheben und mit Reis servieren."
+}
+]
+},
+{
+"id": "garnelenpasta",
+"title": "Garnelen-Linguine",
+"minutes": 20,
+"tastes": [
+"schnell",
+"mittelmeer",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "F7DD86C7-B62B-5A81-9C00-42F2C7C5BF11",
+"food": "spaghetti",
+"name": "Spaghetti",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "B8D8D793-A92B-5736-8D58-0977AB275BAD",
+"food": "garnelen",
+"name": "Garnelen (TK)",
+"amount": 225.0,
+"unit": "g"
+},
+{
+"id": "DE8D665B-BBAF-5123-9F81-63DFC8AE9E91",
+"food": "kirschtomaten",
+"name": "Kirschtomaten",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "B0A69462-FBF5-5EAD-A00D-456A92DA0A8A",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 3.0,
+"unit": "st"
+},
+{
+"id": "8A1DBCBD-17CA-582E-AAC2-F060549F7034",
+"food": "chili",
+"name": "Chilischote",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "2093845D-5792-548A-870C-C625253B2315",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 35.0,
+"unit": "ml"
+},
+{
+"id": "B597C536-3D14-55B1-B894-8F4ED1C5C87C",
+"food": "petersilie",
+"name": "Petersilie",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "8FC6880C-DE23-5681-B065-D6B19746DE8F",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "CFE7585D-651F-53C6-99A3-4D0FA385599B",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "E8079A74-E0BB-57BF-A221-8279EEEF320A",
+"text": "Garnelen auftauen und trocken tupfen."
+},
+{
+"id": "4960F87B-3C29-5939-A067-1713C9C9C18E",
+"text": "Nudeln in Salzwasser kochen, eine Tasse Wasser aufheben.",
+"minutes": 9
+},
+{
+"id": "F510755C-4128-5775-B63B-8E6EEAFCE484",
+"text": "Garnelen im Öl von beiden Seiten anbraten und herausnehmen.",
+"minutes": 3
+},
+{
+"id": "AAFEC17D-4530-5B00-A018-629589C81B2F",
+"text": "Knoblauch, Chili und halbierte Tomaten schmoren, bis sie Saft lassen.",
+"minutes": 5
+},
+{
+"id": "4760140E-21B1-5AF0-BC97-1889EED61493",
+"text": "Nudeln, Garnelen, etwas Nudelwasser, Zitrone und Petersilie unterheben."
+}
+]
+},
+{
+"id": "koreabowl",
+"title": "Koreanische Hack-Bowl",
+"minutes": 25,
+"tastes": [
+"asiatisch",
+"schnell",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "479A059B-B44F-55D0-ACD1-1175006B9377",
+"food": "hackrind",
+"name": "Rinderhack",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "6F8A0F86-61C2-5D09-A37B-E085F9B6A40B",
+"food": "reis",
+"name": "Reis",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "143F0D53-0CA3-5001-9A83-1AC9572210DF",
+"food": "karotten",
+"name": "Karotten",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "06EF2E1F-68DD-592B-8DE4-F4B7AB9CA9CD",
+"food": "gurke",
+"name": "Gurke",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "8299399D-F2A9-59BF-A2F0-9FF56C87D9D4",
+"food": "spinat",
+"name": "Blattspinat (TK)",
+"amount": 100.0,
+"unit": "g"
+},
+{
+"id": "DC13B78A-D1D7-5D20-9FC9-11EFD963B314",
+"food": "eier",
+"name": "Eier",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "52C49823-6A70-5541-A275-7DB93B4A0EF4",
+"food": "sojasauce",
+"name": "Sojasauce",
+"amount": 45.0,
+"unit": "ml"
+},
+{
+"id": "A2998A5F-4458-55D4-822F-A78B378FC160",
+"food": "honig",
+"name": "Honig",
+"amount": 20.0,
+"unit": "g"
+},
+{
+"id": "5F827D6C-2ACA-5908-ABAC-03E4C0DE457E",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "DF541F98-1DE7-5128-BB2B-4817B89D6CA5",
+"food": "ingwer",
+"name": "Ingwer",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "A270C771-B0BB-5F9F-B53F-81583CB7E0AE",
+"food": "chili",
+"name": "Chilischote",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "7F7E164D-074C-513B-8AAF-06489D63DA44",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 15.0,
+"unit": "ml"
+}
+],
+"steps": [
+{
+"id": "CEB9A941-9297-5968-95BE-BE4E9A7A5587",
+"text": "Reis kochen.",
+"minutes": 12
+},
+{
+"id": "169675CA-5064-5080-893A-586155826D74",
+"text": "Hack im Öl braun braten.",
+"minutes": 7
+},
+{
+"id": "4C7A07DE-4EF5-5A5F-B861-6EDB001AAEE5",
+"text": "Sojasauce, Honig, Knoblauch, Ingwer und Chili dazu und einkochen.",
+"minutes": 2
+},
+{
+"id": "3810263E-A856-5E50-8BC1-472D206B5231",
+"text": "Karotte und Gurke in feine Stifte schneiden, Spinat kurz in der Pfanne auftauen.",
+"minutes": 4
+},
+{
+"id": "393544DC-9971-5E81-B765-4134525D7B14",
+"text": "Spiegeleier braten und alles auf dem Reis anrichten.",
+"minutes": 3
+}
+]
+},
+{
+"id": "gefuelltepaprika",
+"title": "Gefüllte Paprika",
+"minutes": 55,
+"tastes": [
+"wohlfuehl",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"ofen"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "565AD964-F844-5303-9120-F22E16B2115B",
+"food": "paprika",
+"name": "Paprika",
+"amount": 3.0,
+"unit": "st"
+},
+{
+"id": "D04840A1-FDE0-57E3-BABC-499B8A025945",
+"food": "hackgemischt",
+"name": "Gemischtes Hack",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "E965658A-CB43-5F47-85D6-85930DA831ED",
+"food": "reis",
+"name": "Reis",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "FC937187-362E-5844-A895-AB282D438017",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "EABCCFC7-6E9E-59A4-853C-21E392362056",
+"food": "tomatendose",
+"name": "Gehackte Tomaten",
+"amount": 400.0,
+"unit": "g"
+},
+{
+"id": "D892938A-C374-58E7-A606-62AEA357EFF9",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 50.0,
+"unit": "g"
+},
+{
+"id": "490C6708-DD19-5FBC-8B39-A8BDCCACF5C2",
+"food": "paprikapulver",
+"name": "Paprikapulver",
+"amount": 4.0,
+"unit": "g"
+},
+{
+"id": "F4F19C14-2BDB-5937-AF70-88351BB551F9",
+"food": "oregano",
+"name": "Oregano",
+"amount": 2.0,
+"unit": "g"
+},
+{
+"id": "ECD5457B-ABF4-59E6-BD92-53AB79D6A3E3",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "725491A1-DFCD-5BFC-9D57-59EBB5DFBC8F",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "D39AB28B-57D7-561B-BC09-FC65A25600F9",
+"text": "Ofen auf 180 °C vorheizen. Reis halb gar kochen.",
+"minutes": 8
+},
+{
+"id": "5C891192-8CAB-5F0A-927C-5BBAF196FC9C",
+"text": "Zwiebel würfeln und mit rohem Hack, Reis und Gewürzen verkneten."
+},
+{
+"id": "C773F5AE-2AD8-517A-A742-7EAFB41C1A73",
+"text": "Paprika halbieren, entkernen und füllen."
+},
+{
+"id": "E7B2D088-119D-59E0-87A2-03FEAF36CA50",
+"text": "Tomaten in eine Form geben, Paprika hineinsetzen und mit Käse bestreuen."
+},
+{
+"id": "FDFFA01D-F3C1-511A-BADF-4A1918A46F51",
+"text": "Backen, bis das Hack durch und die Paprika weich ist.",
+"minutes": 38
+}
+]
+},
+{
+"id": "halloumiburger",
+"title": "Halloumi-Burger",
+"minutes": 20,
+"tastes": [
+"liefer",
+"schnell",
+"veggie"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "DCC99F16-27C5-527A-9D89-85F378EC095A",
+"food": "halloumi",
+"name": "Grillkäse",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "7B6EDBB6-8810-5678-AD9A-2F222DE59E0A",
+"food": "burgerbroetchen",
+"name": "Burgerbrötchen",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "2F9DB85E-1B52-59DE-9D2A-9850D99E0178",
+"food": "tomaten",
+"name": "Tomaten",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "F5DB9C8C-DEAF-59A7-902B-00CEB4357F2D",
+"food": "salat",
+"name": "Salatherz",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "958D3714-F5D8-55CE-B836-FF6AA9CB2A5E",
+"food": "rotezwiebeln",
+"name": "Rote Zwiebeln",
+"amount": 45.0,
+"unit": "g"
+},
+{
+"id": "368E77D9-D694-509F-B7F2-65F4A71742FB",
+"food": "joghurt",
+"name": "Naturjoghurt",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "5994A95B-6226-504E-A3D4-10FB86C40239",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "C4A69757-34DE-50BA-AEA9-056B85F53D6F",
+"food": "honig",
+"name": "Honig",
+"amount": 10.0,
+"unit": "g"
+},
+{
+"id": "71A76634-06DA-5F1A-873D-057E95109F9A",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 10.0,
+"unit": "ml"
+}
+],
+"steps": [
+{
+"id": "F370D381-68F9-53ED-BDFC-D03BECBAF902",
+"text": "Joghurt mit Zitrone und Honig verrühren."
+},
+{
+"id": "5830727B-4BB5-5473-A644-62E26DA26CB7",
+"text": "Brötchen anrösten.",
+"minutes": 2
+},
+{
+"id": "0551A114-6804-5EEA-B626-3451DBE6F126",
+"text": "Grillkäse in Scheiben im Öl goldbraun braten.",
+"minutes": 5
+},
+{
+"id": "3EA83D3D-10BE-5966-BBBE-F7EEB751FFC7",
+"text": "Mit Salat, Tomate, Zwiebel und Sauce stapeln und sofort essen. Kalt wird der Käse zäh."
+}
+]
+},
+{
+"id": "tomatensuppe",
+"title": "Tomatensuppe mit Käsetoast",
+"minutes": 30,
+"tastes": [
+"wohlfuehl",
+"veggie"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"mixer"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "D00C8E77-140D-5BF2-A917-7736F2DC342E",
+"food": "tomatendose",
+"name": "Gehackte Tomaten",
+"amount": 800.0,
+"unit": "g"
+},
+{
+"id": "9C4D4E4D-F003-56AF-A951-AFD15E30E099",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "30A426BA-8F32-5184-92CE-CD37B27BA81F",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "2B3A3178-6938-5591-A449-354D6CEE0F12",
+"food": "sahne",
+"name": "Sahne",
+"amount": 80.0,
+"unit": "ml"
+},
+{
+"id": "3780E513-5FD8-5FD1-A6E5-9AAC9F6A25B9",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 6.0,
+"unit": "g"
+},
+{
+"id": "D2598E05-C264-5220-A9CC-4F788D10DCF0",
+"food": "zucker",
+"name": "Zucker",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "213F757F-A36B-556B-B51E-7B534B45E5CC",
+"food": "toast",
+"name": "Toastbrot",
+"amount": 100.0,
+"unit": "g"
+},
+{
+"id": "0704B8A1-3357-56D2-A250-2F79314211EF",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "8CE96836-2A3A-5809-B7E3-974F1E93A80A",
+"food": "basilikum",
+"name": "Basilikum",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "3107E6DF-CBAC-5D79-9882-F8D92CCCFC02",
+"food": "butter",
+"name": "Butter",
+"amount": 15.0,
+"unit": "g"
+},
+{
+"id": "C1EE59C6-6C1E-5493-83FD-92C4F1C7C507",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 15.0,
+"unit": "ml"
+},
+{
+"id": "242E823C-6CD3-5D3B-89EC-6F5D9F7C0995",
+"food": "salz",
+"name": "Salz",
+"amount": 3.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "82BBC776-276A-5C77-A25A-3623766AB675",
+"text": "Zwiebel und Knoblauch im Öl weich braten.",
+"minutes": 5
+},
+{
+"id": "5ACC9794-7FD2-5A3C-8C44-8D5A65477A3E",
+"text": "Tomaten, 200 ml Wasser, Brühe und Zucker dazu und köcheln lassen.",
+"minutes": 15
+},
+{
+"id": "3D425F2E-D5D3-5B0A-89F6-D22E4DE4A222",
+"text": "Toast mit Käse belegen, zusammenklappen und in Butter knusprig braten.",
+"minutes": 5
+},
+{
+"id": "783E4470-0729-5D3B-AB77-6DEB71E3269F",
+"text": "Suppe pürieren, Sahne einrühren und mit Basilikum servieren."
+}
+]
+},
+{
+"id": "maultaschen",
+"title": "Geröstete Maultaschen mit Ei",
+"minutes": 15,
+"tastes": [
+"schnell",
+"wohlfuehl",
+"bayerisch"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "A70F8428-86E7-50E9-A666-14143F5B169E",
+"food": "maultaschen",
+"name": "Maultaschen",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "F13E0965-EC56-5B87-B13D-1B0907A26546",
+"food": "eier",
+"name": "Eier",
+"amount": 3.0,
+"unit": "st"
+},
+{
+"id": "CBDD8F84-FC7C-55CE-A00F-B49D44A5290D",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "ACC80F55-07F2-565C-82E2-2124F40D49DB",
+"food": "schnittlauch",
+"name": "Schnittlauch",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "5F21C70D-F866-541B-A21D-8E57F334CBB5",
+"food": "butter",
+"name": "Butter",
+"amount": 20.0,
+"unit": "g"
+},
+{
+"id": "DE2E8DCE-CF70-51AA-A029-31A8E5E902F4",
+"food": "salat",
+"name": "Salatherz",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "6EB18821-275D-5C32-86B5-577C536DE053",
+"food": "essig",
+"name": "Essig",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "30E66042-C444-5AD9-946C-2F6BC001FCF8",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "F9DA3847-859F-5A92-A6EF-A33E00D845C1",
+"food": "salz",
+"name": "Salz",
+"amount": 2.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "075689EC-4804-5866-9814-BFD05AB78286",
+"text": "Maultaschen in Streifen schneiden."
+},
+{
+"id": "D556B9BD-531B-5772-8CA1-9D4B1CECD4EA",
+"text": "Zwiebel in der Butter goldbraun braten.",
+"minutes": 5
+},
+{
+"id": "22D6DFD9-CDB6-5ED4-9FD0-5247F13FC38F",
+"text": "Maultaschen dazu und rundum anrösten.",
+"minutes": 5
+},
+{
+"id": "066ECA28-14A9-5753-BF15-55E7E46195C2",
+"text": "Verquirlte Eier darübergießen und stocken lassen.",
+"minutes": 2
+},
+{
+"id": "4C82469F-21F7-520E-BC44-4805C7F862EC",
+"text": "Mit Schnittlauch und Salat servieren."
+}
+]
+},
+{
+"id": "kaiserschmarrn",
+"title": "Kaiserschmarrn mit Apfelmus",
+"minutes": 30,
+"tastes": [
+"bayerisch",
+"veggie",
+"wohlfuehl"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"mixer",
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "53EBCE62-3EE0-528F-9334-0B675A382FC0",
+"food": "mehl",
+"name": "Mehl",
+"amount": 130.0,
+"unit": "g"
+},
+{
+"id": "97263356-B326-5D90-B5B0-28D8F8FA1D48",
+"food": "milch",
+"name": "Milch",
+"amount": 220.0,
+"unit": "ml"
+},
+{
+"id": "42BC7193-8E07-5767-8261-EA4C19F28F88",
+"food": "eier",
+"name": "Eier",
+"amount": 4.0,
+"unit": "st"
+},
+{
+"id": "A8B2568B-49D3-5A9E-A678-85A036478C6A",
+"food": "zucker",
+"name": "Zucker",
+"amount": 30.0,
+"unit": "g"
+},
+{
+"id": "E34D8366-FEB0-52F7-8D68-8E987A1B9B28",
+"food": "butter",
+"name": "Butter",
+"amount": 35.0,
+"unit": "g"
+},
+{
+"id": "46F7E6EF-E226-5D5C-9D2E-33B12B59FE80",
+"food": "apfel",
+"name": "Äpfel",
+"amount": 300.0,
+"unit": "g"
+},
+{
+"id": "F43F37D9-5A7A-5D5D-A121-A2ED7129E577",
+"food": "salz",
+"name": "Salz",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "B16D052A-6DFC-5C13-8E6D-72776669C966",
+"text": "Äpfel würfeln und mit etwas Wasser weich dünsten, dann zerdrücken.",
+"minutes": 10
+},
+{
+"id": "B720C6B6-F559-596D-B764-E7667CEE563C",
+"text": "Eier trennen, Eiweiß mit Salz steif schlagen."
+},
+{
+"id": "D59341B9-1BBA-5AA4-AE7F-0BE6D3926855",
+"text": "Mehl, Milch, Eigelb und die Hälfte vom Zucker glatt rühren, Eischnee unterheben."
+},
+{
+"id": "6255293E-5166-59C6-A161-6C29E592DE92",
+"text": "Teig in Butter bei mittlerer Hitze backen, bis die Unterseite braun ist.",
+"minutes": 5
+},
+{
+"id": "5AFE40FC-BC35-5B8B-8E60-0A9A6B07DB16",
+"text": "Wenden, fertig backen und mit zwei Gabeln zerreißen.",
+"minutes": 4
+},
+{
+"id": "5C707346-1A71-593A-9005-D310364D9369",
+"text": "Restlichen Zucker darüber und kurz karamellisieren."
+}
+]
+},
+{
+"id": "lachspasta",
+"title": "Lachs-Sahne-Nudeln",
+"minutes": 20,
+"tastes": [
+"schnell",
+"wohlfuehl",
+"eiweiss"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "42190ECD-016D-5C71-9F2A-49E4993ED3F2",
+"food": "nudeln",
+"name": "Nudeln",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "92DB6CA4-14A8-51B5-AE41-CA0DDC6EF36E",
+"food": "lachs",
+"name": "Lachsfilet (TK)",
+"amount": 250.0,
+"unit": "g"
+},
+{
+"id": "829F115A-50C5-5017-B455-7C3BB2083D2B",
+"food": "sahne",
+"name": "Sahne",
+"amount": 200.0,
+"unit": "ml"
+},
+{
+"id": "AC756880-4A00-5EF4-93FE-D34C06DDC5C2",
+"food": "spinat",
+"name": "Blattspinat (TK)",
+"amount": 150.0,
+"unit": "g"
+},
+{
+"id": "ABDB949F-FBD0-5F6F-8236-9C985608BE3C",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 45.0,
+"unit": "g"
+},
+{
+"id": "2C5777D9-FC36-5338-B508-69C63F295919",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "BACB058F-0A2E-59CD-B54E-4BA882A9D1F7",
+"food": "rapsoel",
+"name": "Rapsöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "3D3AB688-7E3D-5456-9EBC-A6F0D63829F2",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "7BF12D4B-7057-5384-9252-6D10CFE01C18",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 1.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "174F8A03-3D03-5263-AD7A-E7CABB2F4EFA",
+"text": "Lachs auftauen und würfeln. Nudeln kochen.",
+"minutes": 10
+},
+{
+"id": "5C356776-7304-56DB-AD86-A5F8513EA75E",
+"text": "Zwiebel im Öl glasig braten, Spinat dazu und auftauen lassen.",
+"minutes": 6
+},
+{
+"id": "E2993BB5-FCF3-5213-8744-61CE4674B66C",
+"text": "Sahne angießen und kurz einkochen.",
+"minutes": 3
+},
+{
+"id": "E2636D66-2B34-5759-8519-445130B61850",
+"text": "Lachs in der Sauce gar ziehen lassen.",
+"minutes": 4
+},
+{
+"id": "58439BEF-00D6-513C-B158-220FBF80A519",
+"text": "Mit Zitrone und Pfeffer abschmecken, Nudeln unterheben."
+}
+]
+},
+{
+"id": "tortilla",
+"title": "Spanische Tortilla",
+"minutes": 40,
+"tastes": [
+"mittelmeer",
+"veggie",
+"wohlfuehl"
+],
+"gadgets": [
+[
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "A0647EA0-07A7-5F5C-A9FE-A064B8FC962E",
+"food": "kartoffeln",
+"name": "Kartoffeln",
+"amount": 500.0,
+"unit": "g"
+},
+{
+"id": "5091CEA5-1D1E-5617-AF87-33A9555912FA",
+"food": "eier",
+"name": "Eier",
+"amount": 5.0,
+"unit": "st"
+},
+{
+"id": "E1ED8F94-B06D-56AE-9F55-295F0CBBBFC2",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 180.0,
+"unit": "g"
+},
+{
+"id": "5C4542E6-672E-565C-936E-6EA681837CBA",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 50.0,
+"unit": "ml"
+},
+{
+"id": "4976CA30-AECF-536F-99EC-490941CFFD68",
+"food": "salat",
+"name": "Salatherz",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "F575ABB9-14BF-5977-9E83-5923BB63F99B",
+"food": "essig",
+"name": "Essig",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "AACB5B46-BBDA-5D7B-BF8E-4B3723C79F52",
+"food": "salz",
+"name": "Salz",
+"amount": 4.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "D48CDBB9-8391-5029-9FF0-7193551212D5",
+"text": "Kartoffeln und Zwiebeln in dünne Scheiben schneiden."
+},
+{
+"id": "830CACDA-06B8-5DC7-9A58-CA01F139BA37",
+"text": "Im Öl bei kleiner Hitze mit Deckel weich garen, ohne dass sie braun werden.",
+"minutes": 18
+},
+{
+"id": "01D43902-62A2-5E38-B420-A65F12FB8121",
+"text": "Eier mit Salz verquirlen, Kartoffeln unterheben und ziehen lassen.",
+"minutes": 5
+},
+{
+"id": "397D6E5E-1B6F-5A7B-9D63-D40A057AEC69",
+"text": "In der Pfanne stocken lassen, mit einem Teller wenden und fertig braten.",
+"minutes": 8
+},
+{
+"id": "CB109642-41CC-5026-AF60-57B1E032C862",
+"text": "In Stücken mit Salat servieren."
+}
+]
+},
+{
+"id": "steak",
+"title": "Steak mit Ofenkartoffeln",
+"minutes": 45,
+"tastes": [
+"eiweiss",
+"wohlfuehl"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"ofen",
+"airfryer"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "1617CDA2-2629-5D02-A2DF-AFC70E7EB13F",
+"food": "steak",
+"name": "Rumpsteak",
+"amount": 400.0,
+"unit": "g"
+},
+{
+"id": "D1AACF06-A6C1-53AA-B92A-B460F0A3A31A",
+"food": "kartoffeln",
+"name": "Kartoffeln",
+"amount": 600.0,
+"unit": "g"
+},
+{
+"id": "6C66C9AC-2CF5-557C-94EF-532C22794F9D",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 2.0,
+"unit": "st"
+},
+{
+"id": "90AE5529-3A10-5A88-90F7-75C5FACE596E",
+"food": "butter",
+"name": "Butter",
+"amount": 25.0,
+"unit": "g"
+},
+{
+"id": "6374DC6E-070E-524A-9C41-B4085877C5C1",
+"food": "salat",
+"name": "Salatherz",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "361E0A32-DD5C-539D-A525-8E69EC892A0D",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 25.0,
+"unit": "ml"
+},
+{
+"id": "DCC05C0D-B826-57CA-9943-DE00E4609BC1",
+"food": "essig",
+"name": "Essig",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "CC1CE808-4F37-5361-A3D9-D6EB0FD4F5D4",
+"food": "salz",
+"name": "Salz",
+"amount": 5.0,
+"unit": "g"
+},
+{
+"id": "FCF6A576-C327-516B-8F03-CD5724E0CE80",
+"food": "pfeffer",
+"name": "Pfeffer",
+"amount": 2.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "64A8B839-A016-50D1-B1DC-4B34AB1F209A",
+"text": "Steaks eine halbe Stunde vorher aus dem Kühlschrank nehmen."
+},
+{
+"id": "E7114336-A856-5DA1-99D5-E1A01CE60B57",
+"text": "Kartoffeln in Spalten mit Öl und Salz bei 200 °C backen.",
+"minutes": 32
+},
+{
+"id": "DE282112-56B8-5CFE-9EA6-649E25E2BF27",
+"text": "Steaks trocken tupfen, salzen und in der sehr heißen Pfanne braten, je Seite zwei bis drei Minuten.",
+"minutes": 5
+},
+{
+"id": "694C8633-FF12-5023-8CFB-9019E33256E1",
+"text": "Butter und Knoblauch dazu, Steaks damit übergießen und ruhen lassen.",
+"minutes": 5
+},
+{
+"id": "ABD8CE4C-28EE-5917-9193-0309E16C25FA",
+"text": "Mit Pfeffer, Kartoffeln und Salat servieren."
+}
+]
+},
+{
+"id": "salamipizza",
+"title": "Pizza Salami",
+"minutes": 25,
+"tastes": [
+"liefer"
+],
+"gadgets": [
+[
+"ofen"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "55697D5D-4D24-5BD7-AE89-B544FB7723E1",
+"food": "pizzateig",
+"name": "Pizzateig",
+"amount": 400.0,
+"unit": "g"
+},
+{
+"id": "8D465483-5347-526E-B496-08997F0BB525",
+"food": "tomatendose",
+"name": "Gehackte Tomaten",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "6B85D96D-73EF-5175-A868-1929E7DBAEBD",
+"food": "kaese",
+"name": "Reibekäse",
+"amount": 120.0,
+"unit": "g"
+},
+{
+"id": "B2F43B58-935D-512B-ABCC-F4A6796801E8",
+"food": "salami",
+"name": "Salami in Scheiben",
+"amount": 80.0,
+"unit": "g"
+},
+{
+"id": "4E289A40-E739-5079-BC7A-0560EBCBFB16",
+"food": "oregano",
+"name": "Oregano",
+"amount": 2.0,
+"unit": "g"
+},
+{
+"id": "E1747435-AA5B-5FFC-BEB3-D95653774216",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 10.0,
+"unit": "ml"
+},
+{
+"id": "F8B2225F-0DBB-5ECB-8C9A-FAC0EB1487CF",
+"food": "salz",
+"name": "Salz",
+"amount": 2.0,
+"unit": "g"
+}
+],
+"steps": [
+{
+"id": "5F70ACBC-A3F4-5D4E-9C1B-B297F59F0A4B",
+"text": "Ofen mit Blech auf 250 °C vorheizen.",
+"minutes": 15
+},
+{
+"id": "AF31DA2B-6ABA-5FE1-B01B-1121436BB2B3",
+"text": "Tomaten mit Oregano und Salz verrühren."
+},
+{
+"id": "82DA9DC6-E3B9-576B-802C-A898B780A4CE",
+"text": "Teig ausrollen, bestreichen, mit Käse und Salami belegen."
+},
+{
+"id": "0C1F7B6C-8361-5A78-80C8-2F3CA6C71950",
+"text": "Auf das heiße Blech ziehen und knusprig backen.",
+"minutes": 10
+}
+]
+},
+{
+"id": "linsensuppe",
+"title": "Rote Linsensuppe",
+"minutes": 25,
+"tastes": [
+"leicht",
+"veggie",
+"schnell",
+"wohlfuehl"
+],
+"gadgets": [
+[
+"herd"
+],
+[
+"mixer",
+"herd"
+]
+],
+"serves": 2,
+"guessed": false,
+"portions": [
+{
+"id": "1E447B39-0F2E-5E8B-8C6E-74421C673206",
+"food": "linsen",
+"name": "Rote Linsen",
+"amount": 200.0,
+"unit": "g"
+},
+{
+"id": "78C63DE2-F3B8-536B-8E41-A1445A0589C6",
+"food": "karotten",
+"name": "Karotten",
+"amount": 160.0,
+"unit": "g"
+},
+{
+"id": "A3565493-76EA-54A5-959B-C4F17A7978F0",
+"food": "zwiebeln",
+"name": "Zwiebeln",
+"amount": 90.0,
+"unit": "g"
+},
+{
+"id": "26108918-B67E-52DD-A70D-C63F3D1E32C3",
+"food": "knoblauch",
+"name": "Knoblauch",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "A484BC35-2791-5A9F-AC6B-4F35261D4EEA",
+"food": "tomatenmark",
+"name": "Tomatenmark",
+"amount": 30.0,
+"unit": "g"
+},
+{
+"id": "8033AFC8-0B25-5D1B-95C2-68D57C561FB7",
+"food": "kreuzkuemmel",
+"name": "Kreuzkümmel",
+"amount": 4.0,
+"unit": "g"
+},
+{
+"id": "13D5E152-056D-567E-952F-D7D1550DA39C",
+"food": "paprikapulver",
+"name": "Paprikapulver",
+"amount": 3.0,
+"unit": "g"
+},
+{
+"id": "D8089B61-B27F-5F94-8208-2A2434B50FE0",
+"food": "bruehe",
+"name": "Gemüsebrühe",
+"amount": 12.0,
+"unit": "g"
+},
+{
+"id": "1E506DBA-997E-557D-BE3F-BF92569AAD7E",
+"food": "zitrone",
+"name": "Zitrone",
+"amount": 1.0,
+"unit": "st"
+},
+{
+"id": "FFBD78D8-55AC-5868-8097-0501B467076C",
+"food": "fladenbrot",
+"name": "Fladenbrot",
+"amount": 0.5,
+"unit": "st"
+},
+{
+"id": "03A80673-0CB9-572D-9DFF-7640D20AB536",
+"food": "olivenoel",
+"name": "Olivenöl",
+"amount": 20.0,
+"unit": "ml"
+}
+],
+"steps": [
+{
+"id": "CF4AF01F-0790-5A2A-A0D1-A7505E01944E",
+"text": "Zwiebel, Karotten und Knoblauch würfeln und im Öl anschwitzen.",
+"minutes": 5
+},
+{
+"id": "6CC62668-92AE-5283-BBBD-98CD0C8D27B3",
+"text": "Tomatenmark und Gewürze kurz rösten."
+},
+{
+"id": "26E766BC-B115-5628-A61E-19E56F86C2BD",
+"text": "Linsen, 900 ml Wasser und Brühe dazu und weich kochen.",
+"minutes": 15
+},
+{
+"id": "0649D525-05D9-5630-96B7-8EC230167980",
+"text": "Glatt pürieren oder stückig lassen, mit Zitrone abschmecken."
+},
+{
+"id": "8FCEAFFE-F615-5B68-B317-1B960BDE70AB",
+"text": "Mit Fladenbrot servieren."
+}
+]
 }
 ]

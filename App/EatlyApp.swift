@@ -14,7 +14,7 @@ import SwiftUI
         }
     }
 }
-enum Place: String { case week, list, swipe, book }
+enum Place: String { case week, list, swipe, book, diary }
 
 struct RootView: View {
     @Environment(Pantry.self) private var box
@@ -26,12 +26,14 @@ struct RootView: View {
             if box.state.ready {
                 TabView(selection: $box.place) {
                     Tab("Woche", systemImage: "fork.knife", value: Place.week) { WeekPage() }
-                    Tab("Einkauf", systemImage: "basket", value: Place.list) { ListPage() }.badge(box.openCount)
+                    Tab("Einkauf", systemImage: "basket", value: Place.list) { ListPage() }
                     Tab("Swipen", systemImage: "hand.draw", value: Place.swipe) { SwipePage() }
                     Tab("Rezepte", systemImage: "book", value: Place.book) { BookPage() }
+                    if box.state.diaryOn { Tab("Tagebuch", systemImage: "square.and.pencil", value: Place.diary) { DiaryPage() } }
                 }
             } else { SetupFlow() }
         }
+        .sheet(isPresented: Binding(get: { box.asking != nil }, set: { if !$0 { box.asking = nil } })) { LeftoverSheet(rest: box.asking ?? []).environment(box) }
         .sheet(item: $box.clip) { ClipPageView(job: $0).environment(box) }
         .onChange(of: phase) { _, p in if p != .active { box.save() } }
         #if targetEnvironment(simulator)
