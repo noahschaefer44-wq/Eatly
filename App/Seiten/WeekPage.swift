@@ -15,6 +15,7 @@ struct WeekPage: View {
                     VStack(alignment: .leading, spacing: 0) {
                         if box.next != nil { money.padding(.bottom, 8) }
                         ForEach(box.next == nil ? [] : box.state.meals.filter { $0.id != box.next?.id }) { m in if let r = box.recipe(m.recipe) { row(m, r); Line() } }
+                        if box.next != nil { treats(.fruehstueck, "Zum Frühstück"); treats(.snack, "Zwischendurch"); treats(.beilage, "Dazu") }
                         if box.next != nil { WordKey("Neue Woche ab heute") { Task { await box.newWeek() } }.padding(.top, 8) }
                     }.padding(.horizontal, 20).padding(.bottom, 32)
                 }
@@ -55,6 +56,25 @@ struct WeekPage: View {
             menu(m) { Image(systemName: "ellipsis").font(.system(size: 17, weight: .semibold)).foregroundStyle(Ink.secondary).frame(width: 44, height: 44).contentShape(Rectangle()) }.accessibilityLabel("\(r.title) ändern")
         }.padding(.vertical, 12)
     }
+    @ViewBuilder private func treats(_ c: Course, _ name: String) -> some View {
+        let list = box.treats(c)
+        if !list.isEmpty {
+            Text(name).font(.ui(22, .semibold)).foregroundStyle(Ink.primary).padding(.top, 28).accessibilityAddTraits(.isHeader)
+            ForEach(list) { t in
+                if let r = box.recipe(t.recipe) {
+                    HStack(spacing: 4) {
+                        Button { path.append(r.id) } label: { DishRow(recipe: r, note: t.done ? "Schon gegessen" : "", size: 64) }.buttonStyle(PressStyle())
+                        Menu {
+                            Button("Etwas anderes", systemImage: "arrow.triangle.2.circlepath") { Task { await box.swap(t) } }
+                            Button(t.done ? "Doch noch da" : "Schon gegessen", systemImage: "checkmark") { if let i = box.state.treats.firstIndex(of: t) { withAnimation(.calm) { box.state.treats[i].done.toggle() }; if !t.done, box.state.diaryOn { box.eat(r) } } }
+                            Button("Streichen", systemImage: "trash", role: .destructive) { withAnimation(.calm) { box.state.treats.removeAll { $0.id == t.id } } }
+                        } label: { Image(systemName: "ellipsis").font(.system(size: 17, weight: .semibold)).foregroundStyle(Ink.secondary).frame(width: 44, height: 44).contentShape(Rectangle()) }.accessibilityLabel("\(r.title) ändern")
+                    }.padding(.vertical, 10)
+                    Line()
+                }
+            }
+        }
+    }
     private func menu(_ m: Meal, @ViewBuilder label: () -> some View) -> some View {
         Menu {
             if !m.rest { Button("Anderes Gericht", systemImage: "arrow.triangle.2.circlepath") { Task { await box.swap(m) } } }
@@ -71,15 +91,16 @@ struct WeekPage: View {
                 Text("bei \(box.shop.name), geschätzt").font(.read).foregroundStyle(Ink.secondary)
             }
             PenLine(color: Ink.line, seed: 3).frame(height: 8).overlay(alignment: .leading) { PenLine(color: t > b ? Ink.warn : Ink.accent, seed: 3, progress: min(1, t / max(1, b))) }
-            Text(t > b ? "\((t - b).euro) über deinem Budget. " + (box.state.inBudget ? "Tausch ein Gericht, dann wird es günstiger." : "Billiger bekomme ich die Woche hier nicht hin.") : "\((b - t).euro) unter deinem Budget von \(Int(b)) €").font(.small).foregroundStyle(t > b ? Ink.warn : Ink.secondary)
+            Text(t > b ? "\((t - b).euro) über deinem Budget. " + (box.state.inBudget ? "Tausch ein Gericht, dann wird es günstiger." : (box.state.treats.isEmpty ? "Billiger bekomme ich die Woche hier nicht hin." : "Ohne Frühstück und Snacks wird es günstiger.")) : "\((b - t).euro) unter deinem Budget von \(Int(b)) €").font(.small).foregroundStyle(t > b ? Ink.warn : Ink.secondary)
         }.padding(.vertical, 8)
     }
     private var empty: some View {
-        VStack(alignment: .leading, spacing: 20) {
+        let none = box.catalog.left(box.state.wish) == 0
+        return VStack(alignment: .leading, spacing: 20) {
             HStack { Spacer(); RoundKey(icon: "ellipsis", label: "Einstellungen") { settings = true } }
-            Title("Noch nichts geplant", "Ich suche dir \(box.state.wish.nights) Gerichte, die in dein Budget passen.")
+            Title(none ? "Da bleibt nichts übrig" : "Noch nichts geplant", none ? "Zu deinen Angaben passt kein Gericht. Schau unter Einstellungen bei Ernährung, Küche und „Schmeckt mir nicht“." : "Ich suche dir \(box.state.wish.nights) Gerichte, die in dein Budget passen.")
             SlimeView(mood: .asleep).frame(height: 180).frame(maxWidth: .infinity)
-            WideKey("Woche planen") { Task { await box.newWeek() } }
+            WideKey("Woche planen") { Task { await box.newWeek() } }.disabled(none)
         }.padding(20)
     }
 }

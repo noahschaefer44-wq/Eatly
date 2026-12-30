@@ -11,6 +11,8 @@ extension Pantry {
         var s = Stand(); s.ready = true; s.wish.budget = 55; s.wish.tastes = [.schnell, .wohlfuehl]
         let day = Calendar.current.startOfDay(for: .now)
         for (i, id) in ["shakshuka", "carbonara", "kaesespaetzle", "currykokos", "flammkuchen", "burger", "ramen"].enumerated() { s.meals.append(Meal(day: Calendar.current.date(byAdding: .day, value: i, to: day)!, recipe: id)) }
+        s.treats = ["overnightoats", "proteinriegel", "nachos"].map { .init(recipe: $0) }
+        if d.bool(forKey: "streng") { s.wish.avoid = [.laktose]; s.wish.dislikes = ["champignons"] }
         s.ticked = ["eier", "paprika", "zwiebeln"]; s.extras = [.init(name: "Spülmittel")]
         state = s
         s.detail = d.object(forKey: "tiefe") == nil ? 1 : d.integer(forKey: "tiefe")

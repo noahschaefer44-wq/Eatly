@@ -1,0 +1,27 @@
+# Davon gibt es in jedem größeren Laden eine Fassung ohne: Zutat, dann wofür. Alles andere wird bei einer Unverträglichkeit weggelassen.
+milch laktose pflanzlich
+butter laktose pflanzlich
+sahne laktose pflanzlich
+joghurt laktose pflanzlich
+honig pflanzlich
+schmand laktose
+quark laktose
+skyr laktose
+frischkaese laktose
+kaese laktose
+mozzarella laktose
+feta laktose
+mascarpone laktose
+toast gluten
+brot gluten
+nudeln gluten
+spaghetti gluten
+lasagneplatten gluten
+mehl gluten
+semmelbroesel gluten
+haferflocken gluten
+sojasauce gluten
+wraps gluten
+burgerbroetchen gluten
+pizzateig gluten
+gnocchi gluten

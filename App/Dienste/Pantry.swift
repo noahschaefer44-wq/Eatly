@@ -7,6 +7,8 @@ struct Stand: Codable {
     var shop = "edeka"
     var wish = PlanWish()
     var meals: [Meal] = []
+    /// Frühstücke und Snacks der Woche, ohne festen Tag
+    var treats: [Treat] = []
     var ticked: Set<String> = []
     var extras: [Extra] = []
     var prices = PriceBook()
@@ -26,9 +28,10 @@ struct Stand: Codable {
         self.init()
         let c = try decoder.container(keyedBy: CodingKeys.self)
         func get<T: Decodable>(_ k: CodingKeys, _ into: inout T) { if let v = try? c.decodeIfPresent(T.self, forKey: k) { into = v } }
-        get(.ready, &ready); get(.shop, &shop); get(.wish, &wish); get(.meals, &meals); get(.ticked, &ticked); get(.extras, &extras); get(.prices, &prices); get(.clips, &clips)
+        get(.ready, &ready); get(.shop, &shop); get(.wish, &wish); get(.meals, &meals); get(.treats, &treats); get(.ticked, &ticked); get(.extras, &extras); get(.prices, &prices); get(.clips, &clips)
         get(.inBudget, &inBudget); get(.seen, &seen); get(.detail, &detail); get(.diaryOn, &diaryOn); get(.diary, &diary); get(.notes, &notes)
     }
+    struct Treat: Codable, Identifiable, Hashable { var id = UUID(); var recipe: String; var done = false }
     struct Extra: Codable, Identifiable, Hashable { var id = UUID(); var name: String }
 }
 
@@ -39,7 +42,13 @@ struct Stand: Codable {
     var place = Place.week
     var clip: ClipJob?
     private(set) var planning = false
-    let catalog = Catalog.shared
+    /// Angepasst an Unverträglichkeiten: Dann heißt die Milch hier „Milch, laktosefrei“ und kostet auch so.
+    var catalog: Catalog {
+        let w = state.wish, key = "\(w.avoid.map(\.rawValue).sorted())\(w.diet)\(w.swaps)"
+        if let made, made.key == key { return made.catalog }
+        let c = Catalog.shared.adapted(to: w); made = (key, c); return c
+    }
+    @ObservationIgnored private var made: (key: String, catalog: Catalog)?
     @ObservationIgnored private var saver: Task<Void, Never>?
     nonisolated static let file = URL.applicationSupportDirectory.appending(path: "stand.json")
     /// Reste, nach denen vor der neuen Woche gefragt wird
@@ -67,6 +76,13 @@ struct Stand: Codable {
     var recipes: [Recipe] { state.clips + catalog.recipes }
     func recipe(_ id: String) -> Recipe? { recipes.first { $0.id == id } }
 
+    func suits(_ r: Recipe) -> Bool { catalog.suits(r, state.wish) }
+    /// Der Name aus dem Rezept, außer es wird etwas anderes gekauft
+    func label(_ p: Portion) -> String {
+        guard let f = catalog.food(p.food), let was = Catalog.shared.food(p.food), f.name != was.name else { return p.name }
+        return f.name
+    }
+
     // MARK: Woche
 
     /// Das nächste Essen: heute oder der erste Tag, der noch kommt
@@ -89,15 +105,35 @@ struct Stand: Codable {
     func planWeek(from start: Date = .now) async {
         guard !planning else { return }
         let first = Calendar.current.startOfDay(for: start), days = (0..<state.wish.nights).compactMap { Calendar.current.date(byAdding: .day, value: $0, to: first) }
-        let r = await search(state.wish, keep: [:], avoid: [], days: days)
+        // Für Frühstück und Snacks bleibt etwas übrig
+        var w = state.wish; w.budget -= min(w.budget * 0.35, Double(w.breakfasts + w.snacks) * w.people)
+        let r = await search(w, keep: [:], avoid: [], days: days)
         var out: [Meal] = [], ids = r.recipes[...]
         for (i, day) in days.enumerated() {
             if i == r.restAt, let last = out.last { out.append(Meal(day: day, recipe: last.recipe, rest: true)); continue }
             guard let id = ids.popFirst() else { break }
             out.append(Meal(day: day, recipe: id))
         }
-        state.meals = out; state.inBudget = r.inBudget; state.ticked = []
+        state.meals = out; state.treats = []; state.ticked = []
+        await addTreats(.fruehstueck, state.wish.breakfasts); await addTreats(.snack, state.wish.snacks)
+        state.inBudget = total <= state.wish.budget + 0.001
     }
+    private func addTreats(_ course: Course, _ n: Int, not avoid: Set<String> = []) async {
+        guard n > 0 else { return }
+        let w = state.wish, base = dishes, all = recipes, book = state.prices, shop = shop, cat = catalog, seed = UInt64.random(in: 1...UInt64.max)
+        let ids = await Task.detached(priority: .userInitiated) { Planner.extras(course, count: n, w, base: base, recipes: all, book: book, shop: shop, catalog: cat, avoid: avoid, seed: seed) }.value
+        state.treats += ids.map { .init(recipe: $0) }
+    }
+    func treats(_ c: Course) -> [Stand.Treat] { state.treats.filter { recipe($0.recipe)?.course == c } }
+    func swap(_ t: Stand.Treat) async {
+        guard let c = recipe(t.recipe)?.course, let i = state.treats.firstIndex(of: t) else { return }
+        let had = Set(state.treats.map(\.recipe)); state.treats.remove(at: i)
+        await addTreats(c, 1, not: had)
+        // Der neue rückt an die alte Stelle. Gab es nichts anderes, bleibt der alte.
+        if let new = state.treats.last, !had.contains(new.recipe) { state.treats.removeLast(); state.treats.insert(new, at: min(i, state.treats.count)) } else { state.treats.insert(t, at: min(i, state.treats.count)) }
+    }
+    func hasTreat(_ id: String) -> Bool { state.treats.contains { $0.recipe == id } }
+    func toggleTreat(_ id: String) { if hasTreat(id) { state.treats.removeAll { $0.recipe == id } } else { state.treats.append(.init(recipe: id)) } }
     /// Tauscht genau dieses Gericht. Alle anderen Tage bleiben, wo sie sind.
     func swap(_ m: Meal) async {
         let cooks = state.meals.filter { !$0.rest }
@@ -133,12 +169,17 @@ struct Stand: Codable {
 
     // MARK: Einkauf
 
-    var basket: [BasketLine] {
+    /// Alles, wofür eingekauft wird, und für wie viele
+    private var dishes: [(recipe: Recipe, people: Double)] {
         let now = state
-        if let kept, kept.stamp == stamp { return kept.lines }
-        let made = Basket.lines(now.meals.filter { !$0.rest }.compactMap { m in
+        return now.meals.filter { !$0.rest }.compactMap { m in
             recipe(m.recipe).map { r in (r, now.wish.people * (now.meals.contains { $0.rest && $0.recipe == m.recipe } ? 2 : 1)) }
-        }, have: state.wish.have, stock: state.wish.stock, book: state.prices, shop: shop, catalog: catalog)
+        } + now.treats.compactMap { t in recipe(t.recipe).map { r in (r, r.eaters(now.wish.people)) } }
+    }
+    var basket: [BasketLine] {
+        let list = dishes
+        if let kept, kept.stamp == stamp { return kept.lines }
+        let made = Basket.lines(list, have: state.wish.have, stock: state.wish.stock, book: state.prices, shop: shop, catalog: catalog)
         kept = (stamp, made)
         return made
     }
@@ -192,10 +233,11 @@ struct Stand: Codable {
         if let i = state.clips.firstIndex(where: { $0.id == r.id }) { state.clips[i] = r } else { state.clips.insert(r, at: 0) }
     }
     func forget(_ r: Recipe) {
-        state.clips.removeAll { $0.id == r.id }; state.meals.removeAll { $0.recipe == r.id }; state.wish.liked.remove(r.id); Photo.drop(r.id)
+        state.clips.removeAll { $0.id == r.id }; state.meals.removeAll { $0.recipe == r.id }; state.treats.removeAll { $0.recipe == r.id }; state.wish.liked.remove(r.id); Photo.drop(r.id)
     }
 }
 
+extension Recipe { var time: String { bought ? "Fertig gekauft" : "\(minutes) Minuten" } }
 extension Double { var euro: String { formatted(.currency(code: "EUR").locale(Locale(identifier: "de_DE"))) } }
 extension Date {
     var dayName: String {

@@ -1,11 +1,11 @@
 import Foundation
 
 public enum Aisle: String, Codable, CaseIterable, Sendable {
-    case og, br, ff, ku, vo, gw, tk, so
+    case og, br, ff, ku, vo, gw, sn, tk, so
     public var name: String {
         switch self {
         case .og: "Obst und Gemüse"; case .br: "Brot"; case .ff: "Fleisch und Wurst"; case .ku: "Kühlregal"
-        case .vo: "Vorrat"; case .gw: "Gewürze und Öl"; case .tk: "Tiefkühl"; case .so: "Sonst noch"
+        case .vo: "Vorrat"; case .gw: "Gewürze und Öl"; case .sn: "Süßes und Snacks"; case .tk: "Tiefkühl"; case .so: "Sonst noch"
         }
     }
 }
@@ -21,6 +21,10 @@ public struct Food: Codable, Hashable, Sendable, Identifiable {
     /// Steht meist schon zu Hause (Öl, Salz, Gewürze)
     public var pantry: Bool
     public var also: [String]
+    /// Was drinsteckt: Unverträglichkeiten, Fleisch, Schwein
+    public var has: Set<String> = []
+    /// Wofür es im Laden eine Fassung ohne gibt: laktose, gluten, pflanzlich
+    public var swap: Set<String> = []
     public func grams(_ amount: Double) -> Double { unit == .st ? amount * (piece ?? 1) : amount }
 }
 
@@ -56,6 +60,12 @@ public enum Gadget: String, Codable, CaseIterable, Sendable, Identifiable {
     public var name: String { switch self { case .herd: "Herd"; case .ofen: "Backofen"; case .airfryer: "Heißluftfritteuse"; case .mikro: "Mikrowelle"; case .mixer: "Mixer" } }
 }
 
+public enum Course: String, Codable, CaseIterable, Sendable, Identifiable {
+    case abend, fruehstueck, snack, beilage
+    public var id: String { rawValue }
+    public var name: String { switch self { case .abend: "Abendessen"; case .fruehstueck: "Frühstück"; case .snack: "Snacks"; case .beilage: "Beilagen" } }
+}
+
 public struct Recipe: Codable, Hashable, Sendable, Identifiable {
     public var id: String, title: String, minutes: Int
     public var tastes: [Taste]
@@ -69,6 +79,13 @@ public struct Recipe: Codable, Hashable, Sendable, Identifiable {
     public var source: String?
     public var author: String?
     public var guessed: Bool
+    /// Fehlt bei älteren Rezepten aus Videos, dann ist es ein Abendessen
+    public var kind: Course?
+    public var course: Course { kind ?? .abend }
+    /// Gibt es so im Laden, nichts zu kochen
+    public var bought: Bool { source == nil && steps.isEmpty }
+    /// Ein Blech Brownies backt man ganz, auch zu zweit
+    public func eaters(_ people: Double) -> Double { course != .abend && serves > 2 ? max(people, Double(serves)) : people }
     public init(id: String, title: String, minutes: Int, tastes: [Taste] = [], gadgets: [[Gadget]] = [], serves: Int = 2, portions: [Portion], steps: [Step], source: String? = nil, author: String? = nil, guessed: Bool = false) {
         self.id = id; self.title = title; self.minutes = minutes; self.tastes = tastes; self.gadgets = gadgets; self.serves = serves; self.portions = portions; self.steps = steps; self.source = source; self.author = author; self.guessed = guessed
     }
@@ -101,6 +118,20 @@ public struct Catalog: Sendable {
         return Catalog(foods: load("zutaten", [Food].self), recipes: load("rezepte", [Recipe].self), shops: load("laeden", [Shop].self))
     }()
     public func food(_ id: String?) -> Food? { id.flatMap { byID[$0] } }
+
+    /// Derselbe Katalog mit laktosefreier Milch, glutenfreien Nudeln oder Pflanzendrink, je nachdem, was jemand verträgt.
+    public func adapted(to w: PlanWish) -> Catalog {
+        guard w.swaps, w.strict else { return self }
+        return Catalog(foods: foods.map { f in
+            var f = f, notes: [String] = []
+            let milk = w.avoid.contains(.milch) || w.diet == .vegan
+            if f.swap.contains("pflanzlich"), milk { f.has.subtract(["milch", "laktose", "tier"]); f.price *= 1.3; notes.append("pflanzlich") }
+            else if f.swap.contains("laktose"), w.avoid.contains(.laktose) { f.has.remove("laktose"); f.price *= 1.25; notes.append("laktosefrei") }
+            if f.swap.contains("gluten"), w.avoid.contains(.gluten) { f.has.remove("gluten"); f.price *= 1.8; notes.append("glutenfrei") }
+            if !notes.isEmpty { f.also.append(f.name); f.name = f.id == "honig" ? "Agavendicksaft" : f.name + ", " + notes.joined(separator: " und ") }
+            return f
+        }, recipes: recipes, shops: shops)
+    }
 
     static func fold(_ s: String) -> String {
         let cut = s.lowercased().replacingOccurrences(of: "\\(.*?\\)", with: " ", options: .regularExpression)

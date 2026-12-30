@@ -118,3 +118,41 @@ risottoreis|Risottoreis|vo|500|g|2.49|||||||risotto rice|arborio
 falafel|Falafel|ku|200|g|2.99|||||||falafel|
 maultaschen|Maultaschen|ku|300|g|2.99|||||||maultaschen|
 salami|Salami in Scheiben|ff|100|g|1.99|||||||salami|
+bananen|Bananen|og|1000|g|1.99|79|1|18|0.2|120|||banane banana
+mango|Mango|og|1|st|1.99|60|0.8|13|0.4|300|||
+rucola|Rucola|og|125|g|1.79|21|2.6|2|0.6||||rauke arugula
+datteln|Datteln|vo|200|g|2.49|290|2|65|0.5|8|||dattel dates
+ananas|Ananas (Dose)|vo|340|g|1.79|61|0.4|14|0.1||||ananas
+beeren|Beerenmischung (TK)|tk|500|g|3.79|50|1|8|0.4||||beeren himbeeren heidelbeeren blaubeeren berries
+haferflocken|Haferflocken|vo|500|g|1.19|370|13|59|7||||oats hafer
+nuesse|Nusskerne|sn|200|g|3.49|600|20|10|52||||nüsse mandeln walnüsse cashews cashewkerne nuts
+schokolade|Zartbitterschokolade|sn|100|g|1.79|520|7|45|33|||dark chocolate|zartbitterschokolade schokolade schokodrops chocolate
+kakao|Backkakao|vo|125|g|2.79|365|20|11|24||||kakaopulver kakao cocoa
+proteinpulver|Proteinpulver|vo|400|g|12.99|380|75|8|6||||eiweißpulver whey
+zimt|Zimt|gw|40|g|1.49|250|4|50|1||x||cinnamon
+backpulver|Backpulver|gw|90|g|0.89|88|0|22|0||x||baking_powder natron
+reisnudeln|Reisnudeln|vo|250|g|2.49|365|7|80|0.6||||rice_noodles
+reispapier|Reispapier|vo|200|g|2.79|340|3|82|0.2||||rice_paper
+popcornmais|Popcornmais|vo|500|g|1.79|350|9|65|4||||
+loeffelbiskuits|Löffelbiskuits|vo|200|g|1.79|399|8|80|4||||löffelbiskuit
+hotdogbroetchen|Hot-Dog-Brötchen|br|4|st|1.99|265|9|48|4|62|||
+brezeln|Laugenbrezeln|br|4|st|2.79|270|9|52|3|85|||brezel brezeln breze brezn
+wuerstchen|Wiener Würstchen|ff|400|g|4.49|289|13|1|26|50|||würstchen wiener frankfurter
+haehnchenfluegel|Hähnchenflügel|ff|1000|g|6.99|199|18|0|14||||chicken_wings wings
+skyr|Skyr|ku|450|g|1.99|64|11|4|0.2||||
+ricotta|Ricotta|ku|250|g|1.99|159|10|3|12||||
+mascarpone|Mascarpone|ku|250|g|2.49|395|5|4|40||||
+hummusdip|Hummus|ku|200|g|2.29|324|8|12|27||||hummus
+proteinpudding|Protein-Pudding|ku|200|g|1.59|75|10|6|1.5||||
+kabeljau|Kabeljaufilet (TK)|tk|400|g|6.99|80|18|0|0.7||||kabeljau seelachs dorsch cod
+edamame|Edamame (TK)|tk|400|g|3.49|146|12|6|7||||
+gyoza|Gemüse-Gyoza (TK)|tk|300|g|3.99|175|5|28|5||||gyoza
+vanilleeis|Vanilleeis|tk|500|g|2.99|194|4|22|10||||
+tortillachips|Tortillachips|sn|200|g|2.29|471|6|60|22||||nachos tacochips
+kartoffelchips|Kartoffelchips|sn|150|g|2.29|526|6|50|34||||chips
+proteinriegel|Proteinriegel|sn|1|st|2.29|360|33|34|12|45|||
+muesliriegel|Müsliriegel|sn|6|st|2.29|428|7|62|15|25|||
+gummibaerchen|Gummibärchen|sn|200|g|1.49|312|6|74|0.1||||
+beefjerky|Beef Jerky|sn|75|g|5.49|300|45|18|5||||
+trockenmango|Getrocknete Mango|sn|100|g|2.79|322|2|75|1||||
+kaffee|Kaffee|gw|500|g|7.99|0|0|0|0||x||

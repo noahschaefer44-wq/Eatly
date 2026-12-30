@@ -129,7 +129,7 @@ Karotten klein würfeln und mit Knoblauch und Erbsen braten. {5}
 Reis dazu und ohne viel Rühren braten, bis er etwas röstet. {5}
 Ei, Sojasauce und Frühlingszwiebeln unterheben.
 ---
-bratnudeln|Bratnudeln wie vom Imbiss|20|asiatisch,liefer,schnell|herd|chow mein
+bratnudeln|Bratnudeln wie vom Imbiss|20|asiatisch,liefer,schnell,veggie|herd|chow mein
 ramen 250, wokgemuese 400, eier 2, sojasauce 50, knoblauch 1, ingwer 10, zucker 5, rapsoel 25
 Nudeln nach Packung garen und kalt abspülen. {4}
 Sojasauce mit Zucker verrühren.
@@ -144,7 +144,7 @@ Erdnussmus mit Sojasauce, Limettensaft, Honig, Knoblauch und etwas Nudelwasser g
 Gurke in Stifte, Frühlingszwiebeln und Chili in Ringe schneiden.
 Nudeln in der Sauce schwenken und belegen.
 ---
-ramen|Blitz-Ramen mit Ei|25|asiatisch,wohlfuehl|herd|ramen bowl egg
+ramen|Blitz-Ramen mit Ei|25|asiatisch,wohlfuehl,veggie|herd|ramen bowl egg
 ramen 200, eier 2, champignons 200, spinat 100, fruehlingszwiebeln 2, knoblauch 2, ingwer 15, sojasauce 50, bruehe 15, rapsoel 10
 Eier wachsweich kochen, abschrecken und schälen. {7}
 Knoblauch, Ingwer und Pilze im Öl anbraten. {5}
@@ -608,3 +608,725 @@ Tomatenmark und Gewürze kurz rösten.
 Linsen, 900 ml Wasser und Brühe dazu und weich kochen. {15}
 Glatt pürieren oder stückig lassen, mit Zitrone abschmecken.
 Mit Fladenbrot servieren.
+---
+padthai|Pad Thai mit Hähnchen|25|asiatisch,liefer,schnell|herd|
+reisnudeln 200, haehnchen 250, eier 2, fruehlingszwiebeln 3, limette 1, sojasauce 40, zucker 15, erdnussbutter 30, chili 0.5, rapsoel 20
+Reisnudeln mit kochendem Wasser übergießen und weich ziehen lassen. {8}
+Sojasauce, Zucker, Erdnussmus und den Saft einer halben Limette verrühren.
+Hähnchen in dünne Streifen schneiden und im heißen Öl durchbraten. {6}
+Zur Seite schieben, Eier in die freie Stelle schlagen und stocken lassen.
+Abgetropfte Nudeln, Chili und Sauce dazu, kräftig schwenken. {2}
+Mit Frühlingszwiebeln und Limettenspalten servieren.
+---
+tikkamasala|Chicken Tikka Masala|40|liefer,wohlfuehl,eiweiss|herd|
+haehnchen 400, joghurt 150, tomatendose 400, sahne 100, zwiebeln 90, knoblauch 2, ingwer 15, curry 8, paprikapulver 4, kreuzkuemmel 2, reis 160, rapsoel 20, salz 5
+Hähnchen würfeln und mit Joghurt, der Hälfte der Gewürze und Salz mischen. Kurz ziehen lassen. {10}
+Reis aufsetzen. {15}
+Fleisch im heißen Öl kräftig anbraten und herausnehmen. {5}
+Zwiebel, Knoblauch und Ingwer fein hacken und anschwitzen, die restlichen Gewürze kurz mitrösten. {4}
+Tomaten dazu und einkochen lassen. {8}
+Sahne und Hähnchen einrühren und köcheln, bis das Fleisch durch ist. {6}
+---
+nasigoreng|Nasi Goreng mit Spiegelei|25|asiatisch,schnell,liefer|herd|
+reis 180, haehnchen 200, eier 2, karotten 80, fruehlingszwiebeln 3, knoblauch 2, chili 1, sojasauce 40, zucker 10, gurke 0.5, rapsoel 25
+Reis kochen und auf einem Teller ausdampfen lassen. Reis von gestern ist noch besser. {15}
+Hähnchen klein würfeln und im heißen Öl durchbraten. {5}
+Karotte, Knoblauch und Chili fein schneiden und mitbraten. {3}
+Reis dazu, bei großer Hitze braten, bis er hüpft. {4}
+Sojasauce mit Zucker verrühren und untermischen.
+Eier in einer zweiten Pfanne braten, mit Gurke und Frühlingszwiebeln servieren. {3}
+---
+tofucurry|Rotes Tofu-Curry mit Paprika|25|asiatisch,veggie,schnell,leicht|herd|
+tofu 300, kokosmilch 400, currypaste 30, paprika 2, brokkoli 200, limette 0.5, sojasauce 15, reis 160, rapsoel 15
+Reis aufsetzen. {15}
+Tofu trocken tupfen, würfeln und im Öl goldbraun braten. Herausnehmen. {7}
+Currypaste in derselben Pfanne kurz anrösten. Ohne Fisch und Garnelen muss es auf dem Glas stehen, sonst ist sie nicht vegetarisch. {1}
+Kokosmilch angießen und aufkochen.
+Paprika in Streifen und Brokkoli in kleinen Röschen darin garen. {6}
+Tofu zurück in die Sauce, mit Sojasauce und Limette abschmecken.
+---
+arrabbiata|Penne all’arrabbiata|20|schnell,mittelmeer,veggie|herd|
+nudeln 250, tomatendose 400, knoblauch 3, chili 1, olivenoel 30, petersilie 0.5, salz 5
+Nudeln in Salzwasser bissfest kochen. {10}
+Knoblauch und Chili fein schneiden und im Öl bei kleiner Hitze ziehen lassen. {2}
+Tomaten dazu, salzen und einkochen. {10}
+Nudeln tropfnass untermischen und mit Petersilie bestreuen.
+---
+gnocchitomate|Gnocchi in Tomatensauce mit Mozzarella|20|schnell,veggie,mittelmeer,wohlfuehl|herd|
+gnocchi 500, tomatendose 400, mozzarella 125, knoblauch 2, basilikum 0.5, olivenoel 20, zucker 3, salz 4
+Knoblauch in Scheiben im Öl anschwitzen. {1}
+Tomaten, Zucker und Salz dazu und köcheln lassen. {8}
+Gnocchi direkt in die Sauce geben und zugedeckt ziehen lassen. {5}
+Mozzarella zerzupfen, darauf verteilen und schmelzen lassen. {2}
+Mit Basilikum servieren.
+---
+koettbullar|Köttbullar mit Kartoffelbrei|45|wohlfuehl,eiweiss|herd|
+hackgemischt 400, kartoffeln 600, zwiebeln 90, eier 1, semmelbroesel 40, sahne 150, milch 100, butter 30, senf 10, bruehe 4, sojasauce 10, salz 6
+Kartoffeln schälen, würfeln und in Salzwasser weich kochen. {20}
+Zwiebel sehr fein hacken und mit Hack, Ei, Bröseln und Salz verkneten.
+Kleine Bällchen rollen und in der halben Butter rundum braun und durch braten. Herausnehmen. {10}
+200 ml Wasser mit Brühe, Sahne, Senf und Sojasauce in der Pfanne einkochen. {5}
+Kartoffeln mit warmer Milch und der restlichen Butter stampfen.
+Bällchen in der Sauce warm werden lassen und servieren.
+---
+loadedfries|Loaded Fries mit Speck und Käse|30|liefer,wohlfuehl|ofen/airfryer|
+pommes 600, speck 100, kaese 150, fruehlingszwiebeln 2, schmand 100, ketchup 30, paprikapulver 3
+Pommes im Ofen bei 220 °C knusprig backen, in der Heißluftfritteuse bei 200 °C. {20}
+Speck für die letzten Minuten danebenlegen, bis er kross ist. {8}
+Speck, Paprikapulver und Käse über die Pommes geben und schmelzen lassen. {3}
+Schmand mit Ketchup verrühren, darüberziehen und mit Frühlingszwiebeln bestreuen.
+---
+falafelteller|Falafel-Teller mit Hummus|20|schnell,veggie,leicht,mittelmeer|herd|
+falafel 200, hummusdip 200, couscous 120, tomaten 200, gurke 0.5, petersilie 0.5, zitrone 0.5, olivenoel 20, rapsoel 15, salz 3
+Couscous mit der gleichen Menge kochendem Wasser übergießen und quellen lassen. {5}
+Falafel im Öl rundum heiß und knusprig braten. {8}
+Tomaten, Gurke und Petersilie klein schneiden, mit Zitrone, Olivenöl und Salz anmachen.
+Hummus auf die Teller streichen und alles darauf anrichten.
+---
+bibimbap|Bibimbap mit Rind und Ei|35|asiatisch,eiweiss|herd|
+reis 180, hackrind 250, spinat 200, karotten 160, gurke 0.5, eier 2, knoblauch 2, sojasauce 45, zucker 10, chili 0.5, rapsoel 25
+Reis kochen. {15}
+Karotten in feine Stifte schneiden und kurz braten. Herausnehmen. {3}
+Spinat auftauen, ausdrücken und mit etwas Sojasauce erwärmen. {4}
+Hack krümelig braten, Knoblauch, Chili, Zucker und die restliche Sojasauce dazu. {7}
+Eier als Spiegeleier braten. {3}
+Reis in Schalen füllen und alles in Häufchen darauflegen. Erst am Tisch mischen.
+---
+chilisincarne|Chili sin Carne|35|wohlfuehl,veggie,leicht|herd|
+kidneybohnen 255, linsen 100, mais 285, tomatendose 400, paprika 1, zwiebeln 90, knoblauch 2, chili 1, kreuzkuemmel 4, paprikapulver 5, kakao 4, olivenoel 20, salz 5, reis 120
+Zwiebel, Knoblauch, Paprika und Chili klein schneiden und im Öl anbraten. {5}
+Kreuzkümmel, Paprikapulver und Kakao kurz mitrösten. {1}
+Linsen, Tomaten und 300 ml Wasser dazu und köcheln lassen. {15}
+Währenddessen Reis kochen. {15}
+Bohnen und Mais abgießen, unterrühren und heiß werden lassen. {5}
+Kräftig salzen und mit Reis servieren.
+---
+suesskartoffelchili|Süßkartoffel-Chili mit Avocado|40|veggie,leicht,wohlfuehl|herd|
+suesskartoffel 500, kidneybohnen 255, tomatendose 400, zwiebeln 90, knoblauch 2, kreuzkuemmel 4, paprikapulver 5, avocado 1, limette 0.5, olivenoel 20, salz 5
+Süßkartoffeln schälen und in Würfel schneiden, Zwiebel und Knoblauch hacken.
+Alles im Öl anbraten, Gewürze dazugeben. {6}
+Tomaten und 200 ml Wasser angießen und zugedeckt weich köcheln. {20}
+Bohnen abgießen und unterrühren. {5}
+Mit Avocadoscheiben und Limettensaft servieren.
+---
+pilzrahmhaehnchen|Hähnchen in Pilzrahm mit Kartoffelbrei|40|wohlfuehl,eiweiss|herd|
+haehnchen 400, champignons 300, sahne 200, zwiebeln 90, kartoffeln 600, milch 100, butter 30, bruehe 4, petersilie 0.5, rapsoel 15, salz 6, pfeffer 1
+Kartoffeln schälen und in Salzwasser weich kochen. {20}
+Hähnchen salzen, im Öl von beiden Seiten braten und herausnehmen. {8}
+Zwiebel und Pilze in der Pfanne braten, bis das Wasser verdampft ist. {7}
+Sahne und Brühe dazu, Hähnchen hineinlegen und gar ziehen lassen. {8}
+Kartoffeln mit warmer Milch und Butter stampfen.
+Mit Petersilie und Pfeffer servieren.
+---
+hotdog|Hot Dogs mit Röstzwiebeln|10|schnell,liefer|herd/mikro/airfryer|
+hotdogbroetchen 4, wuerstchen 200, gurke 0.5, roestzwiebeln 40, ketchup 40, senf 20, mayo 30
+Würstchen in heißem Wasser warm ziehen lassen, nicht kochen, sonst platzen sie. {6}
+Brötchen kurz aufbacken und aufschneiden. {2}
+Gurke in dünne Scheiben schneiden.
+Brötchen füllen und mit Saucen und Röstzwiebeln belegen.
+---
+currywurst|Currywurst mit Pommes|25|liefer,schnell|herd+ofen/airfryer|
+bratwurst 300, pommes 500, ketchup 150, tomatenmark 20, curry 6, paprikapulver 2, honig 10, rapsoel 10
+Pommes nach Packung knusprig backen. {20}
+Würste im Öl rundum braun und durch braten. {10}
+Ketchup, Tomatenmark, Honig, 4 g Curry, Paprikapulver und 50 ml Wasser aufkochen. {3}
+Würste in Scheiben schneiden, Sauce darüber und das restliche Curry daraufstreuen.
+---
+brokkolisuppe|Brokkoli-Cremesuppe|25|leicht,veggie,schnell,wohlfuehl|herd+mixer|
+brokkoli 500, kartoffeln 200, zwiebeln 90, sahne 100, bruehe 10, butter 15, brot 120, salz 3, pfeffer 1
+Zwiebel würfeln und in der Butter glasig schwitzen. {3}
+Brokkoli samt Strunk und Kartoffeln klein schneiden. Ein paar Röschen aufheben.
+Mit 700 ml Wasser und Brühe weich kochen. {14}
+Sahne dazu, fein mixen und abschmecken.
+Die Röschen kurz in der heißen Suppe ziehen lassen und mit Brot servieren. {3}
+---
+enchiladas|Hähnchen-Enchiladas|40|liefer,wohlfuehl,eiweiss|herd+ofen|
+wraps 4, haehnchen 300, kidneybohnen 255, tomatendose 400, kaese 150, zwiebeln 90, kreuzkuemmel 4, paprikapulver 4, schmand 100, koriander 0.5, rapsoel 15, salz 4
+Ofen auf 200 °C vorheizen.
+Hähnchen und Zwiebel klein würfeln und im Öl anbraten. {7}
+Gewürze, Bohnen und die Hälfte der Tomaten dazu und einkochen. {5}
+Wraps füllen, einrollen und mit der Naht nach unten in eine Form legen.
+Restliche Tomaten und Käse darauf und überbacken. {15}
+Mit Schmand und Koriander servieren.
+---
+huehnersuppe|Hühnersuppe mit Nudeln|45|wohlfuehl,leicht,eiweiss|herd|
+haehnchenschenkel 500, karotten 160, lauch 0.5, zwiebeln 90, nudeln 100, ingwer 10, petersilie 0.5, bruehe 10, salz 5
+Hähnchen mit halbierter Zwiebel, Ingwer, Brühe und 1,2 l kaltem Wasser aufsetzen und leise köcheln. {30}
+Hähnchen herausnehmen, das Fleisch vom Knochen zupfen. Es darf innen nicht mehr rosa sein.
+Karotten und Lauch in Scheiben schneiden und mit den Nudeln in die Brühe geben. {10}
+Fleisch zurück in die Suppe, salzen und mit Petersilie bestreuen.
+---
+paella|Garnelen-Paella|40|mittelmeer,eiweiss|herd|
+risottoreis 200, garnelen 225, paprika 1, erbsen 100, tomaten 150, zwiebeln 90, knoblauch 2, paprikapulver 5, bruehe 10, zitrone 0.5, olivenoel 30, salz 3
+Garnelen auftauen und trocken tupfen. 700 ml Wasser mit der Brühe erhitzen.
+Zwiebel, Knoblauch und Paprika klein schneiden und im Öl anbraten. {5}
+Tomaten würfeln, mit Paprikapulver dazugeben und einkochen. {3}
+Reis einstreuen, Brühe angießen und nicht mehr rühren. {18}
+Garnelen und Erbsen auflegen und garen, bis die Garnelen rosa sind. {5}
+Zugedeckt ruhen lassen und mit Zitrone servieren. {3}
+---
+pilzpasta|Bandnudeln in Pilzrahm|25|schnell,veggie,wohlfuehl|herd|
+nudeln 250, champignons 400, sahne 200, zwiebeln 90, knoblauch 1, parmesan 40, petersilie 0.5, butter 20, salz 5, pfeffer 1
+Nudeln in Salzwasser kochen. {10}
+Pilze in Scheiben in der heißen Butter braten, bis sie braun sind. Erst dann salzen. {8}
+Zwiebel und Knoblauch fein hacken und mitbraten. {3}
+Sahne angießen und etwas einkochen. {3}
+Nudeln und Hartkäse unterheben, mit Pfeffer und Petersilie servieren.
+---
+spinatquiche|Spinat-Feta-Quiche|50|veggie,wohlfuehl,mittelmeer|herd+ofen|
+blaetterteig 275, spinat 450, feta 200, eier 3, sahne 150, zwiebeln 90, knoblauch 1, rapsoel 10, salz 3, pfeffer 1
+Ofen auf 200 °C vorheizen. Spinat auftauen und gut ausdrücken.
+Zwiebel und Knoblauch im Öl anschwitzen, Spinat kurz mitbraten. {5}
+Teig in eine Form legen und mit der Gabel einstechen.
+Eier und Sahne verquirlen, mit Pfeffer und wenig Salz würzen.
+Spinat und zerbröselten Käse verteilen, Guss darüber und goldbraun backen. {35}
+---
+quichelorraine|Quiche mit Speck und Lauch|50|wohlfuehl|herd+ofen|
+blaetterteig 275, speck 150, lauch 1, eier 3, sahne 200, bergkaese 100, pfeffer 1, salz 2
+Ofen auf 200 °C vorheizen.
+Speck auslassen, Lauch in Ringen dazugeben und weich dünsten. {8}
+Teig in eine Form legen und einstechen.
+Eier, Sahne, geriebenen Käse und Pfeffer verrühren.
+Speck und Lauch auf den Teig geben, Guss darüber und backen. {35}
+---
+ratatouille|Ratatouille aus dem Ofen|55|leicht,veggie,mittelmeer|ofen|
+aubergine 1, zucchini 300, tomaten 400, tomatendose 400, zwiebeln 90, knoblauch 2, oregano 3, olivenoel 40, brot 200, salz 6
+Ofen auf 190 °C vorheizen.
+Zwiebel und Knoblauch fein hacken, mit Dosentomaten, der Hälfte des Öls, Oregano und Salz in eine Form geben.
+Aubergine, Zucchini und Tomaten in dünne Scheiben schneiden.
+Scheiben abwechselnd im Kreis in die Sauce stellen und mit dem restlichen Öl bestreichen.
+Backen, bis alles weich ist. Wird es zu dunkel, abdecken. {45}
+Mit Brot servieren.
+---
+sommerrollen|Sommerrollen mit Garnelen und Erdnussdip|30|asiatisch,leicht,schnell|herd|
+reispapier 80, reisnudeln 80, garnelen 225, karotten 80, gurke 0.5, salat 1, koriander 0.5, erdnussbutter 50, sojasauce 20, limette 0.5, rapsoel 10
+Reisnudeln mit kochendem Wasser übergießen und ziehen lassen. {6}
+Garnelen auftauen und im Öl braten, bis sie rosa sind. {4}
+Karotte und Gurke in feine Stifte schneiden, Salat zupfen.
+Reispapier Blatt für Blatt kurz in Wasser tauchen, belegen und fest einrollen.
+Erdnussmus, Sojasauce, Limettensaft und einen Schluck heißes Wasser zum Dip rühren.
+---
+nudelsalat|Italienischer Nudelsalat|20|schnell,veggie,mittelmeer,leicht|herd|
+nudeln 250, kirschtomaten 250, mozzarella 125, oliven 50, rucola 60, pesto 60, olivenoel 15, essig 15, salz 5
+Nudeln in Salzwasser kochen, abgießen und kalt abschrecken. {10}
+Tomaten halbieren, Mozzarella würfeln.
+Pesto mit Öl, Essig und einem Löffel Nudelwasser verrühren.
+Alles mischen und den Rucola erst zum Schluss unterheben.
+---
+thunfischsalat|Thunfischsalat mit Ei|15|schnell,leicht,eiweiss,mittelmeer|herd|
+thunfisch 150, eier 3, salat 2, kirschtomaten 200, rotezwiebeln 45, oliven 40, zitrone 0.5, olivenoel 25, senf 5, brot 150, salz 2
+Eier hart kochen und abschrecken. {9}
+Salat zupfen, Tomaten halbieren, Zwiebel in feine Ringe schneiden.
+Zitronensaft, Öl, Senf und Salz zum Dressing rühren.
+Thunfisch abtropfen lassen, alles anrichten und mit Brot servieren.
+---
+caesarwrap|Chicken-Caesar-Wrap|20|schnell,liefer,eiweiss|herd|
+wraps 4, haehnchen 300, salat 1, parmesan 40, joghurt 80, mayo 30, zitrone 0.5, senf 5, knoblauch 0.5, rapsoel 10, salz 3
+Hähnchen salzen, im Öl durchbraten und in Streifen schneiden. {9}
+Joghurt, Mayonnaise, Senf, Zitronensaft und geriebenen Knoblauch verrühren.
+Wraps in der Pfanne kurz anwärmen. {1}
+Mit Salat, Hähnchen, Hartkäse und Sauce belegen und fest einrollen.
+---
+zwiebelsuppe|Überbackene Zwiebelsuppe|55|wohlfuehl,veggie|herd+ofen|
+zwiebeln 600, butter 30, mehl 10, bruehe 12, essig 10, brot 120, bergkaese 120, zucker 3, pfeffer 1
+Zwiebeln in feine Ringe schneiden und in der Butter mit dem Zucker bei mittlerer Hitze tief braun schmoren. Das braucht Zeit. {25}
+Mehl darüberstäuben und kurz rösten. {1}
+800 ml Wasser, Brühe und Essig dazu und köcheln lassen. {15}
+Suppe in ofenfeste Schalen füllen, Brot und geriebenen Käse darauflegen.
+Unter dem Ofengrill goldbraun überbacken. {5}
+---
+clubsandwich|Club-Sandwich|20|schnell,eiweiss,liefer|herd|
+toast 180, haehnchen 200, speck 80, eier 2, tomaten 100, salat 1, mayo 40, rapsoel 10, salz 2
+Hähnchen flach klopfen, salzen und im Öl durchbraten. {7}
+Speck kross braten, dann die Eier in derselben Pfanne braten. {6}
+Toast rösten und mit Mayonnaise bestreichen. {2}
+Mit Salat, Tomate, Hähnchen, Speck und Ei schichten, zusammendrücken und schräg halbieren.
+---
+moussaka|Moussaka|75|mittelmeer,wohlfuehl,eiweiss|herd+ofen|
+aubergine 1, kartoffeln 300, hackrind 300, tomatendose 400, zwiebeln 90, knoblauch 2, zimt 1, milch 250, mehl 20, butter 20, kaese 100, olivenoel 30, salz 6
+Ofen auf 200 °C vorheizen. Aubergine und Kartoffeln in Scheiben schneiden, mit Öl und Salz auf dem Blech vorbacken. {20}
+Hack mit Zwiebel und Knoblauch krümelig braten. {8}
+Tomaten und Zimt dazu und einkochen. {10}
+Butter schmelzen, Mehl einrühren, Milch nach und nach unterschlagen und dick kochen. {5}
+Kartoffeln, Hack und Aubergine schichten, Sauce und Käse darauf.
+Goldbraun backen und vor dem Anschneiden ruhen lassen. {25}
+---
+meatballpasta|Spaghetti mit Hackbällchen|35|wohlfuehl,eiweiss,mittelmeer|herd|
+spaghetti 250, hackgemischt 300, tomatendose 400, eier 1, semmelbroesel 30, knoblauch 2, parmesan 40, basilikum 0.5, olivenoel 20, salz 6
+Hack mit Ei, Bröseln, der Hälfte des Käses und Salz verkneten und kleine Bällchen rollen.
+Im Öl rundum anbraten. {6}
+Knoblauch hacken, kurz mitbraten, dann die Tomaten angießen und köcheln lassen. {15}
+Spaghetti in Salzwasser kochen. {9}
+Alles mischen, mit Käse und Basilikum servieren.
+---
+fishchips|Fish and Chips|35|liefer,eiweiss|herd+ofen/airfryer|
+kabeljau 400, pommes 500, mehl 120, backpulver 4, eier 1, rapsoel 150, joghurt 100, mayo 30, zitrone 0.5, salz 5
+Fisch auftauen und sehr gut trocken tupfen. Pommes backen. {20}
+100 g Mehl, Backpulver, Ei, Salz und 120 ml kaltes Wasser zu einem dicken Teig rühren.
+Fisch im restlichen Mehl wenden und durch den Teig ziehen.
+Im heißen Öl von beiden Seiten goldbraun ausbacken. Pfanne nie allein lassen. {8}
+Joghurt mit Mayonnaise und etwas Zitrone verrühren und dazu servieren.
+---
+chickenburger|Crispy Chicken Burger|30|liefer,eiweiss|herd|
+burgerbroetchen 2, haehnchen 300, eier 1, semmelbroesel 60, mehl 20, salat 1, tomaten 100, mayo 40, paprikapulver 3, rapsoel 80, salz 3
+Hähnchen waagrecht halbieren, flach klopfen, mit Salz und Paprikapulver würzen.
+Erst in Mehl, dann in verquirltem Ei, dann in Bröseln wenden.
+Im heißen Öl goldbraun und durch braten. {9}
+Brötchen aufschneiden und anrösten. {2}
+Mit Mayonnaise, Salat, Tomate und Hähnchen belegen.
+---
+kartoffelpuffer|Kartoffelpuffer mit Kräuterquark|30|veggie,wohlfuehl,bayerisch|herd|
+kartoffeln 700, zwiebeln 90, eier 1, mehl 30, quark 250, schnittlauch 1, milch 30, rapsoel 80, salz 6
+Kartoffeln und Zwiebel fein reiben und in einem Tuch gut ausdrücken.
+Mit Ei, Mehl und Salz mischen.
+Quark mit Milch, Schnittlauch und Salz glatt rühren.
+Je einen Löffel Teig im heißen Öl flach drücken und von beiden Seiten knusprig braten. {15}
+Auf Küchenpapier abtropfen lassen und mit dem Quark servieren.
+---
+alfredo|Nudeln Alfredo|20|schnell,veggie,wohlfuehl,mittelmeer|herd|
+nudeln 250, sahne 200, butter 30, parmesan 80, knoblauch 1, petersilie 0.5, pfeffer 1, salz 5
+Nudeln in Salzwasser kochen, eine Tasse Kochwasser aufheben. {10}
+Butter schmelzen und den Knoblauch darin ziehen lassen. {1}
+Sahne dazu und leicht einkochen. {4}
+Vom Herd ziehen, Hartkäse einrühren und mit Nudelwasser cremig rühren.
+Nudeln untermischen, mit Pfeffer und Petersilie servieren.
+---
+cacio|Cacio e Pepe|15|schnell,veggie,mittelmeer|herd|
+spaghetti 250, parmesan 100, pfeffer 4, butter 15, salz 4
+Spaghetti in wenig Salzwasser kochen, damit das Wasser viel Stärke bekommt. {8}
+Pfeffer grob mahlen und in der Butter rösten, bis er duftet. {1}
+Käse mit etwas lauwarmem Nudelwasser zu einer Paste rühren.
+Nudeln mit einem Schluck Kochwasser in die Pfanne geben, vom Herd nehmen und die Käsepaste schnell unterschwenken.
+---
+teriyakichicken|Teriyaki-Hähnchen mit Reis|25|asiatisch,schnell,eiweiss|herd|
+haehnchen 350, reis 160, sojasauce 50, honig 25, ingwer 10, knoblauch 1, staerke 5, fruehlingszwiebeln 2, rapsoel 15
+Reis kochen. {15}
+Sojasauce, Honig, geriebenen Ingwer und Knoblauch, Stärke und 50 ml Wasser verrühren.
+Hähnchen würfeln und im heißen Öl rundum durchbraten. {7}
+Sauce angießen und einkochen, bis sie glänzt. {3}
+Mit Reis und Frühlingszwiebeln servieren.
+---
+rindbrokkoli|Rind mit Brokkoli|25|asiatisch,schnell,eiweiss,liefer|herd|
+steak 300, brokkoli 400, reis 160, sojasauce 45, knoblauch 2, ingwer 10, zucker 8, staerke 8, rapsoel 20
+Reis kochen. {15}
+Fleisch in dünne Streifen schneiden, mit der Hälfte der Sojasauce und der Stärke mischen.
+Brokkoli in kleine Röschen teilen, mit einem Schluck Wasser zugedeckt bissfest dämpfen und herausnehmen. {4}
+Fleisch im sehr heißen Öl kurz braten. {2}
+Knoblauch, Ingwer, Zucker, restliche Sojasauce und 80 ml Wasser dazu, Brokkoli untermischen und kurz kochen. {2}
+---
+pho|Schnelle Pho mit Rind|30|asiatisch,leicht,eiweiss|herd|
+steak 200, reisnudeln 160, bruehe 14, ingwer 25, zwiebeln 90, zimt 1, fruehlingszwiebeln 2, koriander 0.5, limette 1, chili 0.5, sojasauce 20
+Zwiebel halbieren und mit dem Ingwer ohne Fett in einem Topf dunkel anrösten. {4}
+1 l Wasser, Brühe, Zimt und Sojasauce dazu und ziehen lassen. {15}
+Reisnudeln in kochendem Wasser garen. {5}
+Fleisch hauchdünn schneiden und mit den Nudeln in Schalen legen.
+Brühe absieben, wieder sprudelnd aufkochen und darübergießen, bis das Fleisch gar ist.
+Mit Kräutern, Chili und Limette servieren.
+---
+pizzafunghi|Pizza mit Pilzen|30|liefer,veggie,mittelmeer|ofen|
+pizzateig 400, tomatendose 200, champignons 250, mozzarella 125, kaese 80, oregano 2, rucola 40, olivenoel 10, salz 2
+Ofen mit Blech auf 240 °C vorheizen.
+Tomaten mit Oregano und Salz verrühren, Pilze in dünne Scheiben schneiden.
+Teig ausrollen, mit Sauce, Käse und Pilzen belegen.
+Auf dem heißen Blech knusprig backen. {13}
+Rucola mit dem Öl mischen und daraufgeben.
+---
+pizzatonno|Pizza Tonno mit roten Zwiebeln|25|liefer,mittelmeer,eiweiss|ofen|
+pizzateig 400, tomatendose 200, thunfisch 150, rotezwiebeln 90, kaese 150, oregano 2, salz 2
+Ofen mit Blech auf 240 °C vorheizen.
+Tomaten mit Oregano und Salz verrühren und auf dem Teig verteilen.
+Thunfisch gut abtropfen lassen, Zwiebeln in feine Ringe schneiden.
+Teig belegen, Käse darüber und backen. {13}
+---
+parmigiana|Auberginen-Parmigiana|60|veggie,mittelmeer,wohlfuehl|herd+ofen|
+aubergine 2, tomatendose 400, mozzarella 250, parmesan 60, knoblauch 2, basilikum 0.5, olivenoel 50, brot 150, salz 6
+Ofen auf 200 °C vorheizen. Auberginen in Scheiben schneiden, mit Öl und Salz bestreichen und vorbacken. {20}
+Knoblauch in etwas Öl anschwitzen, Tomaten dazu und einkochen. {10}
+Auberginen, Sauce, Mozzarella und Hartkäse in eine Form schichten.
+Backen, bis es blubbert. {25}
+Kurz ruhen lassen, mit Basilikum und Brot servieren. {5}
+---
+caprese|Caprese mit Knoblauchbrot|15|schnell,leicht,veggie,mittelmeer|ofen/airfryer|
+tomaten 500, mozzarella 250, basilikum 0.5, brot 200, knoblauch 1, olivenoel 30, essig 10, salz 3, pfeffer 1
+Brot in Scheiben im Ofen bei 200 °C rösten. {6}
+Tomaten und Mozzarella in Scheiben schneiden und auffächern.
+Mit Salz, Pfeffer, Öl, Essig und Basilikum würzen.
+Das heiße Brot mit der Knoblauchzehe einreiben.
+---
+poke|Poke Bowl mit Mango|30|leicht,asiatisch,eiweiss|herd|
+lachs 250, reis 180, mango 1, avocado 1, gurke 0.5, edamame 100, sojasauce 30, limette 0.5, honig 10, essig 15, rapsoel 10
+Reis kochen, mit Essig mischen und abkühlen lassen. {15}
+Lachs auftauen, würfeln und im Öl durchbraten. Roh essen solltest du nur Fisch, der dafür verkauft wird. {5}
+Edamame in kochendem Wasser garen. {5}
+Mango, Avocado und Gurke würfeln.
+Sojasauce, Limettensaft und Honig verrühren.
+Alles auf dem Reis anrichten und mit der Sauce beträufeln.
+---
+cannelloni|Lasagneröllchen mit Spinat und Ricotta|55|veggie,mittelmeer,wohlfuehl|herd+ofen|
+lasagneplatten 160, spinat 300, ricotta 250, tomatendose 400, mozzarella 125, parmesan 30, knoblauch 1, olivenoel 15, salz 5, pfeffer 1
+Ofen auf 200 °C vorheizen. Lasagneplatten in Salzwasser biegsam kochen. {5}
+Spinat auftauen, ausdrücken und mit Ricotta, Salz und Pfeffer mischen.
+Tomaten mit Knoblauch und Öl kurz kochen und in eine Form geben. {5}
+Platten mit der Füllung bestreichen, aufrollen und in die Sauce setzen.
+Mit Mozzarella und Hartkäse bedecken und backen. {25}
+---
+stroganoff|Rindergeschnetzeltes Stroganoff|30|wohlfuehl,eiweiss|herd|
+steak 300, champignons 250, zwiebeln 90, schmand 150, senf 10, bruehe 4, paprikapulver 3, nudeln 220, petersilie 0.5, butter 20, salz 5
+Nudeln in Salzwasser kochen. {10}
+Fleisch in Streifen schneiden, in heißer Butter kurz anbraten und herausnehmen. {2}
+Zwiebel und Pilze im Bratensatz braun braten. {8}
+150 ml Wasser, Brühe, Senf und Paprikapulver dazu und einkochen. {4}
+Hitze klein stellen, Schmand und Fleisch einrühren und nicht mehr kochen lassen.
+Mit Nudeln und Petersilie servieren.
+---
+zitronenhaehnchen|Zitronenhähnchen aus der Pfanne|30|leicht,eiweiss,mittelmeer|herd|
+haehnchen 400, zitrone 1, knoblauch 2, butter 20, bruehe 3, oregano 2, zucchini 300, reis 140, olivenoel 15, salz 5, pfeffer 1
+Reis kochen. {15}
+Hähnchen flach klopfen, mit Salz, Pfeffer und Oregano würzen und im Öl braten. Herausnehmen. {8}
+Zucchini in Scheiben im selben Fett bräunen. {5}
+Knoblauch, 100 ml Wasser, Brühe und den Saft einer halben Zitrone dazu und einkochen. {3}
+Butter einrühren, Hähnchen mit Zitronenscheiben hineinlegen und gar ziehen lassen. {3}
+---
+zucchinipuffer|Zucchinipuffer mit Joghurtdip|30|veggie,leicht,mittelmeer|herd|
+zucchini 500, feta 100, eier 2, mehl 60, fruehlingszwiebeln 2, joghurt 200, knoblauch 1, zitrone 0.5, rapsoel 50, salz 5
+Zucchini grob raspeln, salzen und stehen lassen. {10}
+In einem Tuch fest ausdrücken.
+Mit zerbröseltem Käse, Eiern, Mehl und Frühlingszwiebeln mischen.
+Löffelweise im heißen Öl goldbraun braten. {10}
+Joghurt mit Knoblauch und Zitronensaft verrühren und dazu servieren.
+---
+spinatknoedel|Spinatknödel mit brauner Butter|45|bayerisch,veggie,wohlfuehl|herd|
+brot 250, spinat 300, eier 2, milch 100, zwiebeln 90, mehl 30, bergkaese 80, butter 50, parmesan 20, salz 4
+Brot fein würfeln, mit warmer Milch übergießen und einweichen. {10}
+Zwiebel in etwas Butter anschwitzen, aufgetauten und ausgedrückten Spinat kurz mitdünsten. {5}
+Mit Eiern, Mehl, geriebenem Käse und Salz unter das Brot kneten und ruhen lassen. {10}
+Mit nassen Händen Knödel formen und in siedendem Salzwasser ziehen lassen. {15}
+Restliche Butter braun werden lassen und mit Hartkäse über die Knödel geben. {3}
+---
+gyoza|Gyoza mit Asia-Gurken|15|schnell,asiatisch,veggie|herd|
+gyoza 300, gurke 1, sojasauce 30, essig 20, zucker 8, chili 0.5, knoblauch 1, fruehlingszwiebeln 2, rapsoel 15
+Gurke leicht zerdrücken und in Stücke schneiden.
+Mit der Hälfte von Sojasauce und Essig, Zucker, Chili und Knoblauch mischen.
+Gyoza gefroren im Öl anbraten, bis der Boden braun ist. {3}
+80 ml Wasser angießen, Deckel drauf und dämpfen, bis es verdampft ist. {5}
+Restliche Sojasauce und Essig zum Dippen mischen, mit Frühlingszwiebeln servieren.
+---
+wedges|Potato Wedges mit Dip|40|liefer,veggie|ofen/airfryer||beilage
+kartoffeln 700, olivenoel 25, paprikapulver 5, knoblauch 1, schmand 150, schnittlauch 0.5, salz 6
+Ofen auf 220 °C vorheizen, die Heißluftfritteuse auf 200 °C. Kartoffeln waschen und mit Schale in Spalten schneiden.
+Kurz in kaltes Wasser legen und gut abtrocknen, dann werden sie knusprig. {5}
+Mit Öl, Paprikapulver und Salz mischen und mit Abstand auf dem Blech verteilen.
+Backen und einmal wenden. {30}
+Schmand mit geriebenem Knoblauch, Schnittlauch und Salz verrühren.
+---
+suesspommes|Süßkartoffel-Pommes|35|liefer,veggie|ofen/airfryer||beilage
+suesskartoffel 600, staerke 15, rapsoel 20, paprikapulver 3, mayo 40, limette 0.5, salz 4
+Ofen auf 220 °C vorheizen, die Heißluftfritteuse auf 190 °C.
+Süßkartoffeln in Stifte schneiden, erst mit Stärke, dann mit Öl und Paprikapulver mischen.
+Mit Abstand auf dem Blech backen und einmal wenden. {25}
+Erst jetzt salzen. Mayonnaise mit Limettensaft als Dip verrühren.
+---
+coleslaw|Coleslaw|15|schnell,veggie,leicht|||beilage
+weisskohl 300, karotten 160, joghurt 80, mayo 40, essig 15, zucker 8, senf 5, salz 4
+Kohl und Karotten sehr fein hobeln.
+Mit Salz und Zucker kräftig durchkneten.
+Joghurt, Mayonnaise, Essig und Senf verrühren und untermischen.
+Durchziehen lassen. {10}
+---
+gurkensalat|Rahm-Gurkensalat|10|schnell,veggie,leicht,bayerisch|||beilage
+gurke 1, schmand 80, essig 15, zucker 4, schnittlauch 0.5, salz 3, pfeffer 1
+Gurke dünn hobeln, salzen und kurz stehen lassen. {5}
+Wasser abgießen.
+Schmand, Essig, Zucker, Pfeffer und Schnittlauch verrühren und unterheben.
+---
+asiagurke|Asia-Gurken mit Chili|10|schnell,veggie,leicht,asiatisch|||beilage
+gurke 1, sojasauce 15, essig 15, zucker 5, chili 0.5, knoblauch 1
+Gurke mit dem Messerrücken leicht zerdrücken und in Stücke schneiden.
+Sojasauce, Essig, Zucker, fein geschnittenen Chili und Knoblauch verrühren.
+Mischen und kurz ziehen lassen. {5}
+---
+knoblauchbrot|Knoblauchbrot mit Käse|15|schnell,veggie,mittelmeer|ofen/airfryer||beilage
+brot 250, butter 50, knoblauch 2, petersilie 0.5, kaese 60, salz 2
+Ofen auf 200 °C vorheizen, die Heißluftfritteuse auf 180 °C.
+Weiche Butter mit geriebenem Knoblauch, Petersilie und Salz verrühren.
+Brotscheiben bestreichen, mit Käse bestreuen und goldbraun backen. {9}
+---
+quetschkartoffeln|Quetschkartoffeln|45|veggie,wohlfuehl|herd+ofen/airfryer||beilage
+kartoffeln 600, olivenoel 30, knoblauch 1, oregano 2, salz 5
+Kleine Kartoffeln mit Schale weich kochen. {20}
+Auf einem Blech mit einem Glas flach drücken.
+Öl mit Knoblauch, Oregano und Salz mischen und daraufstreichen.
+Bei 220 °C knusprig backen. {20}
+---
+porridge|Porridge mit Beeren und Erdnussmus|10|schnell,veggie|herd/mikro||fruehstueck
+haferflocken 100, milch 400, beeren 150, erdnussbutter 30, honig 15, salz 1
+Haferflocken mit Milch und einer Prise Salz aufkochen. {2}
+Bei kleiner Hitze cremig rühren. {4}
+Beeren in einem Topf oder der Mikrowelle warm werden lassen. {2}
+Mit Beeren, Erdnussmus und Honig servieren.
+---
+overnightoats|Overnight Oats mit Beeren|5|schnell,veggie,eiweiss|||fruehstueck
+haferflocken 100, skyr 200, milch 200, beeren 150, honig 15
+Haferflocken, Skyr, Milch und Honig in zwei Gläser geben und verrühren.
+Gefrorene Beeren daraufgeben.
+Zugedeckt über Nacht in den Kühlschrank stellen.
+---
+pancakes|Pancakes mit Banane|20|veggie,wohlfuehl|herd||fruehstueck
+mehl 180, milch 220, eier 1, backpulver 6, zucker 15, bananen 200, honig 20, butter 20, salz 1
+Mehl, Backpulver, Zucker und Salz mischen. Milch und Ei nur kurz unterrühren, kleine Klümpchen sind gut.
+Teig ruhen lassen. {5}
+Kleine Pancakes in Butter backen und wenden, sobald oben Bläschen platzen. {10}
+Mit Bananenscheiben und Honig stapeln.
+---
+proteinpancakes|Bananen-Hafer-Pancakes|15|schnell,veggie,eiweiss|herd+mixer||fruehstueck
+bananen 240, eier 3, haferflocken 80, skyr 150, backpulver 4, zimt 2, rapsoel 10
+Bananen, Eier, Haferflocken, Backpulver und Zimt fein mixen.
+Kurz quellen lassen. {5}
+Kleine Pancakes bei mittlerer Hitze im Öl backen. {8}
+Mit Skyr servieren.
+---
+ruehrei|Cremiges Rührei auf Brot|10|schnell,veggie,eiweiss|herd||fruehstueck
+eier 5, butter 15, milch 30, brot 160, schnittlauch 0.5, salz 2, pfeffer 1
+Eier mit Milch und Salz verquirlen, nicht schaumig schlagen.
+Butter bei kleiner Hitze schmelzen, Eier hineingeben und langsam schieben. {4}
+Vom Herd nehmen, solange sie noch glänzen, aber nicht mehr flüssig sind.
+Auf geröstetem Brot mit Schnittlauch servieren.
+---
+speckruehrei|Rührei mit Speck|12|schnell,eiweiss,wohlfuehl|herd||fruehstueck
+eier 5, speck 80, brot 160, schnittlauch 0.5, pfeffer 1
+Speck ohne Fett kross auslassen. {5}
+Eier verquirlen und mit Pfeffer würzen. Salz bringt der Speck mit.
+Hitze klein stellen, Eier dazugeben und langsam stocken lassen. {4}
+Mit Brot und Schnittlauch servieren.
+---
+joghurtbowl|Joghurt-Bowl mit Knusperhafer|10|schnell,veggie,leicht|herd||fruehstueck
+joghurt 400, haferflocken 60, nuesse 30, honig 20, beeren 150, rapsoel 5
+Beeren auftauen lassen.
+Haferflocken und gehackte Nüsse im Öl rösten, Honig dazu und karamellisieren. {4}
+Auf einem Teller abkühlen lassen, dann wird es knusprig. {4}
+Joghurt mit Beeren und Knusperhafer anrichten.
+---
+frenchtoast|French Toast mit Banane|15|schnell,veggie,wohlfuehl|herd||fruehstueck
+toast 200, eier 2, milch 120, zimt 2, butter 20, bananen 120, honig 15
+Eier, Milch und Zimt in einem tiefen Teller verquirlen.
+Toast von beiden Seiten kurz hineinlegen.
+In der Butter goldbraun braten. {8}
+Mit Bananenscheiben und Honig servieren.
+---
+eiermuffins|Eier-Muffins mit Gemüse|30|veggie,eiweiss,leicht|ofen/airfryer||fruehstueck|4
+eier 8, paprika 1, spinat 150, kaese 80, milch 50, salz 4, pfeffer 1
+Ofen auf 180 °C vorheizen, Heißluftfritteuse auf 160 °C. Muffinform einfetten.
+Paprika fein würfeln, Spinat auftauen und ausdrücken.
+Eier mit Milch, Salz und Pfeffer verquirlen, Gemüse und Käse unterrühren.
+In die Form füllen und backen, bis die Mitte fest ist. {20}
+Hält im Kühlschrank zwei bis drei Tage.
+---
+beerensmoothie|Beeren-Smoothie|5|schnell,veggie,leicht|mixer||fruehstueck
+beeren 250, bananen 120, joghurt 200, milch 200, honig 10
+Alles in den Mixer geben.
+Fein pürieren. {1}
+Zu dick? Noch einen Schluck Milch dazu und sofort trinken.
+---
+nachos|Überbackene Nachos|15|schnell,veggie,liefer|ofen/airfryer||snack
+tortillachips 150, kaese 100, tomaten 150, mais 140, fruehlingszwiebeln 2, schmand 80, chili 0.5
+Ofen auf 200 °C vorheizen, Heißluftfritteuse auf 180 °C.
+Chips in eine Form geben, Mais, Chili und Käse darüber.
+Überbacken, bis der Käse Blasen wirft. {7}
+Mit gewürfelten Tomaten, Frühlingszwiebeln und Schmand servieren.
+---
+energyballs|Energy Balls mit Datteln|15|schnell,veggie|mixer||snack|6
+datteln 200, haferflocken 100, nuesse 60, kakao 15, salz 1
+Datteln in warmem Wasser einweichen und abgießen. {5}
+Mit Haferflocken, Nüssen, Kakao und Salz zu einer klebrigen Masse mixen.
+Kleine Kugeln rollen und kalt stellen.
+Halten im Kühlschrank etwa eine Woche.
+---
+guacamole|Guacamole mit Tortillachips|10|schnell,veggie|||snack
+avocado 2, limette 0.5, tomaten 80, rotezwiebeln 30, koriander 0.5, chili 0.5, tortillachips 100, salz 2
+Avocados mit der Gabel zerdrücken und sofort mit Limettensaft mischen.
+Tomate entkernen, mit Zwiebel, Chili und Koriander fein hacken.
+Unterheben, salzen und mit den Chips servieren.
+---
+hummusselbst|Hummus mit Fladenbrot|10|schnell,veggie,mittelmeer|mixer||snack|3
+kichererbsen 240, erdnussbutter 30, zitrone 1, knoblauch 1, olivenoel 30, kreuzkuemmel 1, fladenbrot 1, salz 3
+Kichererbsen abgießen, etwas Flüssigkeit aufheben.
+Mit Erdnussmus, Zitronensaft, Knoblauch, Kreuzkümmel, Salz und der Hälfte des Öls mixen. {2}
+Kichererbsenwasser zugeben, bis es cremig ist.
+Mit dem restlichen Öl beträufeln und mit Brot servieren.
+---
+popcorn|Popcorn aus dem Topf|8|schnell,veggie|herd||snack
+popcornmais 60, rapsoel 20, salz 2
+Öl mit drei Maiskörnern in einem großen Topf mit Deckel erhitzen, bis sie platzen. {2}
+Restlichen Mais dazu, Deckel drauf und den Topf immer wieder rütteln. {3}
+Sobald zwischen den Plopps zwei Sekunden vergehen, vom Herd nehmen.
+Salzen und sofort essen.
+---
+bruschetta|Bruschetta mit Tomaten|15|schnell,veggie,mittelmeer,leicht|ofen/airfryer||snack
+brot 160, tomaten 300, basilikum 0.5, knoblauch 1, olivenoel 20, mozzarella 60, salz 2
+Brot in Scheiben bei 200 °C knusprig rösten. {6}
+Tomaten entkernen und würfeln, mit Öl, Salz und Basilikum mischen.
+Heißes Brot mit Knoblauch einreiben.
+Mit Tomaten und zerzupftem Mozzarella belegen.
+---
+wings|Chicken Wings mit Honigglasur|50|liefer,eiweiss|ofen/airfryer||snack
+haehnchenfluegel 1000, backpulver 8, paprikapulver 5, honig 30, sojasauce 25, knoblauch 1, salz 5
+Ofen auf 220 °C vorheizen, Heißluftfritteuse auf 200 °C. Wings gründlich trocken tupfen.
+Mit Backpulver, Paprikapulver und Salz mischen und auf einem Rost verteilen.
+Backen und einmal wenden. Am Knochen darf nichts mehr rosa sein. {40}
+Honig, Sojasauce und Knoblauch kurz aufkochen und die Wings darin schwenken. {2}
+---
+grilledcheese|Grilled Cheese|10|schnell,veggie,wohlfuehl|herd||snack
+toast 160, kaese 120, butter 20
+Toast außen dünn mit Butter bestreichen.
+Käse zwischen die ungebutterten Seiten legen.
+Bei mittlerer Hitze braten und leicht andrücken, bis der Käse läuft. {7}
+---
+bananenshake|Schoko-Bananen-Proteinshake|5|schnell,veggie,eiweiss|mixer||snack
+bananen 240, milch 500, proteinpulver 60, kakao 8, erdnussbutter 20
+Alles in den Mixer geben.
+Eine Minute mixen. {1}
+Gleich trinken, sonst wird er dick.
+---
+quarkshake|Eiweiß-Shake ohne Pulver|5|schnell,veggie,eiweiss|mixer||snack
+skyr 300, milch 300, bananen 120, haferflocken 30, zimt 1
+Alles in den Mixer geben.
+Fein mixen, bis keine Flocken mehr zu sehen sind. {1}
+Nach Geschmack mit einem Schluck Milch verdünnen.
+---
+obstsalat|Obstsalat|10|schnell,veggie,leicht|||snack
+apfel 150, bananen 120, beeren 150, ananas 170, zitrone 0.5
+Beeren auftauen lassen.
+Apfel, Banane und Ananas klein schneiden und mit Zitronensaft mischen.
+Beeren unterheben und kalt servieren.
+---
+brownies|Brownies|40|veggie,wohlfuehl|ofen||snack|9
+schokolade 200, butter 150, zucker 180, eier 3, mehl 90, kakao 25, salz 2
+Ofen auf 180 °C vorheizen und eine Form mit Backpapier auslegen.
+Schokolade und Butter zusammen vorsichtig schmelzen.
+Zucker und Eier unterrühren, dann Mehl, Kakao und Salz.
+Backen. Die Mitte darf noch feucht sein, aber nicht flüssig. {24}
+In der Form abkühlen lassen und in neun Stücke schneiden.
+---
+cookies|Chocolate Chip Cookies|30|veggie,wohlfuehl|ofen||snack|8
+butter 120, zucker 130, eier 1, mehl 190, backpulver 4, schokolade 150, salz 2
+Ofen auf 180 °C vorheizen.
+Weiche Butter mit Zucker cremig rühren, Ei dazu.
+Mehl, Backpulver und Salz unterrühren, gehackte Schokolade unterheben.
+16 Häufchen mit viel Abstand auf zwei Bleche setzen und backen. {11}
+Auf dem Blech fest werden lassen. {10}
+---
+bananenbrot|Bananenbrot|65|veggie,wohlfuehl|ofen||snack|8
+bananen 400, mehl 220, zucker 80, eier 2, butter 80, backpulver 10, zimt 3, nuesse 50, salz 2
+Ofen auf 180 °C vorheizen.
+Bananen zerdrücken, mit geschmolzener Butter, Zucker und Eiern verrühren.
+Mehl, Backpulver, Zimt, Salz und gehackte Nüsse kurz unterheben.
+In eine Kastenform füllen und backen. {50}
+Mit einem Holzstäbchen prüfen: Bleibt nichts kleben, ist es fertig.
+---
+haferriegel|Müsliriegel selbst gemacht|35|veggie|herd+ofen||snack|8
+haferflocken 200, nuesse 80, honig 90, erdnussbutter 80, datteln 60, salz 1
+Ofen auf 170 °C vorheizen.
+Honig und Erdnussmus erwärmen, bis sich beides verbindet. {2}
+Haferflocken, gehackte Nüsse, gehackte Datteln und Salz unterrühren.
+Fest in eine Form mit Backpapier drücken und backen. {18}
+Ganz auskühlen lassen, erst dann schneiden.
+---
+proteinriegelselbst|Protein-Riegel ohne Backen|15|veggie,eiweiss,schnell|herd/mikro||snack|8
+proteinpulver 120, haferflocken 120, erdnussbutter 130, honig 60, milch 60, schokolade 100
+Erdnussmus und Honig leicht erwärmen. {1}
+Proteinpulver, Haferflocken und Milch unterkneten, bis ein fester Teig entsteht.
+In eine Form mit Backpapier drücken.
+Schokolade schmelzen und daraufstreichen. {2}
+Mindestens zwei Stunden kalt stellen und in acht Riegel schneiden.
+---
+mozzasticks|Mozzarella-Sticks|25|veggie,liefer|ofen/airfryer||snack
+mozzarella 250, eier 1, mehl 30, semmelbroesel 80, oregano 2, ketchup 60, rapsoel 15, salz 2
+Mozzarella in Stäbchen schneiden und sehr gut trocken tupfen.
+In Mehl, verquirltem Ei und mit Oregano gewürzten Bröseln wenden. Ei und Brösel wiederholen.
+Kurz einfrieren, damit nichts ausläuft. {10}
+Mit Öl beträufeln und bei 220 °C backen, in der Heißluftfritteuse bei 200 °C. {8}
+Mit Ketchup servieren.
+---
+zwiebelringe|Zwiebelringe aus dem Ofen|35|veggie,liefer|ofen/airfryer||snack
+zwiebeln 270, eier 1, mehl 50, semmelbroesel 100, paprikapulver 3, rapsoel 20, salz 3
+Ofen auf 220 °C vorheizen, Heißluftfritteuse auf 200 °C.
+Zwiebeln in dicke Scheiben schneiden und in Ringe teilen.
+In gewürztem Mehl, verquirltem Ei und Bröseln wenden.
+Mit Öl beträufeln und backen, einmal wenden. {18}
+---
+kichersnack|Knusper-Kichererbsen|35|veggie,eiweiss|ofen/airfryer||snack
+kichererbsen 240, olivenoel 15, paprikapulver 4, kreuzkuemmel 1, salz 2
+Kichererbsen abgießen und in einem Tuch richtig trocken reiben.
+Mit Öl und Salz mischen und auf einem Blech verteilen.
+Bei 200 °C knusprig backen und zwischendurch rütteln. {28}
+Erst jetzt mit den Gewürzen mischen, sonst werden sie bitter.
+---
+schokopudding|Schokopudding|12|veggie,schnell,wohlfuehl|herd||snack
+milch 400, staerke 30, kakao 15, zucker 30, schokolade 40, salz 1
+Stärke, Kakao und Zucker mit etwas kalter Milch glatt rühren.
+Restliche Milch aufkochen. {4}
+Angerührte Stärke mit dem Schneebesen einrühren und unter Rühren kochen. {1}
+Schokolade darin schmelzen lassen und in Gläser füllen. Schmeckt warm und kalt.
+---
+tiramisu|Tiramisu ohne Ei|20|veggie,mittelmeer|||snack|4
+mascarpone 250, quark 250, zucker 60, loeffelbiskuits 120, kakao 10, milch 60, kaffee 15
+Aus dem Kaffee 200 ml starken Kaffee kochen und abkühlen lassen.
+Mascarpone, Quark, Zucker und Milch glatt rühren.
+Löffelbiskuits kurz in den Kaffee tauchen und in eine Form legen.
+Mit Creme bedecken, noch eine Schicht darauf.
+Mindestens drei Stunden kalt stellen und mit Kakao bestäuben.
+---
+tassenkuchen|Schoko-Tassenkuchen|5|veggie,schnell|mikro||snack
+mehl 60, zucker 40, kakao 15, backpulver 2, milch 90, rapsoel 30, schokolade 30
+Mehl, Zucker, Kakao und Backpulver in zwei großen Tassen mischen.
+Milch und Öl glatt unterrühren, Schokolade in die Mitte drücken.
+Einzeln in der Mikrowelle bei 800 Watt garen. {1}
+Kurz stehen lassen, der Kern ist sehr heiß. {2}
+---
+gemuesesticks|Gemüsesticks mit Kräuterquark|10|schnell,veggie,leicht,eiweiss|||snack
+karotten 160, gurke 0.5, paprika 1, quark 250, schnittlauch 0.5, milch 30, salz 2, pfeffer 1
+Gemüse in Stifte schneiden.
+Quark mit Milch, Schnittlauch, Salz und Pfeffer cremig rühren.
+In Gläser stellen und dippen.
+---
+edamamesnack|Edamame mit Salz|7|schnell,veggie,leicht,eiweiss,asiatisch|herd/mikro||snack
+edamame 300, salz 3
+Edamame gefroren in kochendes Salzwasser geben. {5}
+Abgießen und abtropfen lassen.
+Salzen und die Bohnen mit den Zähnen aus der Schote ziehen. Die Schote isst man nicht mit.
+---
+proteinriegel|Proteinriegel|0|schnell,veggie,eiweiss|||snack|1
+proteinriegel 1
+---
+muesliriegel|Müsliriegel|0|schnell,veggie|||snack|1
+muesliriegel 1
+---
+chips|Kartoffelchips|0|schnell,veggie|||snack|1
+kartoffelchips 50
+---
+nussmix|Eine Handvoll Nüsse|0|schnell,veggie|||snack|1
+nuesse 30
+---
+gummibaerchen|Gummibärchen|0|schnell|||snack|1
+gummibaerchen 50
+---
+vanilleeis|Vanilleeis|0|schnell,veggie|||snack|1
+vanilleeis 100
+---
+beefjerky|Beef Jerky|0|schnell,eiweiss|||snack|1
+beefjerky 25
+---
+trockenmango|Getrocknete Mango|0|schnell,veggie|||snack|1
+trockenmango 30
+---
+brezel|Laugenbrezel|0|schnell,veggie,bayerisch|||snack|1
+brezeln 1
+---
+proteinpudding|Protein-Pudding|0|schnell,veggie,eiweiss|||snack|1
+proteinpudding 200
+---
+schokolade|Ein Stück Schokolade|0|schnell,veggie|||snack|1
+schokolade 25
+---
+banane|Banane|0|schnell,veggie,leicht|||snack|1
+bananen 120

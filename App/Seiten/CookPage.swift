@@ -48,7 +48,7 @@ struct CookPage: View {
                         ForEach(used) { p in
                             HStack(spacing: 14) {
                                 Pic(name: "zutat-" + (p.food ?? ""), side: 60, letter: p.name).frame(width: 46, height: 46).clipShape(.rect(cornerRadius: 10, style: .continuous))
-                                Text(p.name).font(.read).foregroundStyle(Ink.primary); Spacer()
+                                Text(box.label(p)).font(.read).foregroundStyle(Ink.primary); Spacer()
                                 Text(kitchenText(p.amount.map { $0 * factor }, p.unit, Catalog.shared.food(p.food))).font(.read).monospacedDigit().foregroundStyle(Ink.secondary)
                             }.padding(.vertical, 6)
                         }

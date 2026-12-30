@@ -1,0 +1,87 @@
+# Was drinsteckt. Lieber einmal zu viel als zu wenig, denn danach wird ausgeschlossen.
+# "fleisch" heißt auch Fisch und Meeresfrüchte. "tier" steht nur, wo sonst nichts darauf hinweist.
+hackrind fleisch
+hackgemischt fleisch schwein
+haehnchen fleisch
+haehnchenschenkel fleisch
+haehnchenfluegel fleisch
+schnitzel fleisch schwein
+speck fleisch schwein
+kochschinken fleisch schwein
+bratwurst fleisch schwein sellerie senf
+leberkaese fleisch schwein sellerie senf
+wuerstchen fleisch schwein sellerie senf
+gulasch fleisch
+steak fleisch
+salami fleisch schwein
+maultaschen fleisch schwein gluten ei sellerie senf milch laktose
+beefjerky fleisch soja gluten sellerie
+gummibaerchen fleisch schwein
+lachs fleisch fisch
+kabeljau fleisch fisch
+fischstaebchen fleisch fisch gluten
+thunfisch fleisch fisch
+garnelen fleisch krebs
+currypaste fisch krebs
+eier ei
+milch milch laktose
+butter milch laktose
+sahne milch laktose
+schmand milch laktose
+joghurt milch laktose
+quark milch laktose
+skyr milch laktose
+frischkaese milch laktose
+kaese milch laktose
+mozzarella milch laktose
+feta milch laktose
+halloumi milch laktose
+ricotta milch laktose
+mascarpone milch laktose
+proteinpudding milch laktose
+vanilleeis milch laktose ei
+bergkaese milch
+parmesan milch
+tofu soja
+edamame soja
+sojasauce soja gluten
+spaetzle gluten ei
+gnocchi gluten ei
+schupfnudeln gluten ei
+tortellini gluten ei milch laktose
+pizzateig gluten
+blaetterteig gluten milch laktose
+nudeln gluten
+spaghetti gluten
+lasagneplatten gluten ei
+couscous gluten
+ramen gluten ei
+gyoza gluten soja sesam sellerie
+wraps gluten
+fladenbrot gluten sesam
+burgerbroetchen gluten sesam milch laktose ei
+hotdogbroetchen gluten milch laktose
+brot gluten
+brezeln gluten milch laktose
+toast gluten milch laktose
+knoedel gluten ei milch laktose
+semmelbroesel gluten
+mehl gluten
+loeffelbiskuits gluten ei
+haferflocken gluten
+muesliriegel gluten nuesse erdnuss milch laktose soja tier
+proteinriegel milch laktose soja nuesse erdnuss gluten
+proteinpulver milch laktose soja
+schokolade milch laktose soja nuesse
+nuesse nuesse erdnuss
+erdnussbutter erdnuss
+pesto milch laktose nuesse erdnuss
+falafel gluten sesam
+hummusdip sesam
+roestzwiebeln gluten
+wokgemuese sellerie soja
+senf senf
+mayo ei senf
+curry senf sellerie
+bruehe sellerie
+honig tier

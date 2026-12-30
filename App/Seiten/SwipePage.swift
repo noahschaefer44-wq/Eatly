@@ -11,7 +11,7 @@ struct SwipePage: View {
     @State private var past: [String] = []
     @State private var wheel = false
     @State private var order = Catalog.shared.recipes.map(\.id).shuffled()
-    private var deck: [Recipe] { order.filter { !box.state.seen.contains($0) }.compactMap(box.recipe) }
+    private var deck: [Recipe] { order.filter { !box.state.seen.contains($0) }.compactMap(box.recipe).filter { !$0.bought && box.suits($0) } }
     var body: some View {
         let top = Array(deck.prefix(2))
         VStack(spacing: 0) {
@@ -69,7 +69,7 @@ struct SwipePage: View {
             Pic(name: r.id, side: 600, letter: r.title)
             VStack(alignment: .leading, spacing: 2) {
                 Text(r.title).font(.ui(24, .semibold)).foregroundStyle(Ink.primary).lineLimit(2).minimumScaleFactor(0.8)
-                Text("\(r.minutes) Minuten, " + r.portions.filter { box.catalog.food($0.food)?.pantry != true }.prefix(4).map(\.name).joined(separator: ", ")).font(.small).foregroundStyle(Ink.secondary).lineLimit(2)
+                Text((r.course == .abend ? "" : r.course == .snack ? "Snack, " : r.course == .beilage ? "Beilage, " : "Frühstück, ") + "\(r.minutes) Minuten, " + r.portions.filter { box.catalog.food($0.food)?.pantry != true }.prefix(4).map(\.name).joined(separator: ", ")).font(.small).foregroundStyle(Ink.secondary).lineLimit(2)
             }.padding(16).frame(maxWidth: .infinity, alignment: .leading)
         }.background(Ink.plate).clipShape(.rect(cornerRadius: 28, style: .continuous)).accessibilityElement(children: .combine)
     }

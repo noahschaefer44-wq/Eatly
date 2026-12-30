@@ -6,8 +6,8 @@ let c = Catalog.shared
 func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
 
 @Test func dataIsWhole() {
-    #expect(c.recipes.count >= 50)
-    for r in c.recipes { for p in r.portions { #expect(c.food(p.food) != nil, "\(r.id) \(p.name)") }; #expect(r.steps.count >= 3); #expect(!r.tastes.isEmpty) }
+    #expect(c.recipes.count >= 170)
+    for r in c.recipes { for p in r.portions { #expect(c.food(p.food) != nil, "\(r.id) \(p.name)") }; #expect(r.bought || r.steps.count >= 3, "\(r.id)"); #expect(!r.tastes.isEmpty) }
     #expect(c.foods.allSatisfy { $0.pack > 0 && $0.price > 0 })
 }
 @Test func pricesRoundUp() {
@@ -72,7 +72,7 @@ func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
     #expect(b.portions.map(\.amount) == [250, 200, 200]); #expect(b.steps.map(\.minutes) == [5, 20])
 }
 @Test func nutrients() {
-    for r in c.recipes { let n = c.nutrition(r); #expect((300...1500).contains(n.kcal), "\(r.id) \(n.kcal)"); print(r.id, Int(n.kcal), "kcal", Int(n[.protein]), "g E", String(format: "%.1f g Salz", n[.salt]), n.best(3).map(\.name)) }
+    for r in c.recipes where r.course == .abend { let n = c.nutrition(r); #expect((300...1500).contains(n.kcal), "\(r.id) \(n.kcal)"); print(r.id, Int(n.kcal), "kcal", Int(n[.protein]), "g E", String(format: "%.1f g Salz", n[.salt]), n.best(3).map(\.name)) }
     #expect(nutrientText(0.5, .b1) == "0,5 mg"); #expect(nutrientText(12.4, .iron) == "12 mg"); #expect(nutrientText(0, .iron) == "0 mg")
 }
 @Test func edibles() {
@@ -100,3 +100,40 @@ func shop(_ id: String) -> Shop { c.shops.first { $0.id == id }! }
     for w in d.split(separator: "\n").map(String.init) where EdibleBook.shared.search(w).isEmpty && c.match(w) == nil && !c.recipes.contains(where: { $0.title.localizedCaseInsensitiveContains(w) }) { print("KEIN TREFFER", w) }
 }
 @Test func realBarcode() { if let d = FileManager.default.contents(atPath: "/root/off.json") { print("OFF", Barcode.read(d) as Any) } }
+
+@Test func allergiesHold() {
+    let days = 5
+    for a in Avoid.allCases {
+        var w = PlanWish(); w.avoid = [a]; w.nights = days; w.budget = 80
+        let c = c.adapted(to: w)
+        let p = Planner.plan(w, recipes: c.recipes, book: PriceBook(), shop: shop("edeka"), catalog: c, seed: 5)
+        let base = p.recipes.map { id in (recipe: c.recipes.first { $0.id == id }!, people: 2.0) }
+        let more = Planner.extras(.snack, count: 3, w, base: base, recipes: c.recipes, book: PriceBook(), shop: shop("edeka"), catalog: c, seed: 5) + Planner.extras(.fruehstueck, count: 2, w, base: base, recipes: c.recipes, book: PriceBook(), shop: shop("edeka"), catalog: c, seed: 5)
+        #expect(Set(p.recipes).count == days, "\(a)")
+        for id in p.recipes + more { for x in c.recipes.first(where: { $0.id == id })!.portions { #expect(!c.food(x.food)!.has.contains(a.rawValue), "\(a) \(id)") } }
+        print(a, "Abend", c.left(w), "Frühstück", c.left(w, .fruehstueck), "Snacks", c.left(w, .snack))
+    }
+    for d in Diet.allCases { var w = PlanWish(); w.diet = d; let c = c.adapted(to: w); print(d, c.left(w), c.left(w, .fruehstueck), c.left(w, .snack)); #expect(c.left(w) >= 7) }
+    #expect(PlanWish().harms(c.food("speck")!) == false)
+    var w = PlanWish(); w.avoid = [.laktose]; let free = c.adapted(to: w)
+    #expect(free.food("milch")!.name == "Milch, laktosefrei"); #expect(free.match("200 ml Milch")?.id == "milch"); #expect(free.food("milch")!.has == ["milch"])
+    #expect(!w.harms(free.food("sahne")!)); #expect(w.harms(free.food("halloumi")!)); w.swaps = false; #expect(w.harms(c.adapted(to: w).food("milch")!))
+}
+@Test func unknownIsNotSafe() {
+    let r = Recipe(id: "clip-1", title: "Geheim", minutes: 10, portions: [Portion(food: "reis", name: "Reis", amount: 200, unit: "g"), Portion(name: "Wundersauce", amount: 1, unit: "EL")], steps: [Step("Mischen")])
+    var w = PlanWish(); #expect(c.suits(r, w)); w.avoid = [.gluten]; #expect(!c.suits(r, w)); #expect(c.clash(r, w).isEmpty); #expect(c.unknown(r) == ["Wundersauce"])
+}
+@Test func oldFilesStillOpen() throws {
+    let w = try JSONDecoder().decode(PlanWish.self, from: Data(#"{"people":3,"tastes":["veggie","schnell"]}"#.utf8))
+    #expect(w.diet == .vegetarisch); #expect(w.tastes == [.schnell]); #expect(w.people == 3)
+    let old = #"{"id":"clip-9","title":"Alt","minutes":5,"tastes":[],"gadgets":[],"serves":2,"portions":[],"steps":[],"guessed":false}"#
+    #expect(try JSONDecoder().decode(Recipe.self, from: Data(old.utf8)).course == .abend)
+}
+@Test func snacksRespectBudget() {
+    var w = PlanWish(); w.budget = 60; w.snacks = 3
+    let p = Planner.plan(w, recipes: c.recipes, book: PriceBook(), shop: shop("aldi"), catalog: c, seed: 11)
+    let base = p.recipes.map { id in (recipe: c.recipes.first { $0.id == id }!, people: 2.0) }
+    let t = Date(), s = Planner.extras(.snack, count: 3, w, base: base, recipes: c.recipes, book: PriceBook(), shop: shop("aldi"), catalog: c, seed: 11)
+    let all = base + s.map { id in let r = c.recipes.first { $0.id == id }!; return (recipe: r, people: r.eaters(2)) }
+    print(s, p.cost, Basket.total(Basket.lines(all, have: [], book: PriceBook(), shop: shop("aldi"), catalog: c)), Date().timeIntervalSince(t)); #expect(Set(s).count == 3)
+}

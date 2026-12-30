@@ -6,23 +6,31 @@ struct BookPage: View {
     @Environment(Pantry.self) private var box
     @State private var search = ""
     @State private var taste: Taste?
+    @State private var course: Course?
+    @State private var all = false
     @State private var liked = false
     @State private var wrong = false
     var body: some View {
-        let hits = box.catalog.recipes.filter(fits), clips = box.state.clips.filter(fits)
+        let found = box.catalog.recipes.filter(fits), hits = all ? found : found.filter(box.suits), gone = found.count - hits.count, clips = box.state.clips.filter(fits)
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     tiktok
                     if !clips.isEmpty { Text("Aus TikTok").font(.ui(22, .semibold)).foregroundStyle(Ink.primary); grid(clips) }
-                    ScrollView(.horizontal) {
-                        HStack(spacing: 8) {
-                            chip("Gemerkt", liked) { liked.toggle() }
-                            ForEach(Taste.allCases) { t in chip(t.name, taste == t) { taste = taste == t ? nil : t } }
-                        }.padding(.horizontal, 20)
-                    }.scrollIndicators(.hidden).padding(.horizontal, -20)
+                    VStack(spacing: 8) {
+                        ScrollView(.horizontal) {
+                            HStack(spacing: 8) { ForEach(Course.allCases) { c in chip(c.name, course == c) { course = course == c ? nil : c } } }.padding(.horizontal, 20)
+                        }.scrollIndicators(.hidden).padding(.horizontal, -20)
+                        ScrollView(.horizontal) {
+                            HStack(spacing: 8) {
+                                chip("Gemerkt", liked) { liked.toggle() }
+                                ForEach(Taste.allCases) { t in chip(t.name, taste == t) { taste = taste == t ? nil : t } }
+                            }.padding(.horizontal, 20)
+                        }.scrollIndicators(.hidden).padding(.horizontal, -20)
+                    }
                     if hits.isEmpty && clips.isEmpty { Text(liked && search.isEmpty ? "Noch nichts gemerkt. Beim Swipen geht es am schnellsten." : "Dazu habe ich nichts.").font(.read).foregroundStyle(Ink.secondary) }
                     grid(hits)
+                    if gone > 0 || all && found.contains(where: { !box.suits($0) }) { WordKey(all ? "Unpassendes ausblenden" : "\(gone) passen nicht zu dir. Trotzdem zeigen") { withAnimation(.quick) { all.toggle() } } }
                 }.padding(.horizontal, 20).padding(.bottom, 32)
             }
             .scrollIndicators(.hidden).background(Ink.ground).navigationTitle("Rezepte")
@@ -32,7 +40,7 @@ struct BookPage: View {
         }
     }
     private func fits(_ r: Recipe) -> Bool {
-        (taste.map { r.tastes.contains($0) } ?? true) && (!liked || box.state.wish.liked.contains(r.id)) && (search.isEmpty || r.title.localizedCaseInsensitiveContains(search) || r.portions.contains { $0.name.localizedCaseInsensitiveContains(search) })
+        (taste.map { r.tastes.contains($0) } ?? true) && (course.map { r.course == $0 } ?? true) && (!liked || box.state.wish.liked.contains(r.id)) && (search.isEmpty || r.title.localizedCaseInsensitiveContains(search) || r.portions.contains { $0.name.localizedCaseInsensitiveContains(search) })
     }
     private var tiktok: some View {
         HStack(alignment: .bottom, spacing: 12) {
@@ -54,7 +62,7 @@ struct BookPage: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Pic(name: r.id, side: 200, letter: r.title).aspectRatio(1, contentMode: .fit).clipShape(.rect(cornerRadius: 20, style: .continuous))
                         Text(r.title).font(.ui(16, .medium)).foregroundStyle(Ink.primary).multilineTextAlignment(.leading)
-                        Text("\(r.minutes) Minuten").font(.small).foregroundStyle(Ink.secondary)
+                        Text(r.time).font(.small).foregroundStyle(Ink.secondary)
                     }.accessibilityElement(children: .combine)
                 }.buttonStyle(PressStyle())
             }

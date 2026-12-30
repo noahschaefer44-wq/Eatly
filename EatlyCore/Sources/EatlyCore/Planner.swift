@@ -18,6 +18,13 @@ public struct PlanWish: Codable, Equatable, Sendable {
     public var weekdayMax: Int?
     /// Einmal doppelt kochen, am nächsten Tag aufwärmen
     public var doubleUp = false
+    public var avoid: Set<Avoid> = []
+    public var diet = Diet.alles
+    /// Laktosefreie, glutenfreie und pflanzliche Fassungen kaufen, statt das Gericht zu streichen
+    public var swaps = true
+    /// Zusätzlich zu den Abenden, je Woche
+    public var breakfasts = 0
+    public var snacks = 2
     public init() {}
     public init(from decoder: Decoder) throws {
         self.init()
@@ -25,6 +32,9 @@ public struct PlanWish: Codable, Equatable, Sendable {
         func get<T: Decodable>(_ k: CodingKeys, _ into: inout T) { if let v = try? c.decodeIfPresent(T.self, forKey: k) { into = v } }
         get(.people, &people); get(.nights, &nights); get(.budget, &budget); get(.tastes, &tastes); get(.gadgets, &gadgets); get(.liked, &liked); get(.never, &never)
         get(.have, &have); get(.stock, &stock); get(.dislikes, &dislikes); weekdayMax = try? c.decodeIfPresent(Int.self, forKey: .weekdayMax); get(.doubleUp, &doubleUp)
+        get(.avoid, &avoid); get(.diet, &diet); get(.swaps, &swaps); get(.breakfasts, &breakfasts); get(.snacks, &snacks)
+        // Früher war „Ohne Fleisch“ ein Geschmack
+        if tastes.remove(.veggie) != nil, diet == .alles || diet == .ohneSchwein { diet = .vegetarisch }
     }
 }
 public struct PlanResult: Sendable { public var recipes: [String]; public var restAt: Int?; public var cost: Double; public var inBudget: Bool }
@@ -33,13 +43,33 @@ struct Luck: RandomNumberGenerator { var s: UInt64; init(_ seed: UInt64) { s = s
     mutating func next() -> UInt64 { s ^= s << 13; s ^= s >> 7; s ^= s << 17; return s } }
 
 public enum Planner {
+    /// Frühstücke und Snacks zu einer fertigen Woche. Nimmt gern, was Zutaten aus der Woche mitbenutzt, und bleibt möglichst im Budget.
+    public static func extras(_ course: Course, count: Int, _ w: PlanWish, base: [(recipe: Recipe, people: Double)], recipes all: [Recipe], book: PriceBook, shop: Shop, catalog: Catalog, avoid: Set<String> = [], seed: UInt64) -> [String] {
+        var luck = Luck(seed &* 0x9E3779B97F4A7C15)
+        var pool = all.filter { $0.course == course && catalog.suits($0, w) && $0.cookable(with: w.gadgets) && !w.never.contains($0.id) && !avoid.contains($0.id) }
+        func cost(_ d: [(recipe: Recipe, people: Double)]) -> Double { Basket.total(Basket.lines(d, have: w.have, stock: w.stock, book: book, shop: shop, catalog: catalog)) }
+        var dishes = base, now = cost(base), out: [String] = []
+        for _ in 0..<count {
+            guard !pool.isEmpty else { break }
+            let best = pool.map { r -> (r: Recipe, s: Double, c: Double) in
+                let c = cost(dishes + [(r, r.eaters(w.people))])
+                var s = Double.random(in: 0...8, using: &luck) + Double(r.tastes.filter { w.tastes.contains($0) }.count) * 2 + (w.liked.contains(r.id) ? 7 : 0)
+                s -= max(0, c - max(w.budget, now)) * 8 + (c - now) * 0.6
+                // Nicht nur Chips und Riegel
+                if r.bought, out.contains(where: { id in all.first { $0.id == id }?.bought == true }) { s -= 6 }
+                return (r, s, c)
+            }.max { $0.s < $1.s }!
+            out.append(best.r.id); dishes.append((best.r, best.r.eaters(w.people))); now = best.c
+            pool.removeAll { $0.id == best.r.id }
+        }
+        return out
+    }
     /// Sucht die Woche, die schmeckt und an der Kasse passt. Gerechnet wird mit ganzen Packungen, deshalb lohnt es sich, wenn Gerichte sich Zutaten teilen.
     /// `keep`: Plätze, die bleiben sollen (Index -> Rezept).
     public static func plan(_ w: PlanWish, recipes all: [Recipe], book: PriceBook, shop: Shop, catalog: Catalog, keep: [Int: String] = [:], avoid: Set<String> = [], limits: [Int?] = [], seed: UInt64) -> PlanResult {
         var luck = Luck(seed &* 0x9E3779B97F4A7C15)
         let kept = Set(keep.values)
-        var pool = all.filter { ($0.cookable(with: w.gadgets) && !w.never.contains($0.id) && !avoid.contains($0.id)) || kept.contains($0.id) }
-        if !w.dislikes.isEmpty { pool = pool.filter { r in kept.contains(r.id) || !r.portions.contains { $0.food.map { w.dislikes.contains($0) } ?? false } } }
+        var pool = all.filter { ($0.course == .abend && catalog.suits($0, w) && $0.cookable(with: w.gadgets) && !w.never.contains($0.id) && !avoid.contains($0.id)) || kept.contains($0.id) }
         // „Ohne Fleisch“ ist eine Grenze, kein Geschmack
         if w.tastes.contains(.veggie) { pool = pool.filter { $0.tastes.contains(.veggie) || kept.contains($0.id) } }
         let restAt = w.doubleUp && w.nights >= 3 ? 1 : nil      // Tag nach dem ersten Kochen

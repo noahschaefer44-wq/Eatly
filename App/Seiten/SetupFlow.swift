@@ -1,19 +1,20 @@
 import EatlyCore
 import SwiftUI
 
-/// Sechs kurze Fragen, dann steht die Woche.
+/// Neun kurze Fragen, dann steht die Woche.
 struct SetupFlow: View {
     @Environment(Pantry.self) private var box
     @Environment(\.accessibilityReduceMotion) private var still
     @State private var step = 0
     @State private var cooking = false
+    private let last = 8
     var body: some View {
         VStack(spacing: 0) {
             if cooking { CookingUp() } else {
                 HStack {
                     if step > 0 { RoundKey(icon: "chevron.left", label: "Zurück") { withAnimation(.calm) { step -= 1 } } }
-                    Spacer()
-                    Text("\(step + 1) von 6").font(.small).foregroundStyle(Ink.secondary)
+                    PenLine(color: Ink.line, seed: 5).frame(height: 8).overlay(alignment: .leading) { PenLine(color: Ink.accent, seed: 5, progress: Double(step + 1) / Double(last + 1)) }.padding(.horizontal, 12)
+                    Text("\(step + 1) von \(last + 1)").font(.small).monospacedDigit().foregroundStyle(Ink.secondary)
                 }.frame(height: 44).padding(.horizontal, 20)
                 ScrollView {
                     Group {
@@ -21,13 +22,16 @@ struct SetupFlow: View {
                         case 0: ShopPick()
                         case 1: PeoplePick()
                         case 2: BudgetPick()
-                        case 3: TastePick()
-                        case 4: GadgetPick()
+                        case 3: DietPick()
+                        case 4: DislikePick()
+                        case 5: TastePick()
+                        case 6: GadgetPick()
+                        case 7: TreatPick()
                         default: HavePick()
                         }
                     }.padding(.horizontal, 20).padding(.top, 12).padding(.bottom, 24)
                 }.scrollIndicators(.hidden).id(step).transition(still ? .opacity : .asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
-                WideKey(step == 5 ? "Woche planen" : "Weiter") { next() }.disabled(step == 4 && box.state.wish.gadgets.isEmpty).padding(.horizontal, 20).padding(.vertical, 12)
+                WideKey(step == last ? "Woche planen" : "Weiter") { next() }.disabled(step == 6 && box.state.wish.gadgets.isEmpty).padding(.horizontal, 20).padding(.vertical, 12)
             }
         }.background(Ink.ground)
         #if targetEnvironment(simulator)
@@ -35,7 +39,7 @@ struct SetupFlow: View {
         #endif
     }
     private func next() {
-        guard step == 5 else { withAnimation(.calm) { step += 1 }; return }
+        guard step == last else { withAnimation(.calm) { step += 1 }; return }
         withAnimation(.calm) { cooking = true }
         Task {
             async let wait: Void? = try? Task.sleep(for: .seconds(still ? 0.4 : 2.2))
@@ -54,7 +58,7 @@ struct CookingUp: View {
             Spacer()
             SlimeView(mood: .happy, talking: true, inside: Photo.image(ids[n % ids.count], side: 80)).frame(width: 220, height: 232)
             Text("Ich koste mich durch").font(.ui(24, .semibold)).foregroundStyle(Ink.primary)
-            Text("Sieben Gerichte, die sich Zutaten teilen, damit nichts übrig bleibt.").font(.read).foregroundStyle(Ink.secondary).multilineTextAlignment(.center).padding(.horizontal, 40)
+            Text("Gerichte, die sich Zutaten teilen, damit nichts übrig bleibt.").font(.read).foregroundStyle(Ink.secondary).multilineTextAlignment(.center).padding(.horizontal, 40)
             Spacer(); Spacer()
         }.frame(maxWidth: .infinity, maxHeight: .infinity)
             .task { while !Task.isCancelled { try? await Task.sleep(for: .milliseconds(320)); n += 1 } }
@@ -94,10 +98,10 @@ struct BudgetPick: View {
         @Bindable var box = box
         let w = box.state.wish, each = w.budget / (w.people * Double(w.nights))
         VStack(alignment: .leading, spacing: 28) {
-            Title("Was darf es kosten?", "Für \(w.nights) Abende an der Kasse. Öl und Gewürze zähle ich nicht mit.")
+            Title("Was darf es kosten?", "Für \(w.nights) Abende, dazu Frühstück und Snacks, wenn du welche planst. Öl und Gewürze zähle ich nicht mit.")
             VStack(alignment: .leading, spacing: 2) {
                 Text("\(Int(w.budget)) €").font(.ui(76, .semibold)).monospacedDigit().foregroundStyle(Ink.primary).contentTransition(.numericText(value: w.budget)).animation(.quick, value: w.budget)
-                Text("Das sind \(each.euro) pro Teller.").font(.read).foregroundStyle(Ink.secondary)
+                Text("Das sind höchstens \(each.euro) pro Teller.").font(.read).foregroundStyle(Ink.secondary)
             }
             Slider(value: $box.state.wish.budget, in: 15...200, step: 5) { Text("Budget") }.sensoryFeedback(.selection, trigger: w.budget)
         }
@@ -108,13 +112,66 @@ struct TastePick: View {
     static let face: [Taste: String] = [.schnell: "garnelenpfanne", .wohlfuehl: "kartoffelsuppe", .liefer: "burger", .bayerisch: "schnitzel", .mittelmeer: "griechischerteller", .asiatisch: "ramen", .leicht: "couscoussalat", .eiweiss: "teriyakilachs", .veggie: "shakshuka"]
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
-            Title("Worauf hast du Lust?", "So viele du magst. „Ohne Fleisch“ gilt streng, auch ohne Fisch.")
+            Title("Worauf hast du Lust?", "So viele du magst. Nichts gewählt heißt: von allem etwas.")
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
-                ForEach(Taste.allCases) { t in
+                ForEach(Taste.allCases.filter { $0 != .veggie }) { t in
                     PickTile(name: Self.face[t] ?? "", title: t.name, on: box.state.wish.tastes.contains(t)) { if box.state.wish.tastes.remove(t) == nil { box.state.wish.tastes.insert(t) } }
                 }
             }
         }
+    }
+}
+/// Was nicht rein darf. Gilt überall in der App, nicht nur im Wochenplan.
+struct DietPick: View {
+    @Environment(Pantry.self) private var box
+    static let face: [Diet: String] = [.alles: "burger", .ohneSchwein: "doener", .vegetarisch: "shakshuka", .vegan: "tofucurry"]
+    static let sign: [Avoid: String] = [.laktose: "milch", .gluten: "brot", .milch: "kaese", .ei: "eier", .nuesse: "nuesse", .erdnuss: "erdnussbutter", .soja: "tofu", .fisch: "lachs", .krebs: "garnelen", .sesam: "burgerbroetchen", .senf: "senf", .sellerie: "bruehe"]
+    var body: some View {
+        @Bindable var box = box
+        let w = box.state.wish
+        VStack(alignment: .leading, spacing: 20) {
+            Title("Was darf nicht rein?", "Das gilt streng, im Plan, beim Swipen und auf dem Rad.")
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], alignment: .leading, spacing: 16) {
+                ForEach(Diet.allCases) { d in PickTile(name: Self.face[d] ?? "", title: d.name, on: w.diet == d) { box.state.wish.diet = d } }
+            }
+            Text("Verträgst du etwas nicht?").font(.ui(22, .semibold)).foregroundStyle(Ink.primary).padding(.top, 8).accessibilityAddTraits(.isHeader)
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+                ForEach(Avoid.allCases) { a in PickTile(name: "zutat-" + (Self.sign[a] ?? ""), title: a.name, on: w.avoid.contains(a), height: 84) { if box.state.wish.avoid.remove(a) == nil { box.state.wish.avoid.insert(a) } } }
+            }
+            if !w.avoid.isDisjoint(with: [.laktose, .gluten, .milch]) || w.diet == .vegan {
+                Toggle(isOn: $box.state.wish.swaps) {
+                    VStack(alignment: .leading, spacing: 0) { Text("Ersatz kaufen statt streichen").font(.read).foregroundStyle(Ink.primary); Text("Zum Beispiel laktosefreie Milch, glutenfreie Nudeln oder Pflanzendrink. Kostet etwas mehr.").font(.small).foregroundStyle(Ink.secondary) }
+                }.tint(Ink.accent)
+            }
+            LeftOver()
+            if !w.avoid.isEmpty { Text("Ich gehe nach den Zutaten im Rezept. Spuren und Rezepturen stehen nur auf der Packung. Lies bei einer Allergie immer nach.").font(.small).foregroundStyle(Ink.secondary) }
+        }
+    }
+}
+/// Wie viel nach den Angaben noch zur Wahl steht
+struct LeftOver: View {
+    @Environment(Pantry.self) private var box
+    var body: some View {
+        let n = box.catalog.left(box.state.wish), few = n < box.state.wish.nights
+        Text(n == 0 ? "So bleibt kein Abendessen übrig." : few ? "Nur noch \(n) Abendessen passen. Da wiederholt sich etwas." : "\(n) Abendessen passen zu dir.").font(.ui(17, .medium)).monospacedDigit().foregroundStyle(few ? Ink.warn : Ink.accent).contentTransition(.numericText(value: Double(n))).animation(.quick, value: n)
+    }
+}
+struct TreatPick: View {
+    @Environment(Pantry.self) private var box
+    var body: some View {
+        @Bindable var box = box
+        VStack(alignment: .leading, spacing: 20) {
+            Title("Und zwischendurch?", "Frühstück und Snacks für die Woche. Selbst gemacht oder fertig aus dem Laden, alles im Budget.")
+            row("Frühstück", "Porridge, Pancakes, Rührei", ["pancakes", "ruehrei", "joghurtbowl"], $box.state.wish.breakfasts)
+            row("Snacks", "Proteinriegel, Nachos, Obst", ["proteinriegel", "nachos", "energyballs"], $box.state.wish.snacks)
+            Text("Beilagen wie Potato Wedges findest du unter Rezepte und kannst sie dort dazuplanen.").font(.small).foregroundStyle(Ink.secondary)
+        }
+    }
+    private func row(_ t: String, _ note: String, _ pics: [String], _ n: Binding<Int>) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 8) { ForEach(pics, id: \.self) { p in Color.clear.frame(height: 104).overlay { Pic(name: p, side: 200) }.clipShape(.rect(cornerRadius: 16, style: .continuous)) } }.accessibilityHidden(true)
+            HStack { VStack(alignment: .leading, spacing: 0) { Text(t).font(.ui(18, .semibold)).foregroundStyle(Ink.primary); Text(note).font(.small).foregroundStyle(Ink.secondary) }; Spacer(); Counter(title: t, value: n, range: 0...7) }
+        }.padding(.bottom, 8)
     }
 }
 struct GadgetPick: View {

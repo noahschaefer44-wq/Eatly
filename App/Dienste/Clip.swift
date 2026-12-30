@@ -185,10 +185,9 @@ import Vision
         }
         let steps = a.steps.filter { !$0.text.isEmpty }.map { s in Step(s.text, minutes: s.minutes > 0 && s.minutes <= 600 ? s.minutes : Reader.minutes(in: s.text)) }
         let time = steps.compactMap(\.minutes).reduce(0, +) + steps.count * 2
-        let meat: Set<String> = ["hackrind", "hackgemischt", "haehnchen", "haehnchenschenkel", "schnitzel", "speck", "kochschinken", "bratwurst", "leberkaese", "lachs", "fischstaebchen", "garnelen", "thunfisch"]
         var tastes: [Taste] = time <= 25 ? [.schnell] : []
         // Nur wenn wirklich jede Zutat bekannt ist, darf es als fleischlos gelten
-        if !portions.isEmpty, portions.allSatisfy({ $0.food.map { !meat.contains($0) } ?? false }) { tastes.append(.veggie) }
+        if !portions.isEmpty, portions.allSatisfy({ Catalog.shared.food($0.food).map { !$0.has.contains("fleisch") } ?? false }) { tastes.append(.veggie) }
         return Recipe(id: "", title: a.title.isEmpty ? plain.title : a.title, minutes: max(5, time), tastes: tastes, serves: min(12, max(1, a.servings)), portions: portions.isEmpty ? plain.portions : portions, steps: steps.isEmpty ? plain.steps : steps, guessed: portions.contains { $0.amount == nil })
     }
 }

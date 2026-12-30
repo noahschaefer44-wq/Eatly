@@ -89,7 +89,7 @@ struct DishRow: View {
             VStack(alignment: .leading, spacing: 1) {
                 if !over.isEmpty { Text(over).font(.small).foregroundStyle(Ink.secondary) }
                 Text(recipe.title).font(.ui(18, .semibold)).foregroundStyle(Ink.primary).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
-                Text(note.isEmpty ? "\(recipe.minutes) Minuten" : note).font(.small).foregroundStyle(Ink.secondary)
+                Text(note.isEmpty ? recipe.time : note).font(.small).foregroundStyle(Ink.secondary)
             }.frame(maxWidth: .infinity, alignment: .leading)
         }.contentShape(Rectangle()).accessibilityElement(children: .combine)
     }
