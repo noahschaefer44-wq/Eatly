@@ -106,7 +106,7 @@ struct Stand: Codable {
         guard !planning else { return }
         let first = Calendar.current.startOfDay(for: start), days = (0..<state.wish.nights).compactMap { Calendar.current.date(byAdding: .day, value: $0, to: first) }
         // Für Frühstück und Snacks bleibt etwas übrig
-        var w = state.wish; w.budget -= min(w.budget * 0.35, Double(w.breakfasts + w.snacks) * w.people)
+        var w = state.wish; w.budget -= min(w.budget * 0.35, Double(w.breakfasts + w.snacks) * w.people * 1.3)
         let r = await search(w, keep: [:], avoid: [], days: days)
         var out: [Meal] = [], ids = r.recipes[...]
         for (i, day) in days.enumerated() {
