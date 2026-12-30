@@ -76,7 +76,7 @@ struct DislikePick: View {
         VStack(alignment: .leading, spacing: 20) {
             Title("Was schmeckt dir nicht?", "Gerichte damit schlage ich nie vor.")
             LeftOver()
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(Dislike.common) { d in
                     let on = d.foods.isSubset(of: bad)
                     PickTile(name: "zutat-" + d.face, title: d.name, on: on, height: 84) { if on { box.state.wish.dislikes.subtract(d.foods) } else { box.state.wish.dislikes.formUnion(d.foods) } }
@@ -84,7 +84,7 @@ struct DislikePick: View {
             }
             Text("Etwas anderes?").font(.ui(22, .semibold)).foregroundStyle(Ink.primary).padding(.top, 8).accessibilityAddTraits(.isHeader)
             TextField("Zutat suchen", text: $search).font(.read).padding(.horizontal, 16).frame(minHeight: 50).background(Ink.plate, in: .rect(cornerRadius: 14, style: .continuous)).submitLabel(.done).autocorrectionDisabled()
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(others) { f in PickTile(name: "zutat-" + f.id, title: f.name, on: bad.contains(f.id), height: 84) { if box.state.wish.dislikes.remove(f.id) == nil { box.state.wish.dislikes.insert(f.id) } } }
             }
             if !search.isEmpty, others.isEmpty { Text("Das kommt in keinem Rezept vor.").font(.small).foregroundStyle(Ink.secondary) }
@@ -101,7 +101,7 @@ struct FoodPick: View {
         VStack(alignment: .leading, spacing: 20) {
             Title(title, note)
             TextField("Suchen", text: $search).font(.read).padding(.horizontal, 14).frame(height: 48).background(Ink.plate, in: .rect(cornerRadius: 14, style: .continuous)).submitLabel(.done).autocorrectionDisabled()
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(foods) { f in PickTile(name: "zutat-" + f.id, title: f.name, on: chosen.contains(f.id), height: 84) { if chosen.remove(f.id) == nil { chosen.insert(f.id) } } }
             }
         }

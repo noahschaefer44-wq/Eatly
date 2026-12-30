@@ -70,7 +70,7 @@ struct ShopPick: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             Title("Wo kaufst du ein?", "Preise sind geschätzt und aufgerundet. Im Laden kannst du sie berichtigen.")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(box.catalog.shops) { s in PickTile(name: "laden-" + s.id, title: s.name, on: box.state.shop == s.id, height: 84, fit: true) { box.state.shop = s.id } }
             }
         }
@@ -113,7 +113,7 @@ struct TastePick: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             Title("Worauf hast du Lust?", "So viele du magst. Nichts gewählt heißt: von allem etwas.")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(Taste.allCases.filter { $0 != .veggie }) { t in
                     PickTile(name: Self.face[t] ?? "", title: t.name, on: box.state.wish.tastes.contains(t)) { if box.state.wish.tastes.remove(t) == nil { box.state.wish.tastes.insert(t) } }
                 }
@@ -131,11 +131,11 @@ struct DietPick: View {
         let w = box.state.wish
         VStack(alignment: .leading, spacing: 20) {
             Title("Was darf nicht rein?", "Das gilt streng, im Plan, beim Swipen und auf dem Rad.")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(Diet.allCases) { d in PickTile(name: Self.face[d] ?? "", title: d.name, on: w.diet == d) { box.state.wish.diet = d } }
             }
             Text("Verträgst du etwas nicht?").font(.ui(22, .semibold)).foregroundStyle(Ink.primary).padding(.top, 8).accessibilityAddTraits(.isHeader)
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(Avoid.allCases) { a in PickTile(name: "zutat-" + (Self.sign[a] ?? ""), title: a.name, on: w.avoid.contains(a), height: 84) { if box.state.wish.avoid.remove(a) == nil { box.state.wish.avoid.insert(a) } } }
             }
             if !w.avoid.isDisjoint(with: [.laktose, .gluten, .milch]) || w.diet == .vegan {
@@ -180,7 +180,7 @@ struct GadgetPick: View {
         @Bindable var box = box
         VStack(alignment: .leading, spacing: 20) {
             Title("Was steht in deiner Küche?", "Du bekommst nur Gerichte, die damit gehen.")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], alignment: .leading, spacing: 16) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12, alignment: .top)], alignment: .leading, spacing: 16) {
                 ForEach(Gadget.allCases) { g in
                     PickTile(name: "geraet-" + g.rawValue, title: g.name, on: box.state.wish.gadgets.contains(g), height: 116) { if box.state.wish.gadgets.remove(g) == nil { box.state.wish.gadgets.insert(g) } }
                 }

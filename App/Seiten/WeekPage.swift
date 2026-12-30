@@ -20,6 +20,9 @@ struct WeekPage: View {
                     }.padding(.horizontal, 20).padding(.bottom, 32)
                 }
             }
+            #if targetEnvironment(simulator)
+            .defaultScrollAnchor(UserDefaults.standard.bool(forKey: "unten") ? .bottom : .top)
+            #endif
             .scrollIndicators(.hidden).ignoresSafeArea(edges: box.next == nil ? [] : .top).background(Ink.ground)
             .overlay { if box.planning { ZStack { Ink.ground.opacity(0.94).ignoresSafeArea(); CookingUp() }.transition(.opacity) } }.animation(.quick, value: box.planning)
             .toolbar(.hidden, for: .navigationBar)

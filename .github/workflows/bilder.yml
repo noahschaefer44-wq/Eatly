@@ -66,6 +66,9 @@ jobs:
           shot fertig 9 -buehne YES -ort week -rezept proteinriegel
           shot wedges 9 -buehne YES -ort week -rezept wedges -streng YES
           shot konflikt 9 -buehne YES -ort week -rezept halloumiburger -streng YES
+          shot plan 22 -buehne YES -ort week -plan YES -streng YES
+          shot plan_unten 22 -buehne YES -ort week -plan YES -streng YES -unten YES
+          shot plan_liste 22 -buehne YES -ort list -plan YES -streng YES
           shot vitamine 9 -buehne YES -ort week -rezept suesskartoffelbowl -tiefe 2
           shot tagebuch_voll 9 -buehne YES -ort diary -tiefe 2
           shot essen 11 -buehne YES -ort diary -essen YES
